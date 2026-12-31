@@ -3870,3 +3870,30 @@ tant que le site est derrière le challenge. Il reste dans le canal en travaux.
 
 Validation : `Canal VERIFIED v159 valide : 141 entrées` et
 `Canal EXPERIMENTAL v159 valide : 340 entrées`, tailles et SHA-256 conformes.
+
+### 5. Publication
+
+- commit `f76bf8f` sur `main` (dépôt `Darkshado4321/endlesssea-extensions-milly`) ;
+- Release **v159**, id `505917046`, **6 assets** : `endlesssea-extensions-milly-v159.zip`
+  (28,0 Mo), `extensions-milly-v159-tout.zip` (7,8 Mo), `a-faire-v159.zip`,
+  `SHA256SUMS-v159.txt`, `index.json`, `index-en-travaux.json` ;
+- contrôle en ligne, les quatre adresses répondent **200** :
+
+| Adresse | Contenu |
+|---|---|
+| `…/main/index.json` | `VERIFIED` v159, **142** entrées, 148 267 o |
+| `…/main/en-travaux/index.json` | `EXPERIMENTAL` v159, **339** entrées, 360 670 o |
+| `…/releases/latest/download/index.json` | idem vérifié |
+| `…/releases/latest/download/index-en-travaux.json` | idem en travaux |
+
+Le pack d'extracteurs, qui n'est jamais sondé (ce n'est pas un catalogue), a été
+**épinglé** au canal vérifié : sans lui les 141 sources vérifiées ne résolvent
+plus la plupart des hébergeurs. C'est ce qui explique **142** entrées côté vérifié
+et non 141.
+
+### 6. Ce qui reste ouvert
+
+- `movix` : API exploitée (43 cartes, 40 résultats, 23 liens) mais **aucun flux
+  vérifié** → canal en travaux. Prochaine étape : faire passer `movixApiLinks()`
+  par un extracteur qui lit vraiment les 23 lecteurs.
+- `animoflix` : parseur JSON à réparer, mais site derrière Turnstile.
