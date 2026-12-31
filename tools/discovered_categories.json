@@ -1,0 +1,6364 @@
+{
+  "123movies": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://123movies.digital/movies"
+      },
+      {
+        "key": "tv-series",
+        "title": "TV Series",
+        "url": "https://123movies.digital/tvshows"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://123movies.digital/toprating"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://123movies.digital/genre/action"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      45,
+      45,
+      45,
+      45
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "18eu": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://18eu.net/movies"
+      },
+      {
+        "key": "top",
+        "title": "Top",
+        "url": "https://18eu.net/top"
+      },
+      {
+        "key": "see-more",
+        "title": "See more →",
+        "url": "https://18eu.net/top/week"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      31,
+      31,
+      31
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "4tube": {
+    "categories": [
+      {
+        "key": "popular-videos",
+        "title": "Popular videos",
+        "url": "https://www.4tube.com/popular"
+      },
+      {
+        "key": "new-videos",
+        "title": "New videos",
+        "url": "https://www.4tube.com/new"
+      },
+      {
+        "key": "brianna-beach-11-8k",
+        "title": "Brianna Beach 11.8K",
+        "url": "https://www.4tube.com/pornstar/brianna-beach"
+      },
+      {
+        "key": "https-www-4tube-com-pornstar-j-m",
+        "title": "J Mac",
+        "url": "https://www.4tube.com/pornstar/j-mac"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      351,
+      315,
+      333,
+      350
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "aagmaal": {
+    "categories": [
+      {
+        "key": "latest-videos",
+        "title": "Latest videos",
+        "url": "https://aagmaal.you/videos/"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://aagmaal.you/trending/"
+      },
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://aagmaal.you/series/"
+      },
+      {
+        "key": "garam-sukh",
+        "title": "Garam Sukh",
+        "url": "https://aagmaal.you/series/garam-sukh/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      32,
+      38,
+      42,
+      9
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "abc": {
+    "categories": [
+      {
+        "key": "browse",
+        "title": "browse",
+        "url": "https://abc.com/browse"
+      },
+      {
+        "key": "news",
+        "title": "news",
+        "url": "https://abc.com/collection/news"
+      },
+      {
+        "key": "abc",
+        "title": "ABC",
+        "url": "https://abc.com/browse/abc"
+      },
+      {
+        "key": "freeform",
+        "title": "Freeform",
+        "url": "https://abc.com/browse/freeform"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      35,
+      145,
+      35,
+      35
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "adkami": {
+    "categories": [
+      {
+        "key": "anime",
+        "title": "Anime",
+        "url": "https://www.adkami.com/anime"
+      },
+      {
+        "key": "news",
+        "title": "News",
+        "url": "https://www.adkami.com/news"
+      },
+      {
+        "key": "saison",
+        "title": "Saison",
+        "url": "https://www.adkami.com/anime/season"
+      },
+      {
+        "key": "beelzebubfansub",
+        "title": "BeelzebubFansub",
+        "url": "https://www.adkami.com/anime/5"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      290,
+      92,
+      28,
+      239
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "adulttube": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://adulttube.xxx/latest-updates/"
+      },
+      {
+        "key": "best-video",
+        "title": "Best Video",
+        "url": "https://adulttube.xxx/top-rated/"
+      },
+      {
+        "key": "most-popular",
+        "title": "Most Popular",
+        "url": "https://adulttube.xxx/most-popular/"
+      },
+      {
+        "key": "hentai-45-movies",
+        "title": "Hentai 45 movies",
+        "url": "https://adulttube.xxx/categories/hentai/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      51,
+      51,
+      51,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "aki": {
+    "categories": [
+      {
+        "key": "latest-updated",
+        "title": "Latest Updated",
+        "url": "https://aki-h.com/latest/"
+      },
+      {
+        "key": "most-popular",
+        "title": "Most Popular",
+        "url": "https://aki-h.com/popular/"
+      },
+      {
+        "key": "2d",
+        "title": "2D",
+        "url": "https://aki-h.com/genre/2d/"
+      },
+      {
+        "key": "3d",
+        "title": "3D",
+        "url": "https://aki-h.com/genre/3d/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      40,
+      33,
+      41,
+      41
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "al4a": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://www.al4a.com/videos/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.al4a.com/top-rated/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      60,
+      60
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "allclassicporn": {
+    "categories": [
+      {
+        "key": "catalog",
+        "title": "Catalog",
+        "url": "https://allclassic.porn/all-catalog/"
+      },
+      {
+        "key": "most-popular-classic",
+        "title": "Most Popular Classic",
+        "url": "https://allclassic.porn/most-popular/"
+      },
+      {
+        "key": "full-movies",
+        "title": "Full Movies",
+        "url": "https://allclassic.porn/categories/full-movie/"
+      },
+      {
+        "key": "news",
+        "title": "News",
+        "url": "https://allclassic.porn/news/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      1800,
+      150,
+      149,
+      69
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "allmovieland": {
+    "categories": [
+      {
+        "key": "see-all",
+        "title": "see all",
+        "url": "https://allmovieland.art/films/"
+      },
+      {
+        "key": "see-all-2",
+        "title": "see all",
+        "url": "https://allmovieland.art/series/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      29,
+      29
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "anichi": {
+    "categories": [
+      {
+        "key": "one-piece",
+        "title": "One Piece",
+        "url": "https://anichi.cz/anime/one-piece-odmau"
+      },
+      {
+        "key": "sakamoto-days",
+        "title": "Sakamoto Days",
+        "url": "https://anichi.cz/anime/sakamoto-days-sfdxz"
+      },
+      {
+        "key": "naruto-shippuden",
+        "title": "Naruto: Shippuden",
+        "url": "https://anichi.cz/anime/naruto-shippuden-c8gov"
+      },
+      {
+        "key": "bleach",
+        "title": "Bleach",
+        "url": "https://anichi.cz/anime/bleach-yaa9n"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      43,
+      41,
+      43,
+      44
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animecloud": {
+    "categories": [
+      {
+        "key": "anime",
+        "title": "Anime",
+        "url": "https://anime-cloud.com/popular.php"
+      },
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://anime-cloud.com/new.php"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      46,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animeflv": {
+    "categories": [
+      {
+        "key": "directorio-anime",
+        "title": "Directorio Anime",
+        "url": "https://vww.animeflv.one/animes"
+      },
+      {
+        "key": "one-piece",
+        "title": "One Piece",
+        "url": "https://vww.animeflv.one/anime/one-piece"
+      },
+      {
+        "key": "demons-crestova",
+        "title": "Demons' CrestOVA",
+        "url": "https://vww.animeflv.one/anime/demons-crest"
+      },
+      {
+        "key": "https-vww-animeflv-one-anime-dra",
+        "title": "Dragon Ball Super Beerus",
+        "url": "https://vww.animeflv.one/anime/dragon-ball-super-beerus"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      42,
+      18,
+      11,
+      12
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animefox": {
+    "categories": [
+      {
+        "key": "way-of-choices",
+        "title": "Way of Choices",
+        "url": "https://animefox.lol/anime/way-of-choices-p6x4vu"
+      },
+      {
+        "key": "one-piece",
+        "title": "ONE PIECE",
+        "url": "https://animefox.lol/anime/one-piece-msc3io"
+      },
+      {
+        "key": "browse-the-collection",
+        "title": "Browse the collection",
+        "url": "https://animefox.lol/browse"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      31,
+      154,
+      32
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animegg": {
+    "categories": [
+      {
+        "key": "all",
+        "title": "All",
+        "url": "https://www.animegg.org/series"
+      },
+      {
+        "key": "popular",
+        "title": "Popular",
+        "url": "https://www.animegg.org/popular-series"
+      },
+      {
+        "key": "one-piece",
+        "title": "One Piece",
+        "url": "https://www.animegg.org/series/one-piece"
+      },
+      {
+        "key": "naruto-shippuden",
+        "title": "Naruto Shippuden",
+        "url": "https://www.animegg.org/series/naruto-shippuden"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      24,
+      48,
+      1167,
+      508
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animeheaven": {
+    "categories": [
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://animeheaven.me/new.php"
+      },
+      {
+        "key": "popular",
+        "title": "Popular",
+        "url": "https://animeheaven.me/popular.php"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      80,
+      107
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animeidhentai": {
+    "categories": [
+      {
+        "key": "browse-hentai",
+        "title": "Browse Hentai",
+        "url": "https://animeidhentai.com/browse"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://animeidhentai.com/trending"
+      },
+      {
+        "key": "genres",
+        "title": "Genres",
+        "url": "https://animeidhentai.com/genres"
+      },
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://animeidhentai.com/series"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      42,
+      74,
+      226,
+      54
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animejoy": {
+    "categories": [
+      {
+        "key": "rubrique",
+        "title": "По жанрам",
+        "url": "https://animejoy.ru/zhanry-anime.html"
+      },
+      {
+        "key": "tv",
+        "title": "TV сериалы",
+        "url": "https://animejoy.ru/tv-serialy/"
+      },
+      {
+        "key": "ongoing",
+        "title": "Ongoing",
+        "url": "https://animejoy.ru/ongoing/"
+      },
+      {
+        "key": "rubrique-2",
+        "title": "Завершённые",
+        "url": "https://animejoy.ru/full_tv/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      19,
+      43,
+      40,
+      41
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animekai": {
+    "categories": [
+      {
+        "key": "filter",
+        "title": "Filter",
+        "url": "https://animekai.be/browse"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://animekai.be/genres/action"
+      },
+      {
+        "key": "adult-cast",
+        "title": "Adult Cast",
+        "url": "https://animekai.be/genres/adult-cast"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://animekai.be/genres/adventure"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      45,
+      45,
+      21,
+      45
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animekhor": {
+    "categories": [
+      {
+        "key": "tv-series",
+        "title": "TV Series",
+        "url": "https://animekhor.pro/browse"
+      },
+      {
+        "key": "https-animekhor-pro-details-one-",
+        "title": "One Piece TVpJK",
+        "url": "https://animekhor.pro/details/one-piece-tVpJK"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      60,
+      30
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animeko": {
+    "categories": [
+      {
+        "key": "nouveautes",
+        "title": "Nouveautés",
+        "url": "https://k2.animeko.ws/nouveautes"
+      },
+      {
+        "key": "details",
+        "title": "DÉTAILS",
+        "url": "https://k2.animeko.ws/anime/spirit-circle"
+      },
+      {
+        "key": "details-2",
+        "title": "DÉTAILS",
+        "url": "https://k2.animeko.ws/anime/fool-night"
+      },
+      {
+        "key": "details-3",
+        "title": "DÉTAILS",
+        "url": "https://k2.animeko.ws/anime/demons-crest"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      32,
+      11,
+      16,
+      13
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animenosub": {
+    "categories": [
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://animenosub.es/browse"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://animenosub.es/trending"
+      },
+      {
+        "key": "comedy",
+        "title": "Comedy",
+        "url": "https://animenosub.es/genre/comedy"
+      },
+      {
+        "key": "romance",
+        "title": "Romance",
+        "url": "https://animenosub.es/genre/romance"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animenova": {
+    "categories": [
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://animenova.to/genre/action/"
+      },
+      {
+        "key": "action-adventure",
+        "title": "Action & Adventure",
+        "url": "https://animenova.to/genre/action-adventure/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://animenova.to/genre/adventure/"
+      },
+      {
+        "key": "animation",
+        "title": "Animation",
+        "url": "https://animenova.to/genre/animation/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      24,
+      24,
+      8,
+      24
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animeplay": {
+    "categories": [
+      {
+        "key": "jelajah",
+        "title": "Jelajah",
+        "url": "https://anime-play.com/anime"
+      },
+      {
+        "key": "https-anime-play-com-genre",
+        "title": "Genre",
+        "url": "https://anime-play.com/genre"
+      },
+      {
+        "key": "anime-terbaik",
+        "title": "Anime terbaik",
+        "url": "https://anime-play.com/anime-terbaik"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://anime-play.com/genre/adventure"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      36,
+      111,
+      36,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animesalt": {
+    "categories": [
+      {
+        "key": "view-more",
+        "title": "View More »",
+        "url": "https://animesalttv.to/anime/"
+      },
+      {
+        "key": "4overflow",
+        "title": "4Overflow",
+        "url": "https://animesalttv.to/anime/overflow/"
+      },
+      {
+        "key": "5teen-titans-go",
+        "title": "5Teen Titans Go!",
+        "url": "https://animesalttv.to/anime/teen-titans-go/"
+      },
+      {
+        "key": "6scum-of-the-brave",
+        "title": "6Scum of the Brave",
+        "url": "https://animesalttv.to/anime/scum-of-the-brave/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      11,
+      20,
+      144,
+      37
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animestars": {
+    "categories": [
+      {
+        "key": "rubrique",
+        "title": "Онгоинги",
+        "url": "https://animestars.fun/ongoing/"
+      },
+      {
+        "key": "100",
+        "title": "ТОП 100 аниме",
+        "url": "https://animestars.fun/top100.html"
+      },
+      {
+        "key": "rubrique-2",
+        "title": "аниме-сериалы",
+        "url": "https://animestars.fun/series/"
+      },
+      {
+        "key": "rubrique-3",
+        "title": "аниме-фильмы",
+        "url": "https://animestars.fun/movies/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      61,
+      108,
+      59,
+      69
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animesuge": {
+    "categories": [
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://anisuge.ro/genres/action/"
+      },
+      {
+        "key": "action-adventure",
+        "title": "Action & Adventure",
+        "url": "https://anisuge.ro/genres/action-adventure/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://anisuge.ro/genres/adventure/"
+      },
+      {
+        "key": "animation",
+        "title": "Animation",
+        "url": "https://anisuge.ro/genres/animation/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      24,
+      16,
+      24,
+      22
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animesultra": {
+    "categories": [
+      {
+        "key": "catalogue",
+        "title": "Catalogue",
+        "url": "https://ww.animesultra.space/catalog"
+      },
+      {
+        "key": "tout-voir",
+        "title": "Tout voir →",
+        "url": "https://ww.animesultra.space/trending"
+      },
+      {
+        "key": "https-ww-animesultra-space-anime",
+        "title": "Overgeared",
+        "url": "https://ww.animesultra.space/anime/overgeared"
+      },
+      {
+        "key": "https-ww-animesultra-space-anime-2",
+        "title": "One Piece",
+        "url": "https://ww.animesultra.space/anime/one-piece"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      28,
+      34,
+      28,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animevost": {
+    "categories": [
+      {
+        "key": "episodes",
+        "title": "Épisodes",
+        "url": "https://animevost.fr/episodes"
+      },
+      {
+        "key": "top",
+        "title": "Top",
+        "url": "https://animevost.fr/top"
+      },
+      {
+        "key": "https-animevost-fr-anime-shingek",
+        "title": "Shingeki No Kyojin",
+        "url": "https://animevost.fr/anime/shingeki-no-kyojin"
+      },
+      {
+        "key": "https-animevost-fr-anime-jujutsu",
+        "title": "Jujutsu Kaisen",
+        "url": "https://animevost.fr/anime/jujutsu-kaisen"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      37,
+      53,
+      33,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animevostfr": {
+    "categories": [
+      {
+        "key": "episodes",
+        "title": "Épisodes",
+        "url": "https://animevost.fr/episodes"
+      },
+      {
+        "key": "top",
+        "title": "Top",
+        "url": "https://animevost.fr/top"
+      },
+      {
+        "key": "https-animevost-fr-anime-shingek",
+        "title": "Shingeki No Kyojin",
+        "url": "https://animevost.fr/anime/shingeki-no-kyojin"
+      },
+      {
+        "key": "https-animevost-fr-anime-jujutsu",
+        "title": "Jujutsu Kaisen",
+        "url": "https://animevost.fr/anime/jujutsu-kaisen"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      37,
+      53,
+      33,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "animeworld": {
+    "categories": [
+      {
+        "key": "arti-marziali",
+        "title": "Arti Marziali",
+        "url": "https://www.animeworld.ac/genre/arti-marziali"
+      },
+      {
+        "key": "avanguardia",
+        "title": "Avanguardia",
+        "url": "https://www.animeworld.ac/genre/avanguardia"
+      },
+      {
+        "key": "avventura",
+        "title": "Avventura",
+        "url": "https://www.animeworld.ac/genre/adventure"
+      },
+      {
+        "key": "azione",
+        "title": "Azione",
+        "url": "https://www.animeworld.ac/genre/action"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      77,
+      77,
+      76,
+      77
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "aniwatch": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://aniwatch.one/type/movie"
+      },
+      {
+        "key": "tv-series",
+        "title": "TV Series",
+        "url": "https://aniwatch.one/type/tv"
+      },
+      {
+        "key": "most-popular",
+        "title": "Most Popular",
+        "url": "https://aniwatch.one/most-popular"
+      },
+      {
+        "key": "top-airing",
+        "title": "Top Airing",
+        "url": "https://aniwatch.one/top-airing"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      56,
+      57,
+      46,
+      56
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "aniwaves": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://aniwaves.org/trending/"
+      },
+      {
+        "key": "new-release",
+        "title": "New Release",
+        "url": "https://aniwaves.org/newest/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      39,
+      39
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "anysex": {
+    "categories": [
+      {
+        "key": "videos-de-sexe",
+        "title": "Vidéos de sexe",
+        "url": "https://fr.anysex.com/videos/"
+      },
+      {
+        "key": "meilleures-videos",
+        "title": "Meilleures vidéos",
+        "url": "https://fr.anysex.com/videos/best/"
+      },
+      {
+        "key": "nouvelles-videos",
+        "title": "Nouvelles vidéos",
+        "url": "https://fr.anysex.com/videos/new/"
+      },
+      {
+        "key": "les-plus-vues",
+        "title": "Les plus vues",
+        "url": "https://fr.anysex.com/videos/most-viewed/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      87,
+      257,
+      49,
+      56
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "asianpinay": {
+    "categories": [
+      {
+        "key": "full-movies",
+        "title": "Full Movies",
+        "url": "https://asianpinay.asia/category/sexy-movies/"
+      },
+      {
+        "key": "https-asianpinay-asia-ang-pabuya",
+        "title": "Ang Pabuya Enigmatic Tv",
+        "url": "https://asianpinay.asia/ang-pabuya-enigmatic-tv/"
+      },
+      {
+        "key": "https-asianpinay-asia-ron-angele",
+        "title": "Ron Angeles Leaked Video",
+        "url": "https://asianpinay.asia/ron-angeles-leaked-video/"
+      },
+      {
+        "key": "https-asianpinay-asia-gil-cuerva",
+        "title": "Gil Cuerva Leaked Video",
+        "url": "https://asianpinay.asia/gil-cuerva-leaked-video/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      41,
+      23,
+      24,
+      24
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "asurascans": {
+    "categories": [
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://asurascans.com/browse"
+      },
+      {
+        "key": "browse-2",
+        "title": "Browse",
+        "url": "https://asurascans.com/browse/comics"
+      },
+      {
+        "key": "comics",
+        "title": "Comics",
+        "url": "https://asurascans.com/series-ranking"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      24,
+      24,
+      34
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "azmovies": {
+    "categories": [
+      {
+        "key": "featured-movies",
+        "title": "Featured Movies",
+        "url": "https://www.azmovies.net/featured-movies"
+      },
+      {
+        "key": "new-movies",
+        "title": "New Movies",
+        "url": "https://www.azmovies.net/new-movies"
+      },
+      {
+        "key": "popular-movies",
+        "title": "Popular Movies",
+        "url": "https://www.azmovies.net/popular-movies"
+      },
+      {
+        "key": "top-rated-movies",
+        "title": "Top Rated Movies",
+        "url": "https://www.azmovies.net/top-rated-movies"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "badtv": {
+    "categories": [
+      {
+        "key": "altyaz-l",
+        "title": "Altyazılı",
+        "url": "https://www.badtv.net/dats/altyazili-porno/"
+      },
+      {
+        "key": "filmler",
+        "title": "Filmler",
+        "url": "https://www.badtv.net/dats/filmler-yeni/"
+      },
+      {
+        "key": "pornhub",
+        "title": "Pornhub",
+        "url": "https://www.badtv.net/dats/pornhub-2/"
+      },
+      {
+        "key": "porntube",
+        "title": "Porntube",
+        "url": "https://www.badtv.net/dats/porntube/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      62,
+      56,
+      52,
+      59
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "bflix": {
+    "categories": [
+      {
+        "key": "drama",
+        "title": "Drama",
+        "url": "https://bbflix.one/genre/drama/"
+      },
+      {
+        "key": "comedy",
+        "title": "Comedy",
+        "url": "https://bbflix.one/genre/comedy/"
+      },
+      {
+        "key": "thriller",
+        "title": "Thriller",
+        "url": "https://bbflix.one/genre/thriller/"
+      },
+      {
+        "key": "documentary",
+        "title": "Documentary",
+        "url": "https://bbflix.one/genre/documentary/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      56,
+      58,
+      58,
+      58
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "bigporn": {
+    "categories": [
+      {
+        "key": "adultery",
+        "title": "Adultery",
+        "url": "https://www.bigporn.com/tag-adultery/1.html"
+      },
+      {
+        "key": "on-top",
+        "title": "On Top",
+        "url": "https://www.bigporn.com/tag-on%20top/1.html"
+      },
+      {
+        "key": "topless",
+        "title": "topless",
+        "url": "https://www.bigporn.com/tag-topless/1.html"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.bigporn.com/pornstars.html"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      242,
+      231,
+      230,
+      759
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "blogdepelis": {
+    "categories": [
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://blogdepelis.net/category/series"
+      },
+      {
+        "key": "anime",
+        "title": "Anime",
+        "url": "https://blogdepelis.net/category/anime"
+      },
+      {
+        "key": "disney",
+        "title": "Disney",
+        "url": "https://blogdepelis.net/peliculas-disney-a-z"
+      },
+      {
+        "key": "peliculas-de-pokemon",
+        "title": "Películas de Pokémon",
+        "url": "https://blogdepelis.net/peliculas-de-pokemon"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      35,
+      35,
+      335,
+      38
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "brokestraightboys": {
+    "categories": [
+      {
+        "key": "scenes",
+        "title": "Scenes",
+        "url": "https://www.brokestraightboys.com/episodes.php"
+      },
+      {
+        "key": "bsb-television-show",
+        "title": "BSB Television Show",
+        "url": "https://www.brokestraightboys.com/tv.php"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      70,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "cineb": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://cineb.ca/all-movies"
+      },
+      {
+        "key": "tv-shows",
+        "title": "TV Shows",
+        "url": "https://cineb.ca/series"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      57,
+      57
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "cinefreak": {
+    "categories": [
+      {
+        "key": "web-series",
+        "title": "Web Series",
+        "url": "https://cinefreak.net/web-series/"
+      },
+      {
+        "key": "bangla-movies",
+        "title": "Bangla Movies",
+        "url": "https://cinefreak.net/bangla-movies/"
+      },
+      {
+        "key": "hindi-movies",
+        "title": "Hindi Movies",
+        "url": "https://cinefreak.net/hindi-movies/"
+      },
+      {
+        "key": "english-movies",
+        "title": "English Movies",
+        "url": "https://cinefreak.net/english-movies/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      44,
+      46,
+      46,
+      44
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "cinemaflix": {
+    "categories": [
+      {
+        "key": "request-tv-series",
+        "title": "Request TV Series",
+        "url": "https://cinemaflix.org/lang-eng-rq-series/"
+      },
+      {
+        "key": "christopher-meloni",
+        "title": "Christopher Meloni",
+        "url": "https://cinemaflix.org/cast/christopher-meloni/"
+      },
+      {
+        "key": "kathryn-newton",
+        "title": "Kathryn Newton",
+        "url": "https://cinemaflix.org/cast/kathryn-newton/"
+      },
+      {
+        "key": "christophe-gans",
+        "title": "Christophe Gans",
+        "url": "https://cinemaflix.org/director/christophe-gans/"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      17,
+      42,
+      60,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "cinetimes": {
+    "categories": [
+      {
+        "key": "genres",
+        "title": "Genres",
+        "url": "https://cinetimes.org/en/genres/"
+      },
+      {
+        "key": "see-more",
+        "title": "See more",
+        "url": "https://cinetimes.org/en/popular"
+      },
+      {
+        "key": "see-more-2",
+        "title": "See more",
+        "url": "https://cinetimes.org/en/tv-shows"
+      },
+      {
+        "key": "wikipedia-collection",
+        "title": "Wikipedia Collection",
+        "url": "https://cinetimes.org/en/wikipedia-films/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      87,
+      44,
+      47,
+      63
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "cornhub": {
+    "categories": [
+      {
+        "key": "https-cornhub-website-video-ch8f",
+        "title": "Ch8ff481b71afad",
+        "url": "https://cornhub.website/video/ch8ff481b71afad"
+      },
+      {
+        "key": "https-cornhub-website-video-ch33",
+        "title": "Ch338e7aeae5bbc",
+        "url": "https://cornhub.website/video/ch338e7aeae5bbc"
+      },
+      {
+        "key": "cvideos",
+        "title": "CVideos",
+        "url": "https://cornhub.website/model/cvideos"
+      },
+      {
+        "key": "https-cornhub-website-video-chc4",
+        "title": "Chc4b07bc66bda7",
+        "url": "https://cornhub.website/video/chc4b07bc66bda7"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      10,
+      10,
+      12,
+      10
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "documentaryarea": {
+    "categories": [
+      {
+        "key": "all-series",
+        "title": "All Series",
+        "url": "https://www.documentaryarea.com/series.php"
+      },
+      {
+        "key": "newly-added",
+        "title": "Newly Added",
+        "url": "https://www.documentaryarea.com/results-recent.php"
+      },
+      {
+        "key": "views",
+        "title": "Views",
+        "url": "https://www.documentaryarea.com/results-mostviewed.php"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      53,
+      58,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "documentaryheaven": {
+    "categories": [
+      {
+        "key": "top-100",
+        "title": "Top 100",
+        "url": "https://documentaryheaven.com/popular/"
+      },
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://documentaryheaven.com/category/movies/"
+      },
+      {
+        "key": "news-politics",
+        "title": "News & Politics",
+        "url": "https://documentaryheaven.com/category/news-politics/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      118,
+      28,
+      28
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "documentarynet": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://documentary.net/video/"
+      },
+      {
+        "key": "topics",
+        "title": "Topics",
+        "url": "https://documentary.net/topics/"
+      },
+      {
+        "key": "autoplay",
+        "title": "Autoplay",
+        "url": "https://documentary.net/autoplay/"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://documentary.net/trending-content/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      49,
+      18,
+      16,
+      96
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "doeda": {
+    "categories": [
+      {
+        "key": "18-yas",
+        "title": "18+ Yaş",
+        "url": "https://www.doeda.one/category/18-yas-pornosu/"
+      },
+      {
+        "key": "3d",
+        "title": "3D",
+        "url": "https://www.doeda.one/category/3d-porno-sex/"
+      },
+      {
+        "key": "480p",
+        "title": "480p",
+        "url": "https://www.doeda.one/category/480p-pornos/"
+      },
+      {
+        "key": "69",
+        "title": "69",
+        "url": "https://www.doeda.one/category/69-porno-izle/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      69,
+      69,
+      69,
+      69
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "donghuastream": {
+    "categories": [
+      {
+        "key": "https-donghuastream-global-anime",
+        "title": "Wuhun Continent",
+        "url": "https://donghuastream.global/anime/wuhun-continent/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://donghuastream.global/genres/action/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://donghuastream.global/genres/adventure/"
+      },
+      {
+        "key": "fantasy",
+        "title": "Fantasy",
+        "url": "https://donghuastream.global/genres/fantasy/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      25,
+      23,
+      23,
+      23
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "dorcel": {
+    "categories": [
+      {
+        "key": "films",
+        "title": "Films",
+        "url": "https://www.dorcelvision.com/fr/films/"
+      },
+      {
+        "key": "collections",
+        "title": "Collections",
+        "url": "https://www.dorcelvision.com/fr/series/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      52,
+      200
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "dramacool": {
+    "categories": [
+      {
+        "key": "movie-list",
+        "title": "Movie List",
+        "url": "https://dramacool.net.kg/movie-list.html"
+      },
+      {
+        "key": "chinese-movies",
+        "title": "Chinese Movies",
+        "url": "https://dramacool.net.kg/country/chinese-movies.html"
+      },
+      {
+        "key": "hong-kong-movies",
+        "title": "Hong Kong Movies",
+        "url": "https://dramacool.net.kg/country/hong-kong-movies.html"
+      },
+      {
+        "key": "japanese-movies",
+        "title": "Japanese Movies",
+        "url": "https://dramacool.net.kg/country/japanese-movies.html"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      60,
+      60,
+      41,
+      60
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "efukt": {
+    "categories": [
+      {
+        "key": "video-series",
+        "title": "VIDEO SERIES",
+        "url": "https://efukt.com/series/"
+      },
+      {
+        "key": "the-worst-of-pornhub",
+        "title": "The Worst of Pornhub",
+        "url": "https://efukt.com/series/the-worst-of-pornhub-23/"
+      },
+      {
+        "key": "public-degeneracy",
+        "title": "Public Degeneracy",
+        "url": "https://efukt.com/series/public-degeneracy-17/"
+      },
+      {
+        "key": "more",
+        "title": "more",
+        "url": "https://efukt.com/series/camtastrophes-19/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      28,
+      35,
+      39,
+      38
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "ehentai": {
+    "categories": [
+      {
+        "key": "popular",
+        "title": "Popular",
+        "url": "https://e-hentai.org/popular"
+      },
+      {
+        "key": "toplists",
+        "title": "Toplists",
+        "url": "https://e-hentai.org/toplist.php"
+      },
+      {
+        "key": "news",
+        "title": "News",
+        "url": "https://e-hentai.org/news.php"
+      },
+      {
+        "key": "tyanimedirty",
+        "title": "TyAnimeDirty",
+        "url": "https://e-hentai.org/uploader/TyAnimeDirty"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      110,
+      87,
+      10,
+      31
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "epawg": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://epawg.com/latest-updates/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://epawg.com/top-rated/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://epawg.com/most-popular/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      28,
+      30,
+      30
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "eporner": {
+    "categories": [
+      {
+        "key": "best-videos",
+        "title": "Best Videos",
+        "url": "https://www.eporner.com/best-videos/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top rated",
+        "url": "https://www.eporner.com/top-rated/"
+      },
+      {
+        "key": "vr-porn",
+        "title": "VR Porn",
+        "url": "https://www.eporner.com/cat/vr-porn/"
+      },
+      {
+        "key": "russian",
+        "title": "Russian",
+        "url": "https://www.eporner.com/tag/russian-porn/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      110,
+      102,
+      114,
+      136
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "eroticmv": {
+    "categories": [
+      {
+        "key": "newage-erotica",
+        "title": "Newage Erotica",
+        "url": "https://eroticmv.me/category/newage-erotica"
+      },
+      {
+        "key": "classic-porn",
+        "title": "Classic Porn",
+        "url": "https://eroticmv.me/category/classic-porn"
+      },
+      {
+        "key": "newage-porn",
+        "title": "Newage Porn",
+        "url": "https://eroticmv.me/category/newage-porn"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      37,
+      37,
+      30
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "evooli": {
+    "categories": [
+      {
+        "key": "porno-izle",
+        "title": "Porno izle",
+        "url": "https://www.evooli.com/porno-izle-o/"
+      },
+      {
+        "key": "hd",
+        "title": "HD",
+        "url": "https://www.evooli.com/hd-porno-i/"
+      },
+      {
+        "key": "turk",
+        "title": "Türk",
+        "url": "https://www.evooli.com/turk-porno-i/"
+      },
+      {
+        "key": "turbanl",
+        "title": "Türbanlı",
+        "url": "https://www.evooli.com/turbanli-porno-i/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      45,
+      45,
+      55,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "familyporn": {
+    "categories": [
+      {
+        "key": "popular",
+        "title": "Popular",
+        "url": "https://familypornhd.com/popular/"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://familypornhd.com/trending/"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://familypornhd.com/pornstars/"
+      },
+      {
+        "key": "moms-teach-sex",
+        "title": "Moms Teach Sex",
+        "url": "https://familypornhd.com/category/momsteachsexpornvideo/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      32,
+      32,
+      34,
+      41
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "fapgoat": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://fapgoat.com/most-popular/"
+      },
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://fapgoat.com/latest-updates/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      40,
+      79
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "filmsforaction": {
+    "categories": [
+      {
+        "key": "https-www-filmsforaction-org-tre",
+        "title": "Trending",
+        "url": "https://www.filmsforaction.org/trending/"
+      },
+      {
+        "key": "trending-videos",
+        "title": "Trending Videos",
+        "url": "https://www.filmsforaction.org/trending-videos/"
+      },
+      {
+        "key": "trending-articles",
+        "title": "Trending Articles",
+        "url": "https://www.filmsforaction.org/trending-articles/"
+      },
+      {
+        "key": "trending-docs",
+        "title": "Trending Docs",
+        "url": "https://www.filmsforaction.org/trending-documentaries/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      157,
+      167,
+      101,
+      136
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "flamecomics": {
+    "categories": [
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://flamecomics.xyz/browse"
+      },
+      {
+        "key": "https-flamecomics-xyz-series-2",
+        "title": "2",
+        "url": "https://flamecomics.xyz/series/2"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://flamecomics.xyz/genre/action"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://flamecomics.xyz/genre/adventure"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      181,
+      324,
+      156,
+      94
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "fourkhdhub": {
+    "categories": [
+      {
+        "key": "latest-movies",
+        "title": "Latest Movies",
+        "url": "https://4khdhub.lol/category/movies/"
+      },
+      {
+        "key": "hindi-movies",
+        "title": "Hindi Movies",
+        "url": "https://4khdhub.lol/category/hindi-movies/"
+      },
+      {
+        "key": "english-movies",
+        "title": "English Movies",
+        "url": "https://4khdhub.lol/category/english-movies/"
+      },
+      {
+        "key": "latest-episodes",
+        "title": "Latest Episodes",
+        "url": "https://4khdhub.lol/category/series/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      28,
+      28,
+      28,
+      28
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "freeporno": {
+    "categories": [
+      {
+        "key": "trends",
+        "title": "Trends",
+        "url": "https://freeporno.xxx/trends/"
+      },
+      {
+        "key": "best-videos",
+        "title": "Best Videos",
+        "url": "https://freeporno.xxx/best-videos"
+      },
+      {
+        "key": "new-videos",
+        "title": "New Videos",
+        "url": "https://freeporno.xxx/new"
+      },
+      {
+        "key": "anime",
+        "title": "Anime",
+        "url": "https://freeporno.xxx/anime"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      109,
+      106,
+      106,
+      86
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "freeuseporn": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://www.freeuseporn.com/videos"
+      },
+      {
+        "key": "mind-control",
+        "title": "Mind Control",
+        "url": "https://www.freeuseporn.com/videos/mind-control"
+      },
+      {
+        "key": "general-freeuse",
+        "title": "General Freeuse",
+        "url": "https://www.freeuseporn.com/videos/general-freeuse"
+      },
+      {
+        "key": "free-service",
+        "title": "Free Service",
+        "url": "https://www.freeuseporn.com/videos/free-service"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      31,
+      31,
+      31,
+      31
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "frenchstream": {
+    "categories": [
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://fs3.site/films/actions/"
+      },
+      {
+        "key": "aventure",
+        "title": "Aventure",
+        "url": "https://fs3.site/films/aventures/"
+      },
+      {
+        "key": "animation",
+        "title": "Animation",
+        "url": "https://fs3.site/films/animations/"
+      },
+      {
+        "key": "biopic",
+        "title": "Biopic",
+        "url": "https://fs3.site/films/biopics/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      55,
+      55,
+      55,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "goojara": {
+    "categories": [
+      {
+        "key": "news",
+        "title": "News",
+        "url": "https://moviesfree.cv/category/news/"
+      },
+      {
+        "key": "tv-movie",
+        "title": "TV Movie",
+        "url": "https://moviesfree.cv/category/tv-movie/"
+      },
+      {
+        "key": "new-zealand",
+        "title": "New Zealand",
+        "url": "https://moviesfree.cv/country/new-zealand/"
+      },
+      {
+        "key": "latvia",
+        "title": "Latvia",
+        "url": "https://moviesfree.cv/country/latvia/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      30,
+      43,
+      43,
+      24
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hdeasyporn": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.hd-easyporn.com/pornstars/"
+      },
+      {
+        "key": "most-viewed-movies",
+        "title": "Most viewed movies",
+        "url": "https://www.hd-easyporn.com/most-viewed-porn-movies/"
+      },
+      {
+        "key": "top-rated-movies",
+        "title": "Top rated movies",
+        "url": "https://www.hd-easyporn.com/top-rated-porn-movies/"
+      },
+      {
+        "key": "https-www-hd-easyporn-com-videos",
+        "title": "Sex In The Jungle 905",
+        "url": "https://www.hd-easyporn.com/videos/sex-in-the-jungle-905/"
+      }
+    ],
+    "pageMode": "query-p",
+    "observedCards": [
+      64,
+      58,
+      57,
+      74
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hdss": {
+    "categories": [
+      {
+        "key": "tous-les-films",
+        "title": "Tous Les Films",
+        "url": "https://www.hdss.art/films/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://www.hdss.art/films/action/"
+      },
+      {
+        "key": "animation",
+        "title": "Animation",
+        "url": "https://www.hdss.art/films/animation/"
+      },
+      {
+        "key": "aventure",
+        "title": "Aventure",
+        "url": "https://www.hdss.art/films/aventure/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "heavyr": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://www.heavy-r.com/videos/"
+      },
+      {
+        "key": "amateur",
+        "title": "#AMATEUR",
+        "url": "https://www.heavy-r.com/free_porn/amateur.html"
+      },
+      {
+        "key": "anal",
+        "title": "#ANAL",
+        "url": "https://www.heavy-r.com/free_porn/anal.html"
+      },
+      {
+        "key": "asian",
+        "title": "#ASIAN",
+        "url": "https://www.heavy-r.com/free_porn/asian.html"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      121,
+      77,
+      75,
+      72
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaibear": {
+    "categories": [
+      {
+        "key": "hentai",
+        "title": "🐻Hentai",
+        "url": "https://hentaibear.com/category/hentai/"
+      },
+      {
+        "key": "https-hentaibear-com-3d-animated",
+        "title": "3d Animated Porn 4",
+        "url": "https://hentaibear.com/3d-animated-porn-4/"
+      },
+      {
+        "key": "anime",
+        "title": "anime",
+        "url": "https://hentaibear.com/tag/anime/"
+      },
+      {
+        "key": "hentai-2",
+        "title": "hentai",
+        "url": "https://hentaibear.com/tag/hentai/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      43,
+      37,
+      55,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaibee": {
+    "categories": [
+      {
+        "key": "koni-nqka",
+        "title": "koni nqka",
+        "url": "https://www.hentaibee.net/trends/koni%20nqka.html"
+      },
+      {
+        "key": "f-force",
+        "title": "f force",
+        "url": "https://www.hentaibee.net/trends/f%20force.html"
+      },
+      {
+        "key": "ghensim-impact",
+        "title": "ghensim impact",
+        "url": "https://www.hentaibee.net/trends/ghensim%20impact.html"
+      },
+      {
+        "key": "dragon-ilulu",
+        "title": "dragon ilulu",
+        "url": "https://www.hentaibee.net/trends/dragon%20ilulu.html"
+      }
+    ],
+    "pageMode": "query-p",
+    "observedCards": [
+      88,
+      86,
+      86,
+      87
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaicloud": {
+    "categories": [
+      {
+        "key": "https-www-hentaicloud-com-videos",
+        "title": "Videos",
+        "url": "https://www.hentaicloud.com/videos"
+      },
+      {
+        "key": "uncensored-hentai",
+        "title": "Uncensored Hentai",
+        "url": "https://www.hentaicloud.com/videos/uncensored-hentai"
+      },
+      {
+        "key": "monster-girl-hentai",
+        "title": "Monster Girl Hentai",
+        "url": "https://www.hentaicloud.com/videos/monster-girl"
+      },
+      {
+        "key": "schoolgirl-hentai",
+        "title": "Schoolgirl Hentai",
+        "url": "https://www.hentaicloud.com/videos/schoolgirl"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      71,
+      71,
+      71,
+      71
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaidude": {
+    "categories": [
+      {
+        "key": "upload",
+        "title": "Upload",
+        "url": "https://hentaidude.pro/ask-for-a-hentai-video/"
+      },
+      {
+        "key": "hanime",
+        "title": "Hanime",
+        "url": "https://hentaidude.pro/tag/hanime-tv/"
+      },
+      {
+        "key": "hentai-haven",
+        "title": "Hentai Haven",
+        "url": "https://hentaidude.pro/tag/hentai-haven/"
+      },
+      {
+        "key": "latest-hentai",
+        "title": "Latest Hentai",
+        "url": "https://hentaidude.pro/latest-hentai/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      11,
+      31,
+      31,
+      31
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaifox": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://hentaifox.com/parody/naruto-hentai/"
+      },
+      {
+        "key": "latest-2",
+        "title": "Latest",
+        "url": "https://hentaifox.com/parody/my-hero-academia-hentai/"
+      },
+      {
+        "key": "latest-3",
+        "title": "Latest",
+        "url": "https://hentaifox.com/parody/dragon-ball-z-hentai/"
+      },
+      {
+        "key": "latest-4",
+        "title": "Latest",
+        "url": "https://hentaifox.com/parody/one-piece-hentai/"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      22,
+      22,
+      22,
+      22
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaihaven": {
+    "categories": [
+      {
+        "key": "femdom",
+        "title": "Femdom",
+        "url": "https://hentaihaven.com/genre/femdom/"
+      },
+      {
+        "key": "milf",
+        "title": "Milf",
+        "url": "https://hentaihaven.com/genre/milf/"
+      },
+      {
+        "key": "yaoi",
+        "title": "Yaoi",
+        "url": "https://hentaihaven.com/genre/yaoi/"
+      },
+      {
+        "key": "tentacle",
+        "title": "Tentacle",
+        "url": "https://hentaihaven.com/genre/tentacle/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      43,
+      43,
+      37,
+      43
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaihub": {
+    "categories": [
+      {
+        "key": "uncensored",
+        "title": "Uncensored",
+        "url": "https://hentaihub.xxx/genre/uncensored-hentai/"
+      },
+      {
+        "key": "tentacle",
+        "title": "Tentacle",
+        "url": "https://hentaihub.xxx/genre/tentacle/"
+      },
+      {
+        "key": "futa",
+        "title": "Futa",
+        "url": "https://hentaihub.xxx/genre/futanari/"
+      },
+      {
+        "key": "harem",
+        "title": "Harem",
+        "url": "https://hentaihub.xxx/genre/harem/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      166,
+      165,
+      166,
+      165
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaiking": {
+    "categories": [
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://hentaiking.com/browse"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://hentaiking.com/trending"
+      },
+      {
+        "key": "top-hentai",
+        "title": "Top Hentai",
+        "url": "https://hentaiking.com/top-hentai"
+      },
+      {
+        "key": "henta-series",
+        "title": "Henta Series",
+        "url": "https://hentaiking.com/hentai"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      67,
+      42,
+      34,
+      43
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaimama": {
+    "categories": [
+      {
+        "key": "milf-hentai",
+        "title": "Milf Hentai",
+        "url": "https://hentaimama.xxx/serie/milf/"
+      },
+      {
+        "key": "incest-hentai",
+        "title": "Incest Hentai",
+        "url": "https://hentaimama.xxx/serie/incest-hentai/"
+      },
+      {
+        "key": "harem",
+        "title": "Harem",
+        "url": "https://hentaimama.xxx/serie/harem/"
+      },
+      {
+        "key": "furry",
+        "title": "Furry",
+        "url": "https://hentaimama.xxx/serie/furry/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      22,
+      22,
+      22,
+      23
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaimoon": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://hentai-moon.com/latest-updates/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://hentai-moon.com/top-rated/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://hentai-moon.com/most-populars/"
+      },
+      {
+        "key": "hentai-series",
+        "title": "Hentai Series",
+        "url": "https://hentai-moon.com/series/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      45,
+      45,
+      46,
+      37
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaiocean": {
+    "categories": [
+      {
+        "key": "genres",
+        "title": "Genres",
+        "url": "https://hentaiocean.com/genre"
+      },
+      {
+        "key": "view",
+        "title": "View",
+        "url": "https://hentaiocean.com/view/recent-releases"
+      },
+      {
+        "key": "view-2",
+        "title": "View",
+        "url": "https://hentaiocean.com/view/newly-added"
+      },
+      {
+        "key": "milf-hentai",
+        "title": "Milf Hentai",
+        "url": "https://hentaiocean.com/genre/Milf"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      26,
+      295,
+      818,
+      53
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaiplay": {
+    "categories": [
+      {
+        "key": "hentai-list",
+        "title": "Hentai List",
+        "url": "https://hentaiplay.net/hentai-list/"
+      },
+      {
+        "key": "upcoming-hentai-december",
+        "title": "Upcoming Hentai December",
+        "url": "https://hentaiplay.net/upcoming-hentai-releases/"
+      },
+      {
+        "key": "hentai-anime",
+        "title": "Hentai Anime",
+        "url": "https://hentaiplay.net/hentai/episodes/"
+      },
+      {
+        "key": "dark-skin",
+        "title": "Dark Skin",
+        "url": "https://hentaiplay.net/genre/dark-skin/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      839,
+      20,
+      31,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaistream": {
+    "categories": [
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://hentaistream.xxx/trending/"
+      },
+      {
+        "key": "genres",
+        "title": "Genres",
+        "url": "https://hentaistream.xxx/genres/"
+      },
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://hentaistream.xxx/series/"
+      },
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://hentaistream.xxx/browse/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      50,
+      70,
+      51,
+      77
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaisun": {
+    "categories": [
+      {
+        "key": "ntr",
+        "title": "NTR",
+        "url": "https://www.hentaisun.com/genres/ntr/"
+      },
+      {
+        "key": "https-www-hentaisun-com-manga-ta",
+        "title": "Taming My New Sister",
+        "url": "https://www.hentaisun.com/manga/taming-my-new-sister/"
+      },
+      {
+        "key": "adult",
+        "title": "Adult ผู้ใหญ่",
+        "url": "https://www.hentaisun.com/genres/adult/"
+      },
+      {
+        "key": "drama",
+        "title": "Drama",
+        "url": "https://www.hentaisun.com/genres/drama/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      12,
+      54,
+      12,
+      12
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaitube": {
+    "categories": [
+      {
+        "key": "list-of-hentais",
+        "title": "List of Hentais",
+        "url": "https://www.hentaitube.online/hentai-list/"
+      },
+      {
+        "key": "uncensored-hentai",
+        "title": "Uncensored Hentai",
+        "url": "https://www.hentaitube.online/genre/uncensored/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://www.hentaitube.online/genre/action/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://www.hentaitube.online/genre/adventure/"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      95,
+      86,
+      83,
+      93
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaitv": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://hentai.tv/trending"
+      },
+      {
+        "key": "browse-hentai",
+        "title": "Browse Hentai",
+        "url": "https://hentai.tv/browse"
+      },
+      {
+        "key": "genres",
+        "title": "Genres",
+        "url": "https://hentai.tv/genres"
+      },
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://hentai.tv/series"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      15,
+      15,
+      105,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaivideo": {
+    "categories": [
+      {
+        "key": "full-episode",
+        "title": "Full Episode",
+        "url": "https://www.hentaivideo.tv/videos/full-episode"
+      },
+      {
+        "key": "3d",
+        "title": "3D",
+        "url": "https://www.hentaivideo.tv/videos/3d"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://www.hentaivideo.tv/videos/action"
+      },
+      {
+        "key": "anal",
+        "title": "Anal",
+        "url": "https://www.hentaivideo.tv/videos/anal"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      41,
+      33,
+      41,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaivostfr": {
+    "categories": [
+      {
+        "key": "non-censure",
+        "title": "Non Censuré",
+        "url": "https://hentaivostfr.xyz/genres/sans-censure"
+      },
+      {
+        "key": "milf",
+        "title": "MILF",
+        "url": "https://hentaivostfr.xyz/genres/femmes-mures"
+      },
+      {
+        "key": "harem",
+        "title": "Harem",
+        "url": "https://hentaivostfr.xyz/genres/harem"
+      },
+      {
+        "key": "ntr",
+        "title": "NTR",
+        "url": "https://hentaivostfr.xyz/genres/ntr"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hentaiworld": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://hentaiworld.tv/trending"
+      },
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://hentaiworld.tv/new-releases"
+      },
+      {
+        "key": "https-hentaiworld-tv-series-anem",
+        "title": "Anemone",
+        "url": "https://hentaiworld.tv/series/anemone"
+      },
+      {
+        "key": "https-hentaiworld-tv-series-kaji",
+        "title": "Kajitsu The Animation",
+        "url": "https://hentaiworld.tv/series/kajitsu-the-animation"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      34,
+      34,
+      12,
+      13
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hianime": {
+    "categories": [
+      {
+        "key": "tv-series",
+        "title": "TV series",
+        "url": "https://hianime.ms/tv"
+      },
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://hianime.ms/movies"
+      },
+      {
+        "key": "all-filters",
+        "title": "All filters",
+        "url": "https://hianime.ms/browse"
+      },
+      {
+        "key": "top-airing",
+        "title": "Top airing",
+        "url": "https://hianime.ms/top-airing"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      50,
+      54,
+      52,
+      48
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hiwebxseries": {
+    "categories": [
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://hiwebxseries.hot/series/"
+      },
+      {
+        "key": "short-films",
+        "title": "Short Films",
+        "url": "https://hiwebxseries.hot/short-films/"
+      },
+      {
+        "key": "angreji-film",
+        "title": "Angreji Film",
+        "url": "https://hiwebxseries.hot/playlist/angreji-film/"
+      },
+      {
+        "key": "video-call",
+        "title": "Video Call",
+        "url": "https://hiwebxseries.hot/playlist/video-call/"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      1235,
+      611,
+      309,
+      306
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "horny69": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://www.horny69.com/videos"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.horny69.com/pornstars"
+      },
+      {
+        "key": "cassie-lenoir",
+        "title": "Cassie Lenoir",
+        "url": "https://www.horny69.com/pornstars/cassie-lenoir"
+      },
+      {
+        "key": "belle-ohara",
+        "title": "Belle OHara",
+        "url": "https://www.horny69.com/pornstars/belle-ohara"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      38,
+      26,
+      11,
+      9
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hstream": {
+    "categories": [
+      {
+        "key": "https-hstream-moe-hentai-otonari",
+        "title": "Otonari No Nie 2",
+        "url": "https://hstream.moe/hentai/otonari-no-nie-2"
+      },
+      {
+        "key": "https-hstream-moe-hentai-otonari-2",
+        "title": "Otonari No Nie 1",
+        "url": "https://hstream.moe/hentai/otonari-no-nie-1"
+      },
+      {
+        "key": "https-hstream-moe-hentai-ntr-kis",
+        "title": "Ntr Kishi 2",
+        "url": "https://hstream.moe/hentai/ntr-kishi-2"
+      },
+      {
+        "key": "https-hstream-moe-hentai-muramat",
+        "title": "Muramata San No Aijou 3",
+        "url": "https://hstream.moe/hentai/muramata-san-no-aijou-3"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      58,
+      58,
+      57,
+      49
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "hustler": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://hustlerunlimited.com/videos/"
+      },
+      {
+        "key": "milfs-on-the-prowl",
+        "title": "MILFs On The Prowl",
+        "url": "https://hustlerunlimited.com/videos/milfs-on-the-prowl/"
+      },
+      {
+        "key": "dark-meat-lovers-5",
+        "title": "Dark Meat Lovers 5",
+        "url": "https://hustlerunlimited.com/videos/dark-meat-lovers-5/"
+      },
+      {
+        "key": "dark-meat-lovers-4",
+        "title": "Dark Meat Lovers 4",
+        "url": "https://hustlerunlimited.com/videos/dark-meat-lovers-4/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      70,
+      38,
+      38,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "internetchicks": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://internetchicks.com/trending/"
+      },
+      {
+        "key": "sophieraiin-porn",
+        "title": "Sophieraiin Porn",
+        "url": "https://internetchicks.com/tag/sophieraiin-porn/"
+      },
+      {
+        "key": "lena-the-plug-porn",
+        "title": "lena the plug porn",
+        "url": "https://internetchicks.com/tag/lena-the-plug-porn/"
+      },
+      {
+        "key": "lena-the-plug-pornhub",
+        "title": "lena the plug pornhub",
+        "url": "https://internetchicks.com/tag/lena-the-plug-pornhub/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      52,
+      45,
+      55,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "ixiporn": {
+    "categories": [
+      {
+        "key": "video-category",
+        "title": "Video Category",
+        "url": "https://ixiporn.live/porn-video-categories"
+      },
+      {
+        "key": "ullu-web-series",
+        "title": "ULLU Web Series",
+        "url": "https://ixiporn.live/tag/ullu-new-web-series"
+      },
+      {
+        "key": "hindi-hot-web-series",
+        "title": "Hindi Hot Web Series",
+        "url": "https://ixiporn.live/category/hindi-hot-web-series"
+      },
+      {
+        "key": "niksindian-porn-video",
+        "title": "Niksindian Porn Video",
+        "url": "https://ixiporn.live/category/niks-indian-porn"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      80,
+      46,
+      46,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "javguru": {
+    "categories": [
+      {
+        "key": "jav",
+        "title": "JAV",
+        "url": "https://jav.guru/category/jav/"
+      },
+      {
+        "key": "by-tag",
+        "title": "BY TAG",
+        "url": "https://jav.guru/jav-tags-list/"
+      },
+      {
+        "key": "by-actress",
+        "title": "BY ACTRESS",
+        "url": "https://jav.guru/jav-actress-list/"
+      },
+      {
+        "key": "by-actor",
+        "title": "BY ACTOR",
+        "url": "https://jav.guru/jav-actors/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      74,
+      470,
+      63,
+      76
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "javmost": {
+    "categories": [
+      {
+        "key": "porn-star",
+        "title": "PORN STAR",
+        "url": "https://www.javpost.net/pornstar/all/"
+      },
+      {
+        "key": "hourly",
+        "title": "Hourly",
+        "url": "https://www.javpost.net/topview"
+      },
+      {
+        "key": "daily",
+        "title": "Daily",
+        "url": "https://www.javpost.net/topdaily"
+      },
+      {
+        "key": "weekly",
+        "title": "Weekly",
+        "url": "https://www.javpost.net/topweek"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      27,
+      56,
+      69,
+      39
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "javseen": {
+    "categories": [
+      {
+        "key": "latest-updates",
+        "title": "Latest Updates",
+        "url": "https://javseen.tv/recent/"
+      },
+      {
+        "key": "jav-sub",
+        "title": "Jav Sub",
+        "url": "https://javseen.tv/jav-sub/"
+      },
+      {
+        "key": "actresses",
+        "title": "Actresses",
+        "url": "https://javseen.tv/pornstar/"
+      },
+      {
+        "key": "popular-jav",
+        "title": "Popular Jav",
+        "url": "https://javseen.tv/popular/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      25,
+      25,
+      75,
+      25
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "justwatch": {
+    "categories": [
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://www.justwatch.com/us/new"
+      },
+      {
+        "key": "see-all-popular-movies",
+        "title": "See all popular movies",
+        "url": "https://www.justwatch.com/us/movies"
+      },
+      {
+        "key": "see-all-popular-tv-shows",
+        "title": "See all popular TV shows",
+        "url": "https://www.justwatch.com/us/tv-shows"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      392,
+      439,
+      432
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "kalite18": {
+    "categories": [
+      {
+        "key": "altyaz-l-porno",
+        "title": "Altyazılı Porno",
+        "url": "https://www.kalite18.net/kategori/altyazili-porno/"
+      },
+      {
+        "key": "amator-porno",
+        "title": "Amatör Porno",
+        "url": "https://www.kalite18.net/kategori/amator-porno/"
+      },
+      {
+        "key": "anal-porno",
+        "title": "Anal Porno",
+        "url": "https://www.kalite18.net/kategori/anal-porno/"
+      },
+      {
+        "key": "anime-porno",
+        "title": "Anime Porno",
+        "url": "https://www.kalite18.net/kategori/anime-porno/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      73,
+      67,
+      66,
+      54
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "kissasian": {
+    "categories": [
+      {
+        "key": "asian-movies",
+        "title": "Asian Movies",
+        "url": "https://kissasianweb.org/movies.html"
+      },
+      {
+        "key": "tv-shows-variety",
+        "title": "TV Shows & Variety",
+        "url": "https://kissasianweb.org/tvshows.html"
+      },
+      {
+        "key": "coming-soon",
+        "title": "Coming Soon",
+        "url": "https://kissasianweb.org/upcoming-series.html"
+      },
+      {
+        "key": "latest-episodes",
+        "title": "Latest Episodes",
+        "url": "https://kissasianweb.org/new-episodes.html"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      38,
+      38,
+      37,
+      38
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "kopeda": {
+    "categories": [
+      {
+        "key": "turkce-altyaz-l",
+        "title": "Türkçe Altyazılı",
+        "url": "https://www.kopeda.com/porno/turkce-altyazili/"
+      },
+      {
+        "key": "anal",
+        "title": "Anal",
+        "url": "https://www.kopeda.com/porno/anal/"
+      },
+      {
+        "key": "brazzers",
+        "title": "Brazzers",
+        "url": "https://www.kopeda.com/porno/brazzers/"
+      },
+      {
+        "key": "rokettube",
+        "title": "Rokettube",
+        "url": "https://www.kopeda.com/porno/rokettube/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      48,
+      48,
+      48,
+      48
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "koreaye": {
+    "categories": [
+      {
+        "key": "turkce-altyaz-l",
+        "title": "Türkçe Altyazılı",
+        "url": "https://pornoanne.com/kategori/turkce-altyazili-porno-3/"
+      },
+      {
+        "key": "hd",
+        "title": "HD",
+        "url": "https://pornoanne.com/kategori/hd-porno-3/"
+      },
+      {
+        "key": "liseli",
+        "title": "Liseli",
+        "url": "https://pornoanne.com/kategori/liseli-porn-3/"
+      },
+      {
+        "key": "olgun",
+        "title": "Olgun",
+        "url": "https://pornoanne.com/kategori/olgun-porn-3/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      58,
+      58,
+      58,
+      58
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "krx18": {
+    "categories": [
+      {
+        "key": "all-18",
+        "title": "All 18+",
+        "url": "https://krx18.com/movies"
+      },
+      {
+        "key": "x-clip",
+        "title": "X Clip",
+        "url": "https://krx18.com/genre/xxx/"
+      },
+      {
+        "key": "eng-sub",
+        "title": "Eng Sub",
+        "url": "https://krx18.com/genre/eng-sub/"
+      },
+      {
+        "key": "korea",
+        "title": "Korea",
+        "url": "https://krx18.com/genre/korea/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      29,
+      57,
+      29,
+      41
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "latanime": {
+    "categories": [
+      {
+        "key": "directorio",
+        "title": "Directorio",
+        "url": "https://latanime.org/animes"
+      },
+      {
+        "key": "oshi-no-ko-s3-latino",
+        "title": "Oshi no Ko S3 Latino",
+        "url": "https://latanime.org/anime/oshi-no-ko-s3-latino"
+      },
+      {
+        "key": "one-piece-latino",
+        "title": "One piece Latino",
+        "url": "https://latanime.org/anime/one-piece-latino"
+      },
+      {
+        "key": "black-clover-latino",
+        "title": "Black Clover Latino",
+        "url": "https://latanime.org/anime/black-clover-latino"
+      }
+    ],
+    "pageMode": "query-p",
+    "observedCards": [
+      37,
+      24,
+      934,
+      190
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "latestpornvideo": {
+    "categories": [
+      {
+        "key": "porn-movie",
+        "title": "Porn Movie",
+        "url": "https://latestpornvideo.com/category/porn-movie/"
+      },
+      {
+        "key": "jav",
+        "title": "JAV",
+        "url": "https://latestpornvideo.com/category/jav/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      27,
+      27
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "letmejerk": {
+    "categories": [
+      {
+        "key": "best",
+        "title": "Best",
+        "url": "https://letmejerk.app/top"
+      },
+      {
+        "key": "categories",
+        "title": "Categories",
+        "url": "https://letmejerk.app/porn"
+      },
+      {
+        "key": "amateur",
+        "title": "Amateur",
+        "url": "https://letmejerk.app/porn/amateur"
+      },
+      {
+        "key": "anal",
+        "title": "Anal",
+        "url": "https://letmejerk.app/porn/anal"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      123,
+      114,
+      133,
+      142
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "maheir": {
+    "categories": [
+      {
+        "key": "turkce-altyaz-l-porno",
+        "title": "Türkçe Altyazılı Porno",
+        "url": "https://maheir.com/category/turkce-altyazili-porno-1/"
+      },
+      {
+        "key": "anne-porno",
+        "title": "Anne Porno",
+        "url": "https://maheir.com/category/anne-porno-2/"
+      },
+      {
+        "key": "olgun-milf-porno",
+        "title": "Olgun – Milf Porno",
+        "url": "https://maheir.com/category/olgun-milf-porno-11/"
+      },
+      {
+        "key": "liseli-porno",
+        "title": "Liseli Porno",
+        "url": "https://maheir.com/category/liseli-porno-16/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      66,
+      66,
+      66,
+      66
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangago": {
+    "categories": [
+      {
+        "key": "top-manga",
+        "title": "Top Manga",
+        "url": "https://www.mangago.me/topmanga/"
+      },
+      {
+        "key": "all-genres",
+        "title": "All Genres",
+        "url": "https://www.mangago.me/genre/all/"
+      },
+      {
+        "key": "https-www-mangago-me-read-manga-",
+        "title": "Someone Stop Her",
+        "url": "https://www.mangago.me/read-manga/someone_stop_her/"
+      },
+      {
+        "key": "https-www-mangago-me-read-manga--2",
+        "title": "Adult Reading Club",
+        "url": "https://www.mangago.me/read-manga/adult_reading_club/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      81,
+      81,
+      27,
+      29
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangahere": {
+    "categories": [
+      {
+        "key": "latest-updates",
+        "title": "Latest Updates",
+        "url": "https://www.mangahere.cc/latest/"
+      },
+      {
+        "key": "more",
+        "title": "more",
+        "url": "https://www.mangahere.cc/trending/"
+      },
+      {
+        "key": "the-new-gate",
+        "title": "The New Gate",
+        "url": "https://www.mangahere.cc/manga/the_new_gate/"
+      },
+      {
+        "key": "more-2",
+        "title": "more",
+        "url": "https://www.mangahere.cc/topic/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      41,
+      56,
+      156,
+      41
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangakalot": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://www.mangagoku.com/manga-list/latest-manga"
+      },
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://www.mangagoku.com/manga-list/new-manga"
+      },
+      {
+        "key": "genres",
+        "title": "Genres",
+        "url": "https://www.mangagoku.com/genre/all"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://www.mangagoku.com/genre/action"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      41,
+      43,
+      40,
+      43
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangaowl": {
+    "categories": [
+      {
+        "key": "romance",
+        "title": "Romance",
+        "url": "https://mangaowl.io/manga-genre-1/romance/"
+      },
+      {
+        "key": "yaoi",
+        "title": "Yaoi",
+        "url": "https://mangaowl.io/manga-genre-1/yaoi/"
+      },
+      {
+        "key": "adult",
+        "title": "Adult",
+        "url": "https://mangaowl.io/manga-genre-1/adult/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://mangaowl.io/manga-genre-1/action/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      38,
+      43,
+      44,
+      27
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangapark": {
+    "categories": [
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://mangapark.tv/manhwa-genre/action/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://mangapark.tv/manhwa-genre/adventure/"
+      },
+      {
+        "key": "aging",
+        "title": "Aging",
+        "url": "https://mangapark.tv/manhwa-genre/aging/"
+      },
+      {
+        "key": "boys",
+        "title": "Boys",
+        "url": "https://mangapark.tv/manhwa-genre/boys/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      38,
+      37,
+      37,
+      37
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangatop": {
+    "categories": [
+      {
+        "key": "trending-manga",
+        "title": "Trending Manga",
+        "url": "https://mangatop.org/trending-manga-year/"
+      },
+      {
+        "key": "manhua",
+        "title": "Manhua",
+        "url": "https://mangatop.org/comic-genre/manhua/"
+      },
+      {
+        "key": "manhwa",
+        "title": "Manhwa",
+        "url": "https://mangatop.org/manhua-genre/manhwa/"
+      },
+      {
+        "key": "martial-arts",
+        "title": "Martial Arts",
+        "url": "https://mangatop.org/comic-genre/martial-arts/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      35,
+      53,
+      53,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangatown": {
+    "categories": [
+      {
+        "key": "latest-releases",
+        "title": "Latest Releases",
+        "url": "https://www.mangatown.com/latest/"
+      },
+      {
+        "key": "read-more",
+        "title": "READ MORE",
+        "url": "https://www.mangatown.com/new/"
+      },
+      {
+        "key": "read-more-2",
+        "title": "READ MORE",
+        "url": "https://www.mangatown.com/latest/romance/"
+      },
+      {
+        "key": "read-more-3",
+        "title": "READ MORE",
+        "url": "https://www.mangatown.com/latest/shounen/"
+      }
+    ],
+    "pageMode": "suffix-page-html",
+    "observedCards": [
+      81,
+      98,
+      82,
+      83
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mangoporn": {
+    "categories": [
+      {
+        "key": "full-length-porn-movies",
+        "title": "Full Length Porn Movies",
+        "url": "https://mangoporn.net/movies/"
+      },
+      {
+        "key": "gay-porn-movies",
+        "title": "⚣Gay Porn Movies",
+        "url": "https://mangoporn.net/genres/gay-porn-movies/"
+      },
+      {
+        "key": "jav",
+        "title": "JAV",
+        "url": "https://mangoporn.net/genres/jav-censored/"
+      },
+      {
+        "key": "jav-uncensored",
+        "title": "✿JAV Uncensored",
+        "url": "https://mangoporn.net/genres/jav-uncensored/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      80,
+      78,
+      73,
+      84
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "megatube": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://www.megatube.xxx/new-videos"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.megatube.xxx/top-videos"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://www.megatube.xxx/popular-videos"
+      },
+      {
+        "key": "top-rated-2",
+        "title": "Top Rated",
+        "url": "https://www.megatube.xxx/top-photos"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      118,
+      123,
+      137,
+      100
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "milfnut": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://milfnut.com/category/trending/"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://milfnut.com/pornstars/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      26,
+      20
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "mmsvibex": {
+    "categories": [
+      {
+        "key": "ai-porn",
+        "title": "AI Porn",
+        "url": "https://mmsvibex.live/actor/ai-porn/"
+      },
+      {
+        "key": "ai-porn-2",
+        "title": "AI Porn",
+        "url": "https://mmsvibex.live/category/ai-porn/"
+      },
+      {
+        "key": "10-videos",
+        "title": "10 videos",
+        "url": "https://mmsvibex.live/tag/10-videos/"
+      },
+      {
+        "key": "100-genuine-video",
+        "title": "100% genuine video",
+        "url": "https://mmsvibex.live/tag/100-genuine-video/"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      26,
+      33,
+      16,
+      15
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "molotov": {
+    "categories": [
+      {
+        "key": "programme-tv-ce-soir",
+        "title": "Programme TV ce soir",
+        "url": "https://www.molotov.tv/fr_fr/programme-tv"
+      },
+      {
+        "key": "regarder-la-tv-en-direct",
+        "title": "Regarder la TV en direct",
+        "url": "https://www.molotov.tv/regarder-tv-direct"
+      },
+      {
+        "key": "regarder-la-tv-en-replay",
+        "title": "Regarder la TV en replay",
+        "url": "https://www.molotov.tv/regarder-tv-replay"
+      },
+      {
+        "key": "https-www-molotov-tv-regarder-tv",
+        "title": "Regarder Tv Gratuite",
+        "url": "https://www.molotov.tv/regarder-tv-gratuite"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      199,
+      165,
+      159,
+      266
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "moviesjoy": {
+    "categories": [
+      {
+        "key": "news",
+        "title": "News",
+        "url": "https://moviesjoytv.org/category/news/"
+      },
+      {
+        "key": "tv-movie",
+        "title": "TV Movie",
+        "url": "https://moviesjoytv.org/category/tv-movie/"
+      },
+      {
+        "key": "new-zealand",
+        "title": "New Zealand",
+        "url": "https://moviesjoytv.org/country/new-zealand/"
+      },
+      {
+        "key": "latvia",
+        "title": "Latvia",
+        "url": "https://moviesjoytv.org/country/latvia/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      30,
+      43,
+      43,
+      24
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "multimovies": {
+    "categories": [
+      {
+        "key": "see-all",
+        "title": "See all",
+        "url": "https://movies.multimovies.org/movies/"
+      },
+      {
+        "key": "see-all-2",
+        "title": "See all",
+        "url": "https://movies.multimovies.org/tvshows/"
+      },
+      {
+        "key": "https-movies-multimovies-org-mov",
+        "title": "Avengers Doomsday",
+        "url": "https://movies.multimovies.org/movies/avengers-doomsday/"
+      },
+      {
+        "key": "https-movies-multimovies-org-mov-2",
+        "title": "Fauzi",
+        "url": "https://movies.multimovies.org/movies/fauzi/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      28,
+      30,
+      40,
+      28
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "musicbrainz": {
+    "categories": [
+      {
+        "key": "top-cd-stubs",
+        "title": "Top CD stubs",
+        "url": "https://musicbrainz.org/cdstub/browse"
+      },
+      {
+        "key": "genre-list",
+        "title": "Genre list",
+        "url": "https://musicbrainz.org/genres"
+      },
+      {
+        "key": "legacy-browser-mode",
+        "title": "legacy browser mode",
+        "url": "https://musicbrainz.org/toggle-legacy-browser"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      857,
+      879,
+      65
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "myanimelist": {
+    "categories": [
+      {
+        "key": "anime-search",
+        "title": "Anime Search",
+        "url": "https://myanimelist.net/anime.php"
+      },
+      {
+        "key": "top-manga",
+        "title": "Top Manga",
+        "url": "https://myanimelist.net/topmanga.php"
+      },
+      {
+        "key": "more",
+        "title": "More",
+        "url": "https://myanimelist.net/news"
+      },
+      {
+        "key": "more-2",
+        "title": "More",
+        "url": "https://myanimelist.net/anime/season"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      139,
+      23,
+      57,
+      28
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "myasiantv": {
+    "categories": [
+      {
+        "key": "movie-list",
+        "title": "Movie List",
+        "url": "https://ww20.myasiantv.es/movie-list/"
+      },
+      {
+        "key": "korean-movie",
+        "title": "Korean Movie",
+        "url": "https://ww20.myasiantv.es/korean-movie/"
+      },
+      {
+        "key": "chinese-movie",
+        "title": "Chinese Movie",
+        "url": "https://ww20.myasiantv.es/chinese-movie/"
+      },
+      {
+        "key": "popular-drama",
+        "title": "Popular Drama",
+        "url": "https://ww20.myasiantv.es/most-popular-drama/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      672,
+      262,
+      200,
+      72
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "nekosama": {
+    "categories": [
+      {
+        "key": "populaires",
+        "title": "Populaires",
+        "url": "https://neko-sama-fr.com/populaires"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://neko-sama-fr.com/genres/action"
+      },
+      {
+        "key": "aventure",
+        "title": "Aventure",
+        "url": "https://neko-sama-fr.com/genres/aventure"
+      },
+      {
+        "key": "comedie",
+        "title": "Comédie",
+        "url": "https://neko-sama-fr.com/genres/comedie"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      331,
+      158,
+      112,
+      128
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "netporn": {
+    "categories": [
+      {
+        "key": "clare-afton",
+        "title": "Clare afton",
+        "url": "https://www.netporn.net/video/clare-afton"
+      },
+      {
+        "key": "akshaya",
+        "title": "Akshaya",
+        "url": "https://www.netporn.net/video/akshaya"
+      },
+      {
+        "key": "mooda-jattana",
+        "title": "Mooda jattana",
+        "url": "https://www.netporn.net/video/mooda-jattana"
+      },
+      {
+        "key": "bikini-public",
+        "title": "Bikini public",
+        "url": "https://www.netporn.net/video/bikini-public"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      31,
+      22,
+      27,
+      30
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "nkiri": {
+    "categories": [
+      {
+        "key": "asian-movies",
+        "title": "Asian Movies",
+        "url": "https://thenkiri.com/category/asian-movies/"
+      },
+      {
+        "key": "visit-movie-page",
+        "title": "Visit Movie Page",
+        "url": "https://thenkiri.com/movies-menu/"
+      },
+      {
+        "key": "visit-series-page",
+        "title": "Visit Series Page",
+        "url": "https://thenkiri.com/tv-series-menu/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      39,
+      30,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "noodlemagazine": {
+    "categories": [
+      {
+        "key": "rikki-six",
+        "title": "rikki six",
+        "url": "https://noodlemagazine.com/video/rikki+six"
+      },
+      {
+        "key": "she-male-fuckgirl",
+        "title": "she male fuckgirl",
+        "url": "https://noodlemagazine.com/video/she+male+fuckgirl"
+      },
+      {
+        "key": "bclark",
+        "title": "bclark",
+        "url": "https://noodlemagazine.com/video/bclark"
+      },
+      {
+        "key": "pijat-ples-ples",
+        "title": "pijat ples ples",
+        "url": "https://noodlemagazine.com/video/pijat+ples+ples"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      47,
+      48,
+      51,
+      47
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "notmik": {
+    "categories": [
+      {
+        "key": "turkce-altyaz-l",
+        "title": "Türkçe Altyazılı",
+        "url": "https://www.notmik.com/porno/turkce-altyazili/"
+      },
+      {
+        "key": "ensest",
+        "title": "Ensest",
+        "url": "https://www.notmik.com/porno/ensest/"
+      },
+      {
+        "key": "anal",
+        "title": "Anal",
+        "url": "https://www.notmik.com/porno/anal/"
+      },
+      {
+        "key": "rokettube",
+        "title": "Rokettube",
+        "url": "https://www.notmik.com/porno/rokettube/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      48,
+      48,
+      48,
+      48
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "onlyjerk": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "LATEST",
+        "url": "https://onlyjerk.net/latest-videos/"
+      },
+      {
+        "key": "top-weekly",
+        "title": "TOP WEEKLY",
+        "url": "https://onlyjerk.net/popular-recent/"
+      },
+      {
+        "key": "random",
+        "title": "RANDOM",
+        "url": "https://onlyjerk.net/random-videos/"
+      },
+      {
+        "key": "videos",
+        "title": "VIDEOS",
+        "url": "https://onlyjerk.net/videos/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      69,
+      75,
+      91,
+      66
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "onlyporn": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://www.onlyporn.tube/videos.php"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.onlyporn.tube/pornstars.php"
+      }
+    ],
+    "pageMode": "query-p",
+    "observedCards": [
+      60,
+      106
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "oploverz": {
+    "categories": [
+      {
+        "key": "lihat-semua",
+        "title": "Lihat Semua",
+        "url": "https://oploverz.sbs/popular"
+      },
+      {
+        "key": "https-oploverz-sbs-series-black-",
+        "title": "Black Clover 2nd Season",
+        "url": "https://oploverz.sbs/series/black-clover-2nd-season"
+      },
+      {
+        "key": "https-oploverz-sbs-series-one-pi",
+        "title": "One Piece",
+        "url": "https://oploverz.sbs/series/one-piece"
+      },
+      {
+        "key": "https-oploverz-sbs-series-kanojo",
+        "title": "Kanojo No Tomodachi",
+        "url": "https://oploverz.sbs/series/kanojo-no-tomodachi"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      34,
+      35,
+      126,
+      33
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "papadustream": {
+    "categories": [
+      {
+        "key": "series",
+        "title": "Séries",
+        "url": "https://v2.papadustream.city/categorie-series/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://v2.papadustream.city/categorie-series/action-s/"
+      },
+      {
+        "key": "animation",
+        "title": "Animation",
+        "url": "https://v2.papadustream.city/categorie-series/animation-s/"
+      },
+      {
+        "key": "aventure",
+        "title": "Aventure",
+        "url": "https://v2.papadustream.city/categorie-series/aventure-s/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      67,
+      67,
+      67,
+      67
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "papystreaming": {
+    "categories": [
+      {
+        "key": "top-100",
+        "title": "TOP 100",
+        "url": "https://papystreaminghd.net/top-100.html"
+      },
+      {
+        "key": "policier",
+        "title": "Policier",
+        "url": "https://papystreaminghd.net/policier-vf/"
+      },
+      {
+        "key": "streamcomplet",
+        "title": "STREAMCOMPLET",
+        "url": "https://papystreaminghd.net/streamcomplet-vf.html"
+      },
+      {
+        "key": "filmstreaming1",
+        "title": "FILMSTREAMING1",
+        "url": "https://papystreaminghd.net/filmstreaming1.html"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      204,
+      80,
+      79,
+      79
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pencurimovie": {
+    "categories": [
+      {
+        "key": "subbed",
+        "title": "Subbed",
+        "url": "https://ww44.pencurimovie.baby/genre/subbed/"
+      },
+      {
+        "key": "dubbed",
+        "title": "Dubbed",
+        "url": "https://ww44.pencurimovie.baby/genre/dubbed/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://ww44.pencurimovie.baby/genre/action/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://ww44.pencurimovie.baby/genre/adventure/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      46,
+      47,
+      46,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "penthouse": {
+    "categories": [
+      {
+        "key": "latest-videos",
+        "title": "Latest Videos",
+        "url": "https://penthousegold.com/videos/videos.html"
+      },
+      {
+        "key": "most-popular",
+        "title": "Most Popular",
+        "url": "https://penthousegold.com/videos/videos_p.html"
+      },
+      {
+        "key": "name-title",
+        "title": "Name/Title",
+        "url": "https://penthousegold.com/videos/videos_n.html"
+      },
+      {
+        "key": "most-popular-scenes",
+        "title": "Most Popular Scenes",
+        "url": "https://penthousegold.com/videos/videos_s.html"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      63,
+      56,
+      57,
+      63
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "perfectgonzo": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://www.perfectgonzo.com/movies"
+      },
+      {
+        "key": "asstraffic",
+        "title": "AssTraffic",
+        "url": "https://www.perfectgonzo.com/movies/"
+      },
+      {
+        "key": "https-www-perfectgonzo-com-movie",
+        "title": "Page 1",
+        "url": "https://www.perfectgonzo.com/movies/page-1/"
+      },
+      {
+        "key": "https-www-perfectgonzo-com-movie-2",
+        "title": "Page 2",
+        "url": "https://www.perfectgonzo.com/movies/page-2/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      53,
+      53,
+      51,
+      50
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pimpbunny": {
+    "categories": [
+      {
+        "key": "upload-earn",
+        "title": "Upload & Earn",
+        "url": "https://pimpbunny.com/upload-video/"
+      },
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://pimpbunny.com/videos/"
+      },
+      {
+        "key": "bizarre",
+        "title": "Bizarre",
+        "url": "https://pimpbunny.com/categories/bizarre-porn/"
+      },
+      {
+        "key": "articles",
+        "title": "Articles",
+        "url": "https://pimpbunny.com/articles/top-lists/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      32,
+      94,
+      85,
+      45
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pinkueiga": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://pinkueiga.net/movies"
+      },
+      {
+        "key": "tv-series",
+        "title": "TV Series",
+        "url": "https://pinkueiga.net/tv-series"
+      },
+      {
+        "key": "top",
+        "title": "Top",
+        "url": "https://pinkueiga.net/top"
+      },
+      {
+        "key": "see-more",
+        "title": "See more →",
+        "url": "https://pinkueiga.net/top/week"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      31,
+      10,
+      31,
+      31
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pinoymoviepedia": {
+    "categories": [
+      {
+        "key": "pinay-sexy-movies",
+        "title": "Pinay Sexy Movies",
+        "url": "https://pinoymoviepedia.ru/genre/pinay-sexy-movi/"
+      },
+      {
+        "key": "see-all",
+        "title": "See all",
+        "url": "https://pinoymoviepedia.ru/movies/"
+      },
+      {
+        "key": "see-all-2",
+        "title": "See all",
+        "url": "https://pinoymoviepedia.ru/genre/digitally-restored/"
+      },
+      {
+        "key": "see-all-3",
+        "title": "See all",
+        "url": "https://pinoymoviepedia.ru/genre/action/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      36,
+      739,
+      39,
+      41
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "playvids": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://www.playvids.com/Trending-Porn"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.playvids.com/pornstars"
+      },
+      {
+        "key": "gay-porn",
+        "title": "Gay Porn",
+        "url": "https://www.playvids.com/gayporn"
+      },
+      {
+        "key": "top-model",
+        "title": "top model",
+        "url": "https://www.playvids.com/pornstar/Lia-Lor"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      50,
+      49,
+      52,
+      45
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "plex": {
+    "categories": [
+      {
+        "key": "tv-en-direct",
+        "title": "TV en direct",
+        "url": "https://watch.plex.tv/fr/live-tv"
+      },
+      {
+        "key": "base-de-donnees-de-films",
+        "title": "Base de données de films",
+        "url": "https://watch.plex.tv/fr/movie-database"
+      },
+      {
+        "key": "https-watch-plex-tv-fr-tv-show-d",
+        "title": "Tv Show Database",
+        "url": "https://watch.plex.tv/fr/tv-show-database"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      759,
+      51,
+      55
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pmvhaven": {
+    "categories": [
+      {
+        "key": "most-popular",
+        "title": "Most Popular",
+        "url": "https://pmvhaven.com/popular"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://pmvhaven.com/trending"
+      },
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://pmvhaven.com/browse"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      43,
+      58,
+      43
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porn300": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.porn300.com/pornstars/united-states/"
+      },
+      {
+        "key": "https-www-porn300-com-video-home",
+        "title": "Home Doggy Style",
+        "url": "https://www.porn300.com/video/home-doggy-style/"
+      },
+      {
+        "key": "https-www-porn300-com-video-big-",
+        "title": "Big Ass Boned Hard",
+        "url": "https://www.porn300.com/video/big-ass-boned-hard/"
+      },
+      {
+        "key": "https-www-porn300-com-video-lesb",
+        "title": "Lesbian Ass Licking",
+        "url": "https://www.porn300.com/video/lesbian-ass-licking/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      58,
+      68,
+      67,
+      64
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornbimbo": {
+    "categories": [
+      {
+        "key": "top-porn-sites",
+        "title": "TOP PORN SITES",
+        "url": "https://pornbimbo.com/top-porn-sites/"
+      },
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://pornbimbo.com/latest-updates/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://pornbimbo.com/most-popular/"
+      },
+      {
+        "key": "02",
+        "title": "02",
+        "url": "https://pornbimbo.com/latest-updates/2/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      10,
+      133,
+      118,
+      133
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porndroid": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.porndroids.com/pornstars/united-states/"
+      },
+      {
+        "key": "https-www-porndroids-com-video-a",
+        "title": "Anal Blonde Rides Hard",
+        "url": "https://www.porndroids.com/video/anal-blonde-rides-hard/"
+      },
+      {
+        "key": "https-www-porndroids-com-video-p",
+        "title": "Perfect Ass Fetish",
+        "url": "https://www.porndroids.com/video/perfect-ass-fetish/"
+      },
+      {
+        "key": "https-www-porndroids-com-video-s",
+        "title": "Slutty Milf On Bbc",
+        "url": "https://www.porndroids.com/video/slutty-milf-on-bbc/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      59,
+      56,
+      66,
+      63
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornflip": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://www.pornflip.com/Trending-Porn"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.pornflip.com/pornstars"
+      },
+      {
+        "key": "gay-porn",
+        "title": "Gay Porn",
+        "url": "https://www.pornflip.com/gayporn"
+      },
+      {
+        "key": "top-model",
+        "title": "top model",
+        "url": "https://www.pornflip.com/pornstar/Holly-Hendrix"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      54,
+      51,
+      54,
+      44
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porngo": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "LATEST",
+        "url": "https://www.porngo.com/latest-updates/"
+      },
+      {
+        "key": "top-rated",
+        "title": "TOP RATED",
+        "url": "https://www.porngo.com/top-rated/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "MOST VIEWED",
+        "url": "https://www.porngo.com/most-popular/"
+      },
+      {
+        "key": "https-www-porngo-com-latest-upda",
+        "title": "2",
+        "url": "https://www.porngo.com/latest-updates/2/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      112,
+      112,
+      106,
+      108
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porngrey": {
+    "categories": [
+      {
+        "key": "newest-videos",
+        "title": "Newest Videos",
+        "url": "https://www.porngrey.net/videos_14/"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://www.porngrey.net/top_7/"
+      },
+      {
+        "key": "pornstars-pornstars",
+        "title": "Pornstars Pornstars",
+        "url": "https://www.porngrey.net/pornstars_42/"
+      },
+      {
+        "key": "pornstar",
+        "title": "Pornstar",
+        "url": "https://www.porngrey.net/category/pornstar_c24/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      32,
+      32,
+      65,
+      34
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornhd3x": {
+    "categories": [
+      {
+        "key": "nubiles-porn",
+        "title": "Nubiles-Porn",
+        "url": "https://www.pornhd3x.tv/studio/nubiles-porn"
+      },
+      {
+        "key": "nubilefilms",
+        "title": "Nubilefilms",
+        "url": "https://www.pornhd3x.tv/studio/nubilefilms"
+      },
+      {
+        "key": "horrorporn",
+        "title": "Horrorporn",
+        "url": "https://www.pornhd3x.tv/studio/horrorporn"
+      },
+      {
+        "key": "netvideogirls",
+        "title": "Netvideogirls",
+        "url": "https://www.pornhd3x.tv/studio/netvideogirls"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      116,
+      156,
+      116,
+      116
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornhub": {
+    "categories": [
+      {
+        "key": "gays",
+        "title": "Gays",
+        "url": "https://fr.pornhub.com/gayporn"
+      },
+      {
+        "key": "videos-porno-en-vedettes",
+        "title": "Vidéos Porno En Vedettes",
+        "url": "https://fr.pornhub.com/video"
+      },
+      {
+        "key": "amateurs-verifies",
+        "title": "Amateurs Vérifiés",
+        "url": "https://fr.pornhub.com/pornstars"
+      },
+      {
+        "key": "https-fr-pornhub-com-popularwith",
+        "title": "Popularwithwomen",
+        "url": "https://fr.pornhub.com/popularwithwomen"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      145,
+      111,
+      121,
+      119
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornoflix": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://pornoflix.com/videos"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://pornoflix.com/pornstars"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      29,
+      53
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornoking": {
+    "categories": [
+      {
+        "key": "muie",
+        "title": "Muie",
+        "url": "https://pornoking.ro/videos/blowjob"
+      },
+      {
+        "key": "adolescente",
+        "title": "Adolescente",
+        "url": "https://pornoking.ro/videos/teen"
+      },
+      {
+        "key": "hardcore",
+        "title": "Hardcore",
+        "url": "https://pornoking.ro/videos/hardcore"
+      },
+      {
+        "key": "amatori",
+        "title": "Amatori",
+        "url": "https://pornoking.ro/videos/amateur"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      28,
+      28,
+      28,
+      28
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornokino": {
+    "categories": [
+      {
+        "key": "rubrique",
+        "title": "Популярное",
+        "url": "https://sex.pornokino.xyz/popular/"
+      },
+      {
+        "key": "hd",
+        "title": "HD порно",
+        "url": "https://sex.pornokino.xyz/hd-porno/"
+      },
+      {
+        "key": "rubrique-2",
+        "title": "Групповое порно",
+        "url": "https://sex.pornokino.xyz/gruppovoe-porno/"
+      },
+      {
+        "key": "rubrique-3",
+        "title": "Домашнее порно",
+        "url": "https://sex.pornokino.xyz/domashnee-porno/"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      61,
+      64,
+      66,
+      66
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornolaba": {
+    "categories": [
+      {
+        "key": "rachel-steele-ass-play",
+        "title": "rachel steele ass play",
+        "url": "https://pornolaba.org/videos/rachel-steele-ass-play/"
+      },
+      {
+        "key": "xsexxs",
+        "title": "xsexxs",
+        "url": "https://pornolaba.org/videos/xsexxs/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      8,
+      9
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "pornone": {
+    "categories": [
+      {
+        "key": "straight",
+        "title": "Straight",
+        "url": "https://pornone.com/newest/"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://pornone.com/pornstars/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      36,
+      36
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porntop": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://porntop.com/pornstars.php"
+      },
+      {
+        "key": "top-searches",
+        "title": "Top Searches",
+        "url": "https://porntop.com/videos.php"
+      }
+    ],
+    "pageMode": "query-p",
+    "observedCards": [
+      131,
+      85
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porntotal": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.porntotal.com/pornstars"
+      },
+      {
+        "key": "georgia-jones",
+        "title": "Georgia Jones",
+        "url": "https://www.porntotal.com/pornstar/georgia-jones"
+      },
+      {
+        "key": "karla-kush",
+        "title": "Karla Kush",
+        "url": "https://www.porntotal.com/pornstar/karla-kush"
+      },
+      {
+        "key": "jack-vegas",
+        "title": "Jack Vegas",
+        "url": "https://www.porntotal.com/pornstar/jack-vegas"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      103,
+      76,
+      101,
+      102
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "porntube": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Vidéos",
+        "url": "https://www.porntube.com/fr/videos"
+      },
+      {
+        "key": "films",
+        "title": "Films",
+        "url": "https://www.porntube.com/fr/movies"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.porntube.com/fr/pornstars"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      85,
+      69,
+      57
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "primewire": {
+    "categories": [
+      {
+        "key": "movies",
+        "title": "Movies",
+        "url": "https://ww2.primewires.co/movie/"
+      },
+      {
+        "key": "tv-shows",
+        "title": "TV Shows",
+        "url": "https://ww2.primewires.co/tv-serie/"
+      },
+      {
+        "key": "top-imdb",
+        "title": "Top IMDB",
+        "url": "https://ww2.primewires.co/top-imdb/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      28,
+      34,
+      29
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "private": {
+    "categories": [
+      {
+        "key": "filles",
+        "title": "Filles",
+        "url": "https://fr.private.com/top-models/"
+      },
+      {
+        "key": "films",
+        "title": "Films",
+        "url": "https://fr.private.com/movies/"
+      },
+      {
+        "key": "nom-titre",
+        "title": "Nom / Titre",
+        "url": "https://fr.private.com/movies/byname/"
+      },
+      {
+        "key": "a-la-une",
+        "title": "À la Une",
+        "url": "https://fr.private.com/pornstars/popular/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      31,
+      42,
+      43,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "putlockers": {
+    "categories": [
+      {
+        "key": "genre",
+        "title": "Genre",
+        "url": "https://www.putlockers.online/genre"
+      },
+      {
+        "key": "action-adventure",
+        "title": "Action & Adventure",
+        "url": "https://www.putlockers.online/genre/action-adventure"
+      },
+      {
+        "key": "reality",
+        "title": "Reality",
+        "url": "https://www.putlockers.online/genre/reality"
+      },
+      {
+        "key": "sci-fi-fantasy",
+        "title": "Sci-Fi & Fantasy",
+        "url": "https://www.putlockers.online/genre/sci-fi-fantasy"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      35,
+      23,
+      18,
+      23
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "rarefilmm": {
+    "categories": [
+      {
+        "key": "browse",
+        "title": "Browse",
+        "url": "https://rarefilmm.com/browse/"
+      },
+      {
+        "key": "film-index",
+        "title": "Film Index",
+        "url": "https://rarefilmm.com/film-index/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      85,
+      2329
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "redtube": {
+    "categories": [
+      {
+        "key": "les-plus-vues",
+        "title": "Les plus vues",
+        "url": "https://fr.redtube.com/mostviewed"
+      },
+      {
+        "key": "les-plus-recentes",
+        "title": "Les plus récentes",
+        "url": "https://fr.redtube.com/newest"
+      },
+      {
+        "key": "les-mieux-notees",
+        "title": "Les mieux notées",
+        "url": "https://fr.redtube.com/top"
+      },
+      {
+        "key": "hentai",
+        "title": "Hentaï",
+        "url": "https://fr.redtube.com/redtube/hentai"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      176,
+      188,
+      184,
+      143
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "rezka": {
+    "categories": [
+      {
+        "key": "rubrique",
+        "title": "Фильмы",
+        "url": "https://rezka.ai/films/"
+      },
+      {
+        "key": "rubrique-2",
+        "title": "биография",
+        "url": "https://rezka.ai/films/biographical/"
+      },
+      {
+        "key": "rubrique-3",
+        "title": "боевик",
+        "url": "https://rezka.ai/films/action/"
+      },
+      {
+        "key": "rubrique-4",
+        "title": "вестерн",
+        "url": "https://rezka.ai/films/western/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      46,
+      46,
+      46,
+      46
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "roshytv": {
+    "categories": [
+      {
+        "key": "request-sub",
+        "title": "REQUEST SUB",
+        "url": "https://roshy.tv/request-subtitle-movie/"
+      },
+      {
+        "key": "view-all",
+        "title": "VIEW ALL →",
+        "url": "https://roshy.tv/popular-videos/"
+      },
+      {
+        "key": "shinoda-yuu",
+        "title": "Shinoda Yuu",
+        "url": "https://roshy.tv/stars/y9oh99o8j8pry0vfof98/"
+      },
+      {
+        "key": "yayoi-mizuki",
+        "title": "Yayoi Mizuki",
+        "url": "https://roshy.tv/stars/1e9bi2vfb2r4lb18huep/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      15,
+      76,
+      49,
+      49
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "samehadaku": {
+    "categories": [
+      {
+        "key": "genre",
+        "title": "Genre ▾",
+        "url": "https://samehadaku.monster/anime-list/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://samehadaku.monster/genre/action/"
+      },
+      {
+        "key": "adult-cast",
+        "title": "Adult Cast",
+        "url": "https://samehadaku.monster/genre/adult-cast/"
+      },
+      {
+        "key": "adventure",
+        "title": "Adventure",
+        "url": "https://samehadaku.monster/genre/adventure/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sexfilm": {
+    "categories": [
+      {
+        "key": "hd-porn-movies",
+        "title": "HD porn movies",
+        "url": "https://en.sex-film.biz/hd-porno-movies/"
+      },
+      {
+        "key": "fulhd-porn-movies",
+        "title": "FulHD porn movies",
+        "url": "https://en.sex-film.biz/fullhd-porn-movie/"
+      },
+      {
+        "key": "parodies",
+        "title": "Parodies",
+        "url": "https://en.sex-film.biz/porno-parodies/"
+      },
+      {
+        "key": "top-100",
+        "title": "Top 100",
+        "url": "https://en.sex-film.biz/top.html"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      30,
+      30,
+      30,
+      106
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sexhd": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://www.sexhd.xxx/latest-updates/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.sexhd.xxx/top-rated/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://www.sexhd.xxx/most-popular/"
+      },
+      {
+        "key": "adult-toys",
+        "title": "adult toys",
+        "url": "https://www.sexhd.xxx/tags/adult-toys/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      124,
+      103,
+      110,
+      65
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sextb": {
+    "categories": [
+      {
+        "key": "latest-updates",
+        "title": "Latest Updates",
+        "url": "https://sextb.net/genre/amateur-9yvovjqr"
+      },
+      {
+        "key": "latest-updates-2",
+        "title": "Latest Updates",
+        "url": "https://sextb.net/genre/censored"
+      },
+      {
+        "key": "latest-updates-3",
+        "title": "Latest Updates",
+        "url": "https://sextb.net/genre/uncensored-dc02d84q"
+      },
+      {
+        "key": "ltx-decensored",
+        "title": "LTX Decensored",
+        "url": "https://sextb.net/genre/ltx-encode-s69gd8nr"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      115,
+      115,
+      113,
+      113
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sextv": {
+    "categories": [
+      {
+        "key": "best-videos",
+        "title": "Best Videos",
+        "url": "https://www.sextvx.com/popular/"
+      },
+      {
+        "key": "last-added-videos",
+        "title": "Last Added Videos",
+        "url": "https://www.sextvx.com/recent/"
+      },
+      {
+        "key": "hd-videos",
+        "title": "HD Videos",
+        "url": "https://www.sextvx.com/hd_porn/"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.sextvx.com/pornstars/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      306,
+      306,
+      308,
+      252
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sexu": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://sexu.com/trending"
+      },
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://sexu.com/new"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://sexu.com/pornstars"
+      },
+      {
+        "key": "pornstar",
+        "title": "Pornstar",
+        "url": "https://sexu.com/tag/pornstar"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      137,
+      137,
+      140,
+      77
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sexvid": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.sexvid.xxx/pornstars/"
+      },
+      {
+        "key": "https-www-sexvid-xxx-c-hd-videos",
+        "title": "Hd Videos",
+        "url": "https://www.sexvid.xxx/c/hd-videos/"
+      },
+      {
+        "key": "https-www-sexvid-xxx-pornstars-l",
+        "title": "Lola Shine",
+        "url": "https://www.sexvid.xxx/pornstars/lola-shine/"
+      },
+      {
+        "key": "https-www-sexvid-xxx-pornstars-m",
+        "title": "Mandy Dee",
+        "url": "https://www.sexvid.xxx/pornstars/mandy-dee/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      66,
+      64,
+      37,
+      11
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "shesfreaky": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://www.shesfreaky.com/videos"
+      },
+      {
+        "key": "featured-videos",
+        "title": "Featured Videos",
+        "url": "https://www.shesfreaky.com/videos/featured"
+      },
+      {
+        "key": "top-rated-videos",
+        "title": "Top Rated Videos",
+        "url": "https://www.shesfreaky.com/videos/top-rated"
+      },
+      {
+        "key": "most-viewed-videos",
+        "title": "Most Viewed Videos",
+        "url": "https://www.shesfreaky.com/videos/most-viewed"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      100,
+      96,
+      105,
+      108
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "spotify": {
+    "categories": [
+      {
+        "key": "drake",
+        "title": "Drake",
+        "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "key": "taylor-swift",
+        "title": "Taylor Swift",
+        "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      63,
+      49
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "sunporno": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://www.sunporno.com/trending/"
+      },
+      {
+        "key": "recent",
+        "title": "Recent",
+        "url": "https://www.sunporno.com/recent/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.sunporno.com/top-rated/"
+      },
+      {
+        "key": "trending-2",
+        "title": "Trending",
+        "url": "https://www.sunporno.com/pics/trending/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      93,
+      93,
+      93,
+      105
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "taboodaddy": {
+    "categories": [
+      {
+        "key": "mom-son",
+        "title": "mom-son",
+        "url": "https://taboodaddy.com/category/mom-son-porn"
+      },
+      {
+        "key": "brother-sister",
+        "title": "brother-sister",
+        "url": "https://taboodaddy.com/category/brother-sister-porn"
+      }
+    ],
+    "pageMode": "wordpress",
+    "observedCards": [
+      61,
+      69
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "tabooporn": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://www.tabooporn.tv/latest-updates/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.tabooporn.tv/top-rated/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://www.tabooporn.tv/most-popular/"
+      },
+      {
+        "key": "02",
+        "title": "02",
+        "url": "https://www.tabooporn.tv/latest-updates/2/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      28,
+      28,
+      28,
+      28
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "thepornbang": {
+    "categories": [
+      {
+        "key": "random",
+        "title": "Random",
+        "url": "https://www.thepornbang.com/video/brooke-s-heavenly-tits/"
+      },
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://www.thepornbang.com/videos_45/"
+      },
+      {
+        "key": "best",
+        "title": "Best",
+        "url": "https://www.thepornbang.com/top-rated_30/"
+      },
+      {
+        "key": "cory-chase",
+        "title": "Cory Chase",
+        "url": "https://www.thepornbang.com/pornstar/cory-chase_p7/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      111,
+      123,
+      123,
+      126
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "thumbzilla": {
+    "categories": [
+      {
+        "key": "newest",
+        "title": "Newest",
+        "url": "https://www.thumbzilla.com/browse/time/"
+      },
+      {
+        "key": "longest",
+        "title": "Longest",
+        "url": "https://www.thumbzilla.com/browse/duration/"
+      },
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://www.thumbzilla.com/pornstars/"
+      },
+      {
+        "key": "alina-angel",
+        "title": "Alina Angel",
+        "url": "https://www.thumbzilla.com/pornstar/alina-angel/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      83,
+      75,
+      57,
+      82
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "topcartoons": {
+    "categories": [
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://www.topcartoons.tv/serie/"
+      },
+      {
+        "key": "spongebob-squarepants340",
+        "title": "SpongeBob SquarePants340",
+        "url": "https://www.topcartoons.tv/serie/spongebob-squarepants/"
+      },
+      {
+        "key": "looney-tunes301",
+        "title": "Looney Tunes301",
+        "url": "https://www.topcartoons.tv/serie/looney-tunes/"
+      },
+      {
+        "key": "merrie-melodies242",
+        "title": "Merrie Melodies242",
+        "url": "https://www.topcartoons.tv/serie/merrie-melodies/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      35,
+      350,
+      311,
+      252
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "topdocumentaryfilms": {
+    "categories": [
+      {
+        "key": "news",
+        "title": "News",
+        "url": "https://topdocumentaryfilms.com/category/documentary-news/"
+      },
+      {
+        "key": "top-100",
+        "title": "Top 100",
+        "url": "https://topdocumentaryfilms.com/top-100/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      32,
+      129
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "trendyporn": {
+    "categories": [
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://www.trendyporn.com/most-recent/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.trendyporn.com/top-rated/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      39,
+      40
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "tube8": {
+    "categories": [
+      {
+        "key": "skirt",
+        "title": "skirt",
+        "url": "https://www.tube8.com/porntags/skirt/"
+      },
+      {
+        "key": "mewslut",
+        "title": "mewslut",
+        "url": "https://www.tube8.com/porntags/mewslut/"
+      },
+      {
+        "key": "abg",
+        "title": "abg",
+        "url": "https://www.tube8.com/porntags/abg/"
+      },
+      {
+        "key": "nami",
+        "title": "nami",
+        "url": "https://www.tube8.com/porntags/nami/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      159,
+      107,
+      123,
+      147
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "tubegalore": {
+    "categories": [
+      {
+        "key": "popular-videos",
+        "title": "Popular videos",
+        "url": "https://www.tubegalore.com/popular"
+      },
+      {
+        "key": "new-videos",
+        "title": "New videos",
+        "url": "https://www.tubegalore.com/new"
+      },
+      {
+        "key": "brianna-beach-11-8k",
+        "title": "Brianna Beach 11.8K",
+        "url": "https://www.tubegalore.com/pornstar/brianna-beach"
+      },
+      {
+        "key": "dreddxxx-11-6k",
+        "title": "Dreddxxx ♂ 11.6K",
+        "url": "https://www.tubegalore.com/pornstar/dreddxxx"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      324,
+      314,
+      339,
+      341
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "uncut99": {
+    "categories": [
+      {
+        "key": "hot-web-series",
+        "title": "Hot web series",
+        "url": "https://uncut99.com/category/hot-web-series/"
+      },
+      {
+        "key": "hd-adult-video",
+        "title": "HD Adult Video",
+        "url": "https://uncut99.com/category/hd-adult-video/"
+      },
+      {
+        "key": "indian-amateur-porn",
+        "title": "Indian Amateur Porn",
+        "url": "https://uncut99.com/category/indian-amateur-porn/"
+      },
+      {
+        "key": "desi-mms-porn",
+        "title": "Desi Mms Porn",
+        "url": "https://uncut99.com/category/desi-mms-porn/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      39,
+      39,
+      39,
+      39
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "underhentai": {
+    "categories": [
+      {
+        "key": "top",
+        "title": "Top",
+        "url": "https://www.underhentai.net/top/"
+      },
+      {
+        "key": "ahegao",
+        "title": "Ahegao",
+        "url": "https://www.underhentai.net/genre/ahegao/"
+      },
+      {
+        "key": "anal",
+        "title": "Anal",
+        "url": "https://www.underhentai.net/genre/anal/"
+      },
+      {
+        "key": "bdsm",
+        "title": "BDSM",
+        "url": "https://www.underhentai.net/genre/bdsm/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      23,
+      23,
+      23,
+      23
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "unusualpornx": {
+    "categories": [
+      {
+        "key": "https-unusualpornx-com-latest-up",
+        "title": "2",
+        "url": "https://unusualpornx.com/latest-updates/2/"
+      },
+      {
+        "key": "https-unusualpornx-com-latest-up-2",
+        "title": "3",
+        "url": "https://unusualpornx.com/latest-updates/3/"
+      },
+      {
+        "key": "https-unusualpornx-com-latest-up-3",
+        "title": "4",
+        "url": "https://unusualpornx.com/latest-updates/4/"
+      },
+      {
+        "key": "https-unusualpornx-com-latest-up-4",
+        "title": "5",
+        "url": "https://unusualpornx.com/latest-updates/5/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "vegamovies": {
+    "categories": [
+      {
+        "key": "anime-series",
+        "title": "Anime Series",
+        "url": "https://vegamoviez.im/anime-series/"
+      },
+      {
+        "key": "amazon-prime",
+        "title": "Amazon Prime",
+        "url": "https://vegamoviez.im/web-series/amazon-prime-video/"
+      },
+      {
+        "key": "netflix",
+        "title": "Netflix",
+        "url": "https://vegamoviez.im/web-series/netflix/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://vegamoviez.im/movies-by-genres/action/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      36,
+      35,
+      36,
+      34
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "voiranime": {
+    "categories": [
+      {
+        "key": "catalogue",
+        "title": "Catalogue",
+        "url": "https://voiranime.fan/animes/"
+      },
+      {
+        "key": "films",
+        "title": "Films",
+        "url": "https://voiranime.fan/films/"
+      },
+      {
+        "key": "https-voiranime-fan-anime-black-",
+        "title": "Black Clover 2",
+        "url": "https://voiranime.fan/anime/black-clover-2/"
+      },
+      {
+        "key": "https-voiranime-fan-anime-one-pi",
+        "title": "One Piece",
+        "url": "https://voiranime.fan/anime/one-piece/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      26,
+      26,
+      9,
+      1179
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "vostfree": {
+    "categories": [
+      {
+        "key": "anime-vf",
+        "title": "Anime VF",
+        "url": "https://ipv4.vostfree.ws/animes-vf/"
+      },
+      {
+        "key": "anime-vostfr",
+        "title": "Anime VOSTFR",
+        "url": "https://ipv4.vostfree.ws/animes-vostfr/"
+      },
+      {
+        "key": "film-vf-vostfr",
+        "title": "Film VF VOSTFR",
+        "url": "https://ipv4.vostfree.ws/films-vf-vostfr/"
+      },
+      {
+        "key": "action",
+        "title": "Action",
+        "url": "https://ipv4.vostfree.ws/genre/Action/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      30,
+      31,
+      30,
+      26
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "wiflix": {
+    "categories": [
+      {
+        "key": "home-and-garden",
+        "title": "Home and Garden",
+        "url": "https://www.wiflix.al/genre/home-and-garden"
+      },
+      {
+        "key": "suspense",
+        "title": "Suspense",
+        "url": "https://www.wiflix.al/genre/suspense"
+      },
+      {
+        "key": "travel",
+        "title": "Travel",
+        "url": "https://www.wiflix.al/genre/travel"
+      },
+      {
+        "key": "awards-show",
+        "title": "Awards Show",
+        "url": "https://www.wiflix.al/genre/awards-show"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      69,
+      69,
+      69,
+      69
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "wookafr": {
+    "categories": [
+      {
+        "key": "films",
+        "title": "Films",
+        "url": "https://wookafr.channel/films/"
+      },
+      {
+        "key": "series",
+        "title": "Séries",
+        "url": "https://wookafr.channel/series/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      57,
+      43
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xchina": {
+    "categories": [
+      {
+        "key": "videos",
+        "title": "Videos",
+        "url": "https://en.xchina.co/videos"
+      },
+      {
+        "key": "trends",
+        "title": "Trends",
+        "url": "https://en.xchina.co/trend"
+      },
+      {
+        "key": "more",
+        "title": "More ›",
+        "url": "https://en.xchina.co/videos/new"
+      },
+      {
+        "key": "rubrique",
+        "title": "麻豆传媒",
+        "url": "https://en.xchina.co/video-series/21"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      132,
+      58,
+      29,
+      30
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xfantazy": {
+    "categories": [
+      {
+        "key": "new",
+        "title": "New",
+        "url": "https://x-fantazy.com/top"
+      },
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://x-fantazy.com/trending"
+      },
+      {
+        "key": "big-ass",
+        "title": "Big ass",
+        "url": "https://x-fantazy.com/category/big-ass-porn"
+      },
+      {
+        "key": "mature",
+        "title": "Mature",
+        "url": "https://x-fantazy.com/category/mature-porn"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      51,
+      51,
+      51,
+      51
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xhamster": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://xhamster.com/pornstars"
+      },
+      {
+        "key": "newest-videos",
+        "title": "Newest videos",
+        "url": "https://xhamster.com/newest"
+      },
+      {
+        "key": "https-xhamster-com-pornstars-mil",
+        "title": "Milanrodriguez",
+        "url": "https://xhamster.com/pornstars/milanrodriguez"
+      },
+      {
+        "key": "https-xhamster-com-pornstars-ang",
+        "title": "Angelo Godshack",
+        "url": "https://xhamster.com/pornstars/angelo-godshack"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      33,
+      28,
+      40,
+      38
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xnalgas": {
+    "categories": [
+      {
+        "key": "porno-exclusivo",
+        "title": "Porno Exclusivo",
+        "url": "https://www.xnalgas.com/tag/porno-exclusivo/"
+      },
+      {
+        "key": "mas-recientes",
+        "title": "Más Recientes",
+        "url": "https://www.xnalgas.com/most-recent"
+      },
+      {
+        "key": "porno-en-espanol",
+        "title": "Porno en Español",
+        "url": "https://www.xnalgas.com/category/porno-en-espanol/"
+      },
+      {
+        "key": "funny-porn",
+        "title": "Funny Porn",
+        "url": "https://www.xnalgas.com/tag/funny-porn/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      49,
+      49,
+      49,
+      49
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xozilla": {
+    "categories": [
+      {
+        "key": "latest",
+        "title": "Latest",
+        "url": "https://www.xozilla.com/latest-updates/"
+      },
+      {
+        "key": "top-rated",
+        "title": "Top Rated",
+        "url": "https://www.xozilla.com/top-rated/"
+      },
+      {
+        "key": "most-viewed",
+        "title": "Most Viewed",
+        "url": "https://www.xozilla.com/most-popular/"
+      },
+      {
+        "key": "02",
+        "title": "02",
+        "url": "https://www.xozilla.com/latest-updates/2/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      103,
+      103,
+      103,
+      103
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xpaja": {
+    "categories": [
+      {
+        "key": "trends",
+        "title": "Trends",
+        "url": "https://www.xpaja.net/trends/"
+      },
+      {
+        "key": "mas-nuevo",
+        "title": "Más Nuevo",
+        "url": "https://www.xpaja.net/videos/"
+      },
+      {
+        "key": "mas-gustados",
+        "title": "Más Gustados",
+        "url": "https://www.xpaja.net/top-rated/1m/"
+      },
+      {
+        "key": "los-mejores",
+        "title": "Los Mejores",
+        "url": "https://www.xpaja.net/hot-porn/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      73,
+      72,
+      75,
+      72
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "xxxparodyhd": {
+    "categories": [
+      {
+        "key": "xxx-parody-movies",
+        "title": "XXX Parody Movies",
+        "url": "https://xxxparodyhd.net/movies/"
+      },
+      {
+        "key": "gay-porn-movies",
+        "title": "⚣Gay Porn Movies",
+        "url": "https://xxxparodyhd.net/category/gay-porn-movies/"
+      },
+      {
+        "key": "jav",
+        "title": "JAV",
+        "url": "https://xxxparodyhd.net/category/jav-censored/"
+      },
+      {
+        "key": "jav-uncensored",
+        "title": "✿JAV Uncensored",
+        "url": "https://xxxparodyhd.net/category/jav-uncensored/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      74,
+      75,
+      80,
+      78
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "yespornplease": {
+    "categories": [
+      {
+        "key": "pornstars",
+        "title": "Pornstars",
+        "url": "https://yespornpleasexxx.com/pornstars/"
+      },
+      {
+        "key": "pornktube",
+        "title": "PornKTube",
+        "url": "https://yespornpleasexxx.com/xnxx/pornktube-10xxx"
+      },
+      {
+        "key": "youporn",
+        "title": "YouPorn",
+        "url": "https://yespornpleasexxx.com/xnxx/youporn-10x/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      131,
+      26,
+      26
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "ymaal": {
+    "categories": [
+      {
+        "key": "digi-movieplex",
+        "title": "Digi Movieplex",
+        "url": "https://ymaal.co/channel/digi-movieplex/"
+      },
+      {
+        "key": "series",
+        "title": "Series",
+        "url": "https://ymaal.co/series/"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      33,
+      33
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "youperv": {
+    "categories": [
+      {
+        "key": "top-rated-30-day",
+        "title": "Top Rated 30 Day",
+        "url": "https://youperv.com/top-porn-videos.html"
+      },
+      {
+        "key": "https-youperv-com-beautiful-porn",
+        "title": "Beautiful Porn",
+        "url": "https://youperv.com/beautiful-porn/"
+      },
+      {
+        "key": "https-youperv-com-es-movies-html",
+        "title": "Movies.Html",
+        "url": "https://youperv.com/es/movies.html"
+      },
+      {
+        "key": "https-youperv-com-fr-movies-html",
+        "title": "Movies.Html",
+        "url": "https://youperv.com/fr/movies.html"
+      }
+    ],
+    "pageMode": "path-page",
+    "observedCards": [
+      116,
+      82,
+      138,
+      137
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "youporn": {
+    "categories": [
+      {
+        "key": "college-rules",
+        "title": "college rules",
+        "url": "https://www.youporn.com/porntags/college-rules/"
+      },
+      {
+        "key": "petite-teen",
+        "title": "petite teen",
+        "url": "https://www.youporn.com/porntags/petite-teen/"
+      },
+      {
+        "key": "pussy-eating",
+        "title": "pussy eating",
+        "url": "https://www.youporn.com/porntags/pussy-eating/"
+      },
+      {
+        "key": "anal-dildo",
+        "title": "anal dildo",
+        "url": "https://www.youporn.com/porntags/anal-dildo/"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      153,
+      152,
+      162,
+      166
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "yts": {
+    "categories": [
+      {
+        "key": "trending",
+        "title": "Trending",
+        "url": "https://yts.pw/trending-movies"
+      },
+      {
+        "key": "browse-movies",
+        "title": "Browse Movies",
+        "url": "https://yts.pw/browse-movies"
+      }
+    ],
+    "pageMode": "query-page",
+    "observedCards": [
+      17,
+      22
+    ],
+    "discoveredAt": "2026-12-29"
+  },
+  "zdkserials": {
+    "categories": [
+      {
+        "key": "tv-shows",
+        "title": "TV Shows",
+        "url": "https://zdkserials.site/tv-shows"
+      },
+      {
+        "key": "colors-tv",
+        "title": "Colors TV",
+        "url": "https://zdkserials.site/channel/colors-tv/"
+      },
+      {
+        "key": "dangal-tv",
+        "title": "Dangal TV",
+        "url": "https://zdkserials.site/channel/dangal-tv/"
+      },
+      {
+        "key": "sab-tv",
+        "title": "Sab TV",
+        "url": "https://zdkserials.site/channel/sab-tv/"
+      }
+    ],
+    "pageMode": "append",
+    "observedCards": [
+      266,
+      28,
+      19,
+      16
+    ],
+    "discoveredAt": "2026-12-29"
+  }
+}

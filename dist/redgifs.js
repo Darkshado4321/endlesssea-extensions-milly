@@ -3061,7 +3061,121 @@ async function cfxPlayerLinks(page, pageUrl) {
   return out;
 }
 
+/* ------------------------------------------------------------------ */
+/* Movix (movix.ninja & miroirs) : l'API du site, pas le HTML.         */
+/*                                                                     */
+/* La fiche est une page React : aucun lecteur dans le HTML, même      */
+/* rendu. Mais le site interroge sa propre API, et elle est publique : */
+/*                                                                     */
+/*   GET https://api.<domaine>/api/links/{type}/{id}                   */
+/*   GET https://api.<domaine>/api/tmdb/{type}/{id}    -> iframe_src,  */
+/*                                                        player_links */
+/*   GET https://api.<domaine>/api/fstream/...         -> players      */
+/*        {VFQ:[], VFF:[], VOSTFR:[…], Default:[…]}                    */
+/*   … idem /wiflix/, /cpasmal/, /purstream/, /swiftflow/, /kisskh/,   */
+/*     /drama/                                                         */
+/*                                                                     */
+/* C'est la méthode des extensions CloudStream FR (Cs-Karma « Movix ») */
+/* : elles n'ouvrent jamais la page, elles lisent ces points d'entrée. */
+/* On récolte les adresses de lecteurs (avec leur langue quand la clé   */
+/* la donne) et le moteur les résout comme n'importe quel lecteur.     */
+async function movixApiLinks(pageUrl) {
+  const m = /\/(movie|tv)\/(\d+)/i.exec(String(pageUrl || ""));
+  if (!m) return [];
+  const type = m[1].toLowerCase();
+  const id = m[2];
+  const base = (SITE.base || "https://movix.ninja").replace(/\/+$/, "");
+  const u = analyserUrl(pageUrl);
+  const host = (u && u.hostname) || "movix.ninja";
+  const apibase = "https://api." + host.replace(/^www\./, "") + "/api";
+  const query = String(u && u.search ? u.search : "").replace(/^\?/, "");
+  const suffix = query ? "?" + query : "";
+  const headers = JSON.stringify({
+    Referer: base + "/",
+    Origin: base,
+    Accept: "application/json, text/plain, */*",
+  });
+  const endpoints = [
+    ["Movix", "/links/" + type + "/" + id + suffix],
+    ["Tmdb", "/tmdb/" + type + "/" + id + suffix],
+    ["FStream", "/fstream/" + type + "/" + id + (type === "tv" ? suffix : "")],
+    ["Wiflix", "/wiflix/" + type + "/" + id + (type === "tv" ? suffix : "")],
+    ["Cpasmal", "/cpasmal/" + type + "/" + id + (type === "tv" ? suffix : "")],
+    ["SwiftFlow", "/swiftflow/" + type + "/" + id + (type === "tv" ? suffix : "")],
+    ["KissKh", "/kisskh/" + type + "/" + id + suffix],
+    ["Purstream", "/purstream/" + (type === "movie" ? "movie" : "tv") + "/" + id + "/stream" + (type === "tv" ? suffix : "")],
+  ];
+  const out = [];
+  const seen = new Set();
+  const pousser = function (url, server, langue) {
+    const propre = urlFluxPropre(String(url || "").replace(/\\\//g, "/"));
+    if (!propre || seen.has(propre)) return;
+    seen.add(propre);
+    const lien = linkObject(propre, "", base + "/");
+    lien.server = server;
+    if (langue) lien.audioLang = langue;
+    out.push(lien);
+  };
+  // Récursif : les charges utiles imbriquent joueurs, sources et iframes à
+  // des profondeurs différentes selon l'hôte interrogé.
+  const recolter = function (valeur, serveur, langue, profondeur) {
+    if (valeur == null || profondeur > 4) return;
+    if (typeof valeur === "string") {
+      if (/^https?:\/\//i.test(valeur) && /\.(m3u8|mp4)(\?|$)/i.test(valeur)) pousser(valeur, serveur, langue);
+      else if (/^https?:\/\//i.test(valeur) && /\/(embed|e\/|embed-|player|stream)/i.test(valeur)) pousser(valeur, serveur, langue);
+      return;
+    }
+    if (Array.isArray(valeur)) {
+      for (const v of valeur) recolter(v, serveur, langue, profondeur + 1);
+      return;
+    }
+    if (typeof valeur === "object") {
+      const lang = valeur.language || valeur.lang || valeur.audioLang || langue;
+      // L'API de Movix écrit « French », « VOSTFR », « VFQ »… : les noms de
+      // langues en clair ne sont pas reconnus par `audioLangOf`, on les traduit.
+      const NOMS = { french: "VF", francais: "VF", "français": "VF", vf: "VF",
+        vostfr: "VOSTFR", vosten: "VOSTEN", vfq: "VFQ", vff: "VFF", vo: "VO",
+        english: "EN", anglais: "EN", default: "", multi: "MULTI" };
+      const brut = String(lang || "").trim().toLowerCase();
+      const etiquete = audioLangOf(String(lang || "")) || (NOMS[brut] || "");
+      const srv = serveur + (valeur.player ? " · " + valeur.player : "");
+      for (const cle of Object.keys(valeur)) {
+        // Les clés de langue des « players » portent l'information.
+        if (/^(vfq|vff|vostfr|vf|vo|default|multi)$/i.test(cle)) {
+          recolter(valeur[cle], srv, audioLangOf(cle), profondeur + 1);
+        } else {
+          recolter(valeur[cle], srv, etiquete, profondeur + 1);
+        }
+      }
+    }
+  };
+  for (const [serveur, chemin] of endpoints) {
+    try {
+      const body = await fetchPage(apibase + chemin, base + "/");
+      if (!body || body.length > 4000000) continue;
+      if (!/\.(m3u8|mp4)|\/embed|player|players|links|iframe_src|sources/i.test(body)) continue;
+      let data = null;
+      try { data = JSON.parse(body); } catch (e) { continue; }
+      recolter(data, serveur, "", 0);
+    } catch (e) {
+      if (isChallenge(e)) continue;
+      log("movix " + serveur + " : " + e);
+    }
+  }
+  if (out.length) log("movix : " + out.length + " lecteur(s) via l'API du site");
+  return out;
+}
+
 async function siteSpecificLinks(page, pageUrl) {
+  if (SITE.movixApi || /movix\.(ninja|taxi|men|watch)/i.test(SITE.base || "") ||
+      /movix\.(ninja|taxi|men|watch)/i.test(String(pageUrl || ""))) {
+    try {
+      const mv = await movixApiLinks(pageUrl);
+      if (mv.length) return mv;
+    } catch (e) {
+      log("movix api : " + e);
+    }
+  }
   try {
     const cfx = await cfxPlayerLinks(page, pageUrl);
     if (cfx.length) return cfx;

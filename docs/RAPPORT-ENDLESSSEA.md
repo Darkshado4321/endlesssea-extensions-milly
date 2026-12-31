@@ -3810,3 +3810,63 @@ fiche sans détail. Autrement dit le symptôme « je ne peux pas entrer dans une
 fiche » d'AnimoFlix n'est **pas reproduit** hors application : ni en HTTP natif,
 ni en rendu. La cause est donc côté exécution sur l'appareil — à reconfirmer sur
 **2.0.35** (horloge `setTimeout`) avec le journal de Diagnostics.
+
+## Passe BF — canal v159 : deux canaux, celui qui marche et celui qui ne marche pas
+
+Demande : « **les dépôts doivent séparer ce qui marche et ce qui ne marche pas** ».
+Jusqu'ici 481 sources arrivaient dans une seule liste : une source dont un flux
+venait d'être lu au même endroit qu'une source qui ne rend qu'un catalogue vide.
+Impossible de savoir ce qui est réparé.
+
+### 1. Le critère : un flux lu en direct, oui ou non
+
+Le tri ne dépend d'aucune appréciation manuelle : il lit `audit/verification-live.json`,
+le barème produit par la sonde réseau (`tools/live_probe.js`), et coupe sur le
+seul verdict `OK` — c'est-à-dire **un catalogue, une recherche, une fiche et au
+moins un flux effectivement résolus**. Une mesure ratée n'est jamais convertie en
+`OK` : une source dont le flux n'a pas été lu n'entre pas dans le canal vérifié.
+
+| Canal | Adresse | Entrées |
+|---|---|---:|
+| **Milly — extensions vérifiées** | `…/endlesssea-extensions-milly/main/index.json` | **141** |
+| **Milly — en travaux** | `…/endlesssea-extensions-milly/main/en-travaux/index.json` | **340** |
+
+`channel: VERIFIED` et `channel: EXPERIMENTAL` dans les deux index, `version: 159`
+pour les deux. **Un seul dépôt, un seul `dist/`** : c'est la liste d'entrées qui
+change, pas les fichiers. Une source réparée change de canal sans réinstallation,
+et un abonné au canal vérifié ne voit jamais arriver une source en chantier.
+
+### 2. Ce que contient le canal en travaux
+
+| Verdict mesuré | Nombre | Ce que ça veut dire |
+|---|---:|---|
+| PARTIEL | 236 | catalogue, recherche et fiche lisibles, **aucun flux** obtenu |
+| CASSÉ | 67 | le site ne rend rien d'exploitable |
+| BLOQUÉ | 39 | fermé à la mesure : challenge anti-bot, zone géo, lecteur en JS |
+
+Aucune n'est présentée comme fonctionnelle. Le catalogue de la plupart reste
+consultable — c'est précisément pourquoi elles sont publiées séparément et non
+supprimées. Liste nominative avec la raison mesurée : `docs/CANAL-EN-TRAVAUX.md`.
+
+### 3. AnimoFlix : BLOQUÉ, pas CASSÉ
+
+Re-mesuré deux fois après la passe BE : `animoflix.to` renvoie **403** avec la
+page Cloudflare « Verifying your connection » (Turnstile) sur `/` **et**
+`/catalogue/`. Ce n'est donc pas une régression de l'extension mais un mur
+anti-bot — il est reclassé `BLOQUÉ`. Son dernier relevé exploitable (v157) était
+déjà à 0 flux, avec une erreur de parseur réelle (« Unexpected non-whitespace
+character after JSON ») : ce bug reste à corriger, mais il est inatteignable
+tant que le site est derrière le challenge. Il reste dans le canal en travaux.
+
+### 4. Outils modifiés (rejouables)
+
+- `tools/build_channel.py` : écrit désormais **deux** index à partir du barème,
+  et adapte README, rapport d'intégration et workflow CI aux deux canaux.
+- `tools/validate_milly.py` : `--index`, `--channel`, `--cross` → chaque canal est
+  validé séparément, les deux partageant le même `dist/` (aucun script orphelin).
+- `tools/gen_docs_canaux.py` (nouveau) : génère `docs/DEUX-CANAUX.md`,
+  `docs/CANAL-VERIFIE.md` (141 lignes) et `docs/CANAL-EN-TRAVAUX.md` (340 lignes)
+  depuis les mesures, sans décision manuelle.
+
+Validation : `Canal VERIFIED v159 valide : 141 entrées` et
+`Canal EXPERIMENTAL v159 valide : 340 entrées`, tailles et SHA-256 conformes.

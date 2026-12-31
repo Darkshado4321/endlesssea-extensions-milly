@@ -1,7 +1,17 @@
 # Rapport d'intégration — canal Milly
 
-Bundle source : 482 extensions, index v157.
-Canal produit : index v158, 481 entrées.
+Bundle source : 482 extensions, index v158.
+Canaux produits : index vérifié v159 (142 entrées) et en-travaux (339 entrées).
+
+## Séparation marche / ne marche pas
+
+`index.json` ne contient que les sources dont **un flux a été lu en direct**
+lors de la dernière sonde ; `en-travaux/index.json` contient toutes les
+autres, avec le verdict mesuré (PARTIEL, CASSÉ, BLOQUÉ). Le tri est
+automatique, à partir de `audit/verification-live.json` — aucune source
+n'est déplacée à la main et une mesure ratée n'est jamais convertie en OK.
+
+Listes nominatives : `docs/CANAL-VERIFIE.md`, `docs/CANAL-EN-TRAVAUX.md`.
 
 ## Corrections appliquées
 
@@ -9,7 +19,7 @@ Canal produit : index v158, 481 entrées.
 |---:|---|---|
 | 1 | `apkUrl` pointait vers `raw.githubusercontent.com/TON-COMPTE/…` pour les 481 entrées : l'application ne pouvait télécharger aucun script. | Base raw réelle injectée, SHA-256 et taille recalculés. |
 | 2 | 33 identifiants identiques à ceux du dépôt officiel : ajouter les deux dépôts provoquait un conflit d'identifiant. | Préfixe `dev.endlesssea.milly.` sur les 480 entrées. |
-| 3 | 453 entrées sur 482 marquées 18+, dont des sources généralistes (123Movies, Anime-Sama…) : elles disparaissaient dès que le filtre adulte était désactivé. | Classification par hôte et par jeton (`tools/nsfw_rules.json`) : 250 repassées en non adulte, 0 promues 18+, 202 restent 18+. |
+| 3 | 453 entrées sur 482 marquées 18+, dont des sources généralistes (123Movies, Anime-Sama…) : elles disparaissaient dès que le filtre adulte était désactivé. | Classification par hôte et par jeton (`tools/nsfw_rules.json`) : 250 repassées en non adulte, 0 promues 18+, 106 restent 18+. |
 | 4 | Description identique partout (« Vidéos pour adultes depuis … (18+) »), y compris pour du contenu familial. | Texte dérivé du nom, des types et de la langue. |
 | 5 | `versionName` figée à `0.1.0` sans mécanisme de mise à jour. | `index.version` incrémenté, `channel` et `verifiedAt` ajoutés. |
 | 6 | Aucune validation automatique dans le bundle. | `tools/validate_milly.py` + workflow CI. |

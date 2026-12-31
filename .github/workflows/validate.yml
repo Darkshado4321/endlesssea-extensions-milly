@@ -1,0 +1,21 @@
+name: validate
+on:
+  push:
+  pull_request:
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validation du canal vérifié
+        run: python3 tools/validate_milly.py --index index.json --channel VERIFIED --cross en-travaux/index.json
+      - name: Validation du canal en travaux
+        run: python3 tools/validate_milly.py --index en-travaux/index.json --channel EXPERIMENTAL --cross index.json
+      - name: Syntaxe JavaScript
+        run: for script in dist/*.js; do node --check "$script"; done
