@@ -128,6 +128,29 @@ async function fetchPage(url, referer) {
   return await http.get(url, headers);
 }
 
+/* L'application sait rendre une page (WebView) : `http.getRendered(url,
+ * headers, waitMs)`. C'est la SEULE façon d'obtenir un catalogue que le site
+ * construit en JavaScript — sans appel natif, la page revient vide et la source
+ * paraît morte alors qu'elle publie 80 fiches. On l'utilise en repli, jamais en
+ * premier choix : le rendu coûte un WebView complet. */
+function renduDisponible() {
+  return typeof http !== "undefined" && typeof http.getRendered === "function";
+}
+
+async function fetchRendered(url, referer, waitMs) {
+  if (!renduDisponible()) return "";
+  const headers = JSON.stringify(headersFor(referer || SITE.base + "/"));
+  try {
+    const body = await http.getRendered(url, headers, waitMs || 3500);
+    log("RENDU " + (body ? body.length : 0) + "o " + url);
+    return body || "";
+  } catch (e) {
+    if (isChallenge(e)) throw e;
+    log("rendu impossible pour " + url + " : " + e);
+    return "";
+  }
+}
+
 function absUrl(raw, base) {
   let s = String(raw || "").trim().replace(/&amp;/g, "&");
   if (!s || s.indexOf("data:") === 0 || s.indexOf("javascript:") === 0) return "";
@@ -702,6 +725,15 @@ async function getMainPage(page, category) {
       const home = await fetchPage(SITE.base + "/", SITE.base + "/");
       items = parseCards(home, SITE.base + "/");
     }
+    // Catalogue construit en JavaScript : le HTML natif ne contient aucune
+    // carte. On demande la page rendue (une seule fois, seulement si vide).
+    if (!items.length && renduDisponible()) {
+      const rendered = await fetchRendered(url, SITE.base + "/");
+      if (rendered) {
+        items = parseCards(rendered, url);
+        if (items.length) log("catalogue rendu " + url + " -> " + items.length + " cartes");
+      }
+    }
     log("catalogue " + url + " -> " + items.length + " cartes");
     return { items: items, page: p, hasNextPage: items.length >= 8 };
   } catch (e) {
@@ -947,7 +979,15 @@ async function search(query, page, filters) {
     }
     try {
       const body = await fetchPage(url, SITE.base + "/");
-      const items = parseCards(body, url);
+      let items = parseCards(body, url);
+      // Recherche rendue en JavaScript : le HTML natif ne porte aucune carte.
+      if (items.length === 0 && i < configured.length && renduDisponible()) {
+        const rendered = await fetchRendered(url, SITE.base + "/");
+        if (rendered) {
+          items = parseCards(rendered, url);
+          if (items.length) log("recherche rendue " + url + " -> " + items.length + " cartes");
+        }
+      }
       if (items.length === 0) continue;
       if (i >= configured.length && items.length < 3) continue;
       // Un motif inconnu rend souvent la page d'accueil en 200 : si
@@ -3982,6 +4022,18 @@ async function loadLinksRaw(payloadJson) {
   // dit pas quels hébergeurs ont échoué, et on ne peut pas les corriger.
   log("aucun flux direct, " + embeds.length + " lecteur(s) embarqué(s)" +
       (embeds.length ? " : " + embeds.slice(0, 8).join(" | ") : ""));
+  // Fiche dont les lecteurs sont injectés en JavaScript : le HTML natif n'en
+  // contient aucun. On redemande la page rendue AVANT de conclure « rien ».
+  if (collected.length === 0 && embeds.length === 0 && renduDisponible()) {
+    const rendered = await fetchRendered(pageUrl, SITE.base + "/");
+    if (rendered) {
+      collect(await siteSpecificLinks(rendered, pageUrl));
+      collect(directLinksFrom(rendered, pageUrl));
+      collect(await smpPlayerLinks(rendered, pageUrl));
+      embeds = harvest(rendered, pageUrl);
+      if (embeds.length || collected.length) log("fiche rendue : " + collected.length + " flux, " + embeds.length + " lecteur(s)");
+    }
+  }
   if (collected.length === 0 && embeds.length === 0) {
     // Fiche de série / de saison : les players sont sur l'épisode.
     const epUrl = firstEpisodeHref(body, pageUrl);

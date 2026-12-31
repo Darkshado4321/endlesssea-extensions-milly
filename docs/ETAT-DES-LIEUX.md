@@ -11,10 +11,10 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 
 | Verdict | Entrées | Ce que ça veut dire |
 |---|---:|---|
-| **OK** | 132 | catalogue + fiche + **flux mesuré** |
-| **PARTIEL** | 204 | lisible (catalogue, recherche, fiche) mais **aucun flux** au moment de la sonde |
-| **CASSÉ** | 108 | même le catalogue ne se lit plus |
-| **BLOQUÉ** | 39 | accès refusé (géo, captcha, compte) |
+| **OK** | 142 | catalogue + fiche + **flux mesuré** |
+| **PARTIEL** | 236 | lisible (catalogue, recherche, fiche) mais **aucun flux** au moment de la sonde |
+| **CASSÉ** | 67 | même le catalogue ne se lit plus |
+| **BLOQUÉ** | 38 | accès refusé (géo, captcha, compte) |
 
 ## Par type de contenu (toutes entrées)
 
@@ -34,20 +34,21 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Cause | Sources |
 |---|---:|
 | aucun lecteur dans la page | 81 |
-| hébergeur hors pack, ou page sans lien exploitable | 34 |
+| hébergeur hors pack, ou page sans lien exploitable | 42 |
+| catalogue vide | 24 |
+| liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | 14 |
 | liens non vérifiés (HTTP 404 text/html) | 11 |
-| catalogue vide | 10 |
-| liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | 9 |
+| accès refusé (403) | 10 |
 | liens non vérifiés (HTTP 403 text/html) | 8 |
-| accès refusé (403) | 8 |
+| page introuvable (404) | 7 |
 | lecteur absent ou sans flux sur le titre sonde | 6 |
 | origine muette (522) | 6 |
-| page introuvable (404) | 6 |
 | liens non vérifiés (HTTP 200 text/html) | 5 |
 | liens non vérifiés (HTTP 403 text/html | HTTP 403 text/html) | 4 |
 | liens non vérifiés (HTTP 200 text/html | HTTP 200 text/html) | 3 |
 | liens non vérifiés (HTTP 200 text/html | HTTP 523 text/html) | 1 |
 | hébergeurs confiés au pack (Dailymotion) sans flux rendu | 1 |
+| hébergeurs confiés au pack (AnsEmbed, Uqload, Smoothpre) sans flux rendu | 1 |
 | hébergeurs confiés au pack (Vidmoly, Voe) sans flux rendu | 1 |
 | hébergeurs confiés au pack (Vidara, Uqload) sans flux rendu | 1 |
 | hébergeurs confiés au pack (Vidzy, Uqload) sans flux rendu | 1 |
@@ -57,6 +58,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | hébergeurs confiés au pack (EmbedOrigin) sans flux rendu | 1 |
 | liens non vérifiés (HTTP 410 text/html | HTTP 410 text/html) | 1 |
 | hébergeurs confiés au pack (Voe) sans flux rendu | 1 |
+| liens non vérifiés (HTTP 474 text/html | HTTP 474 text/html) | 1 |
 | hébergeurs confiés au pack (DoodStream) sans flux rendu | 1 |
 | hébergeurs confiés au pack (Sibnet, Uqload, MyVi) sans flux rendu | 1 |
 
@@ -77,9 +79,11 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | AllClassicPorn | `allclassicporn` | 1 | liens non vérifiés (HTTP 403 text/html) | — |
 | AllMovieLand | `allmovieland` | 0 | catalogue vide | — |
 | Anichi | `anichi` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
+| Anikage | `anikage` | 0 | catalogue vide | — |
 | AniKoto | `anikoto` | 0 | aucun lecteur dans la page | — |
 | AnimeAV1 | `animeav1` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | AnimeCloud | `animecloud` | 0 | catalogue vide | — |
+| AnimeDekho | `animedekho` | 0 | accès refusé (403) | — |
 | AnimeFreak | `animefreak` | 0 | aucun lecteur dans la page | — |
 | AnimeHeaven | `animeheaven` | 0 | aucun lecteur dans la page | — |
 | AnimeIdHentai | `animeidhentai` | 1 | liens non vérifiés (HTTP 403 text/html) | — |
@@ -94,15 +98,21 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Animesalt | `animesalt` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | AnimeStars | `animestars` | 0 | aucun lecteur dans la page | — |
 | AnimeSuge | `animesuge` | 1 | liens non vérifiés (HTTP 403 text/html) | — |
+| AnimeVost | `animevost` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
+| AnimeVostFR | `animevostfr` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | AnimeWorld | `animeworld` | 0 | aucun lecteur dans la page | — |
 | Animexin | `animexin` | 0 | hébergeurs confiés au pack (Dailymotion) sans flux rendu | — |
+| AnimoFlix | `animoflix` | 0 | hébergeurs confiés au pack (AnsEmbed, Uqload, Smoothpre) sans flux rendu | — |
+| AniPm | `anipm` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Anirex | `anirex` | 0 | aucun lecteur dans la page | — |
+| AniSnatch | `anisnatch` | 2 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | AniWatch | `aniwatch` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | AniWaves | `aniwaves` | 0 | aucun lecteur dans la page | — |
 | Aniworld | `aniworld` | 0 | hébergeurs confiés au pack (Vidmoly, Voe) sans flux rendu | — |
 | AnySex | `anysex` | 6 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | Asianpinay | `asianpinay` | 11 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | AsuraScans | `asurascans` | 0 | aucun lecteur dans la page | oui |
+| Audius | `audius` | 0 | catalogue vide | — |
 | AZMovies | `azmovies` | 0 | accès refusé (403) | — |
 | BanglaPlex | `banglaplex` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Bflix | `bflix` | 0 | aucun lecteur dans la page | — |
@@ -115,15 +125,18 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | CineMaterial | `cinematerial` | 0 | lecteur absent ou sans flux sur le titre sonde | — |
 | Cinetimes | `cinetimes` | 0 | catalogue vide | — |
 | Coflix | `coflix` | 0 | accès refusé (403) | — |
+| Comizy | `comizy` | 0 | catalogue vide | oui |
 | Divicast | `divicast` | 0 | catalogue vide | — |
 | DocumentaryArea | `documentaryarea` | 0 | accès refusé (403) | — |
 | DocumentaryHeaven | `documentaryheaven` | 0 | aucun lecteur dans la page | — |
 | DocumentaryNet | `documentarynet` | 0 | aucun lecteur dans la page | — |
+| DocumentaryStorm | `documentarystorm` | 0 | catalogue vide | — |
 | DocumentaryWorld | `documentaryworld` | 0 | accès refusé (403) | — |
 | Donghuastream | `donghuastream` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Dorcel | `dorcel` | 0 | lecteur absent ou sans flux sur le titre sonde | — |
 | DudeFilms | `dudefilms` | 0 | aucun lecteur dans la page | — |
 | E-Hentai | `ehentai` | 0 | hébergeur hors pack, ou page sans lien exploitable | oui |
+| EvilAngel | `evilangel` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | FamilyPorn | `familyporn` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | FilmsForAction | `filmsforaction` | 0 | aucun lecteur dans la page | — |
 | FilmStreaming | `filmstreaming` | 0 | aucun lecteur dans la page | — |
@@ -140,9 +153,13 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | FSOnline | `fsonline` | 0 | catalogue vide | — |
 | FullHDFilmizlesene | `fullhdfilmizlesene` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Goojara | `goojara` | 0 | aucun lecteur dans la page | — |
+| Gotaku | `gotaku` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
+| GoWatch | `gowatch` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Happy2hub | `happy2hub` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
+| HClips | `hclips` | 10 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | HDhub4u | `hdhub4u` | 0 | aucun lecteur dans la page | — |
 | HDSS (French-Stream) | `hdss` | 0 | hébergeurs confiés au pack (Frembed) sans flux rendu | — |
+| HDToday | `hdtoday` | 0 | catalogue vide | — |
 | HentaiBee | `hentaibee` | 0 | page introuvable (404) | — |
 | HentaiDude | `hentaidude` | 1 | liens non vérifiés (HTTP 200 text/html) | — |
 | HentaiHaven | `hentaihaven` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
@@ -155,9 +172,12 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | HentaiRead | `hentairead` | 0 | aucun lecteur dans la page | — |
 | HentaiSun | `hentaisun` | 0 | aucun lecteur dans la page | — |
 | HentaiTube | `hentaitube` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
+| HentaiWave | `hentaiwave` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Hindmoviez | `hindmoviez` | 0 | aucun lecteur dans la page | — |
 | Horny69 | `horny69` | 0 | accès refusé (403) | — |
+| Hotmovs | `hotmovs` | 12 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | HStream | `hstream` | 0 | origine muette (522) | — |
+| Hurawatch | `hurawatch` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Hustler | `hustler` | 0 | aucun lecteur dans la page | — |
 | Idlix | `idlix` | 0 | catalogue vide | — |
 | IVI | `ivi` | 0 | lecteur absent ou sans flux sur le titre sonde | — |
@@ -167,8 +187,10 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | JavMost | `javmost` | 0 | origine muette (522) | — |
 | JulesJordan | `julesjordan` | 0 | aucun lecteur dans la page | — |
 | JustWatch | `justwatch` | 1 | liens non vérifiés (HTTP 404 application/xml) | — |
+| Kanopy | `kanopy` | 0 | catalogue vide | — |
 | KissAnime | `kissanime` | 0 | aucun lecteur dans la page | — |
 | KissAsian | `kissasian` | 0 | page introuvable (404) | — |
+| Kitsu | `kitsu` | 0 | catalogue vide | oui |
 | Koreaye | `koreaye` | 0 | aucun lecteur dans la page | — |
 | KRX18 | `krx18` | 0 | catalogue vide | — |
 | Latanime | `latanime` | 0 | aucun lecteur dans la page | — |
@@ -178,18 +200,21 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Ma Playlist TV | `ma-playlist-tv` | 0 | page introuvable (404) | — |
 | MangaBat | `mangabat` | 0 | hébergeur hors pack, ou page sans lien exploitable | oui |
 | MangaBox | `mangabox` | 0 | aucun lecteur dans la page | oui |
+| MangaFire | `mangafire` | 0 | catalogue vide | oui |
 | MangaFox | `mangafox` | 0 | origine muette (522) | oui |
 | MangaGo | `mangago` | 0 | aucun lecteur dans la page | oui |
 | MangaHere | `mangahere` | 0 | origine muette (522) | oui |
 | MangaHill | `mangahill` | 0 | aucun lecteur dans la page | oui |
 | MangaKalot | `mangakalot` | 0 | aucun lecteur dans la page | oui |
 | MangaKawaii | `mangakawaii` | 0 | hébergeur hors pack, ou page sans lien exploitable | oui |
+| MangaPlus | `mangaplus` | 0 | catalogue vide | oui |
 | MangaTop | `mangatop` | 0 | aucun lecteur dans la page | oui |
 | MangaTown | `mangatown` | 0 | origine muette (522) | oui |
 | Max | `maxporn` | 3 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | Megakino | `megakino` | 10 | liens non vérifiés (HTTP 403 text/html | HTTP 403 text/html) | — |
 | Megashare | `megashare` | 0 | aucun lecteur dans la page | — |
 | Mmsvibex | `mmsvibex` | 0 | aucun lecteur dans la page | — |
+| Moiflix | `moiflix` | 0 | catalogue vide | — |
 | Molotov | `molotov` | 0 | aucun lecteur dans la page | — |
 | Motchill | `motchill` | 0 | aucun lecteur dans la page | — |
 | Movies2Watch | `movies2watch` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
@@ -205,6 +230,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | NetPorn | `netporn` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | Nkiri | `nkiri` | 0 | aucun lecteur dans la page | — |
 | Nyaa | `nyaa` | 0 | page introuvable (404) | — |
+| ObejrzyjTo | `obejrzyjto` | 0 | catalogue vide | — |
 | Oneplay | `oneplay` | 0 | aucun lecteur dans la page | — |
 | OnlyPorn | `onlyporn` | 0 | lecteur absent ou sans flux sur le titre sonde | — |
 | OnScreens | `onscreens` | 1 | liens non vérifiés (HTTP 200 text/html) | — |
@@ -212,6 +238,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | OppaiStream | `oppaistream` | 0 | page introuvable (404) | — |
 | Otakutsu | `otakutsu` | 0 | aucun lecteur dans la page | — |
 | Papadustream | `papadustream` | 0 | page introuvable (404) | — |
+| PelisPlus | `pelisplus` | 0 | page introuvable (404) | — |
 | Pencurimovie | `pencurimovie` | 0 | aucun lecteur dans la page | — |
 | Penthouse | `penthouse` | 0 | aucun lecteur dans la page | — |
 | PerfectGirls | `perfectgirls` | 6 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
@@ -228,6 +255,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | PornHat | `pornhat` | 6 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | PornHD3x | `pornhd3x` | 1 | liens non vérifiés (HTTP 404 text/html) | — |
 | Pornhub | `pornhub` | 21 | liens non vérifiés (HTTP 403 text/html | HTTP 403 text/html) | — |
+| PornL | `pornl` | 12 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | PornoKino | `pornokino` | 0 | aucun lecteur dans la page | — |
 | PornoLand | `pornoland` | 8 | liens non vérifiés (HTTP 410 text/html | HTTP 410 text/html) | — |
 | PornTop | `porntop` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
@@ -239,12 +267,14 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Rezka | `rezka` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | RoshyTv | `roshytv` | 3 | liens non vérifiés (HTTP 200 text/html | HTTP 200 text/html) | — |
 | RouVideo | `rouvideo` | 0 | aucun lecteur dans la page | — |
+| SadisFlix | `sadisflix` | 0 | catalogue vide | — |
 | ScanVF | `scanvf` | 0 | aucun lecteur dans la page | oui |
 | Sex3 | `sex3` | 0 | accès refusé (403) | — |
 | Sexfilm | `sexfilm` | 0 | hébergeurs confiés au pack (Voe) sans flux rendu | — |
 | SexTB | `sextb` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | SexTv | `sextv` | 1 | liens non vérifiés (HTTP 404 text/html) | — |
 | SoundCloud | `soundcloud` | 0 | aucun lecteur dans la page | — |
+| Spicevids | `spicevids` | 3 | liens non vérifiés (HTTP 474 text/html | HTTP 474 text/html) | — |
 | SportStream | `sportstream` | 0 | aucun lecteur dans la page | — |
 | Spotify | `spotify` | 0 | aucun lecteur dans la page | — |
 | Sxyprn | `sxyprn` | 0 | hébergeurs confiés au pack (DoodStream) sans flux rendu | — |
@@ -254,10 +284,14 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | TopDocumentaryFilms | `topdocumentaryfilms` | 0 | aucun lecteur dans la page | — |
 | TotalSportek | `totalsportek` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | TubeGalore | `tubegalore` | 3 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
+| TubePornClassic | `tubepornclassic` | 0 | catalogue vide | — |
 | TV5MondePlus | `tv5mondeplus` | 0 | accès refusé (403) | — |
+| Txxx | `txxx` | 2 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | VegaMovies | `vegamovies` | 0 | aucun lecteur dans la page | — |
+| VoirFilm | `voirfilm` | 0 | accès refusé (403) | — |
 | VostFree | `vostfree` | 0 | hébergeurs confiés au pack (Sibnet, Uqload, MyVi) sans flux rendu | — |
 | WatchHentai | `watchhentai` | 1 | liens non vérifiés (HTTP 404 text/html) | — |
+| WeebCentral | `weebcentral` | 0 | catalogue vide | oui |
 | Wiflix | `wiflix` | 0 | aucun lecteur dans la page | — |
 | WookaFR | `wookafr` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | XalaFlix (Purstream) | `xalaflix` | 1 | liens non vérifiés (HTTP 200 text/html) | — |
@@ -269,48 +303,34 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Youperv | `youperv` | 1 | liens non vérifiés (HTTP 404 text/html) | — |
 | YTS | `yts` | 0 | aucun lecteur dans la page | — |
 
-## Les CASSÉ (108)
+## Les CASSÉ (67)
 
 | Extension | slug | motif relevé |
 |---|---|---|
 | Aflamk1 | `aflamk1` | catalogue vide |
-| Anikage | `anikage` | catalogue vide |
 | AniLight | `anilight` | catalogue vide |
 | AnimeBinge | `animebinge` | catalogue vide |
-| AnimeDekho | `animedekho` | accès refusé (403) |
 | Animedubhindi | `animedubhindi` | origine muette (522) |
 | AnimeFLV | `animeflv` | origine muette (522) |
 | AnimeFox | `animefox` | origine muette (522) |
 | AnimeNova | `animenova` | aucun lecteur dans la page |
 | AnimesUltra | `animesultra` | catalogue vide |
-| AnimeVost | `animevost` | catalogue vide |
-| AnimeVostFR | `animevostfr` | catalogue vide |
 | AnimeWave | `animewave` | catalogue vide |
-| AnimoFlix | `animoflix` | accès refusé (403) |
-| AniPm | `anipm` | catalogue vide |
-| AniSnatch | `anisnatch` | catalogue vide |
 | AniStream | `anistream` | catalogue vide |
-| Audius | `audius` | catalogue vide |
 | Bandcamp | `bandcamp` | catalogue vide |
-| BangBros | `bangbros` | catalogue vide |
 | BapPhim | `bapphim` | catalogue vide |
 | Brokestraightboys | `brokestraightboys` | catalogue vide |
 | Cineby | `cineby` | catalogue vide |
 | CineStream | `cinestream` | catalogue vide |
 | CineZone | `cinezone` | catalogue vide |
-| Comizy | `comizy` | catalogue vide |
 | CpasMieux | `cpasmieux` | catalogue vide |
 | Desicinemas | `desicinemas` | catalogue vide |
-| DigitalPlayground | `digitalplayground` | catalogue vide |
-| DocumentaryStorm | `documentarystorm` | catalogue vide |
 | DocumentaryTube | `documentarytube` | page introuvable (404) |
 | Domgrav | `domgrav` | page introuvable (404) |
 | DramaCool | `dramacool` | aucun lecteur dans la page |
 | Dulo | `dulo` | catalogue vide |
-| EffedUpMovies | `effedupmovies` | catalogue vide |
 | eFilm | `efilm` | catalogue vide |
 | Empire Streaming | `empirestreaming` | catalogue vide |
-| EvilAngel | `evilangel` | catalogue vide |
 | Pack extracteurs (canal Milly) | `extractors-pack-milly` | motif non relevé dans les journaux |
 | Fapality | `fapality` | catalogue vide |
 | Fivemovierulz | `fivemovierulz` | catalogue vide |
@@ -318,71 +338,44 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | FMovies24 | `fmovies24` | catalogue vide |
 | FMTeam | `fmteam` | catalogue vide |
 | GDrivePlayer | `gdriveplayer` | catalogue vide |
-| Gotaku | `gotaku` | catalogue vide |
-| GoWatch | `gowatch` | catalogue vide |
-| HClips | `hclips` | catalogue vide |
 | Hdmovie2 | `hdmovie2` | catalogue vide |
-| HDToday | `hdtoday` | catalogue vide |
 | HentaiCloud | `hentaicloud` | accès refusé (403) |
 | HentaiMouse | `hentaimouse` | catalogue vide |
 | HentaiTV | `hentaitv` | catalogue vide |
-| HentaiWave | `hentaiwave` | catalogue vide |
 | Hitomi | `hitomi` | catalogue vide |
-| Hotmovs | `hotmovs` | catalogue vide |
-| Hurawatch | `hurawatch` | catalogue vide |
 | Jamendo | `jamendo` | catalogue vide |
 | Javseen | `javseen` | page introuvable (404) |
-| Kanopy | `kanopy` | catalogue vide |
 | KickAssAnime | `kickassanime` | catalogue vide |
-| KinkySpa | `kinkyspa` | catalogue vide |
-| Kitsu | `kitsu` | catalogue vide |
 | Last.fm | `lastfm` | catalogue vide |
 | LookMovie | `lookmovie` | catalogue vide |
-| MangaFire | `mangafire` | catalogue vide |
 | MangaGoat | `mangagoat` | catalogue vide |
-| MangaOwl | `mangaowl` | catalogue vide |
-| MangaPlus | `mangaplus` | catalogue vide |
-| Mofos | `mofos` | catalogue vide |
-| Moiflix | `moiflix` | catalogue vide |
+| MangaOwl | `mangaowl` | page introuvable (404) |
 | MuiFlix | `muiflix` | catalogue vide |
 | MyFlixerz | `myflixerz` | catalogue vide |
 | NubileFilms | `nubilefilms` | catalogue vide |
 | NudeVista | `nudevista` | catalogue vide |
-| ObejrzyjTo | `obejrzyjto` | catalogue vide |
 | Ok.ru | `okru` | catalogue vide |
 | OnePace | `onepace` | catalogue vide |
 | Paradisehill | `paradisehill` | page introuvable (404) |
-| PelisPlus | `pelisplus` | page introuvable (404) |
 | Playboy | `playboy` | catalogue vide |
 | PlayVids | `playvids` | catalogue vide |
 | Pornken | `pornken` | catalogue vide |
-| PornL | `pornl` | catalogue vide |
 | PornoTube | `pornotube` | catalogue vide |
 | PornTube | `porntube` | catalogue vide |
 | Purstream | `purstream` | catalogue vide |
 | Rakuten TV | `rakutentv` | catalogue vide |
-| RealityKings | `realitykings` | catalogue vide |
 | RetroCrush | `retrocrush` | catalogue vide |
 | Rusporn | `rusporn` | catalogue vide |
-| SadisFlix | `sadisflix` | catalogue vide |
 | ScanManga | `scanmanga` | catalogue vide |
 | Senpai Stream | `senpaistream` | catalogue vide |
-| SerieStreaming | `seriestreaming` | catalogue vide |
 | ShesFreaky | `shesfreaky` | catalogue vide |
-| Spicevids | `spicevids` | catalogue vide |
 | SubsPlease | `subsplease` | catalogue vide |
 | Tirexo | `tirexo` | catalogue vide |
 | Toonstream | `toonstream` | page introuvable (404) |
-| TubePornClassic | `tubepornclassic` | catalogue vide |
-| Tubi | `tubi` | catalogue vide |
-| Twistys | `twistys` | catalogue vide |
-| Txxx | `txxx` | catalogue vide |
-| VoirFilm | `voirfilm` | accès refusé (403) |
-| WeebCentral | `weebcentral` | catalogue vide |
 | Wicked | `wicked` | catalogue vide |
 | ZoneTelechargement | `zonetelechargement` | catalogue vide |
 
-## Les BLOQUÉ (39)
+## Les BLOQUÉ (38)
 
 | Extension | slug | motif relevé |
 |---|---|---|
@@ -391,7 +384,6 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | CamwhoresBay | `camwhoresbay` | accès refusé (403) |
 | CosXPlay | `cosxplay` | accès refusé (403) |
 | Discogs | `discogs` | accès refusé (403) |
-| EFukt | `efukt` | accès refusé (403) |
 | Fapix | `fapix` | accès refusé (403) |
 | FlixTor | `flixtor` | accès refusé (403) |
 | Gomovies | `gomovies` | accès refusé (403) |
@@ -426,7 +418,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Whoreshub | `whoreshub` | accès refusé (403) |
 | YPorn | `yporn` | accès refusé (403) |
 
-## Les OK (132)
+## Les OK (142)
 
 Elles ont rendu **au moins un flux** à la dernière mesure.
 
@@ -438,6 +430,7 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | AnimeGG | `animegg` | 2 |
 | Anime-Sama | `animesama` | 1 |
 | BadTv | `badtv` | 1 |
+| BangBros | `bangbros` | 12 |
 | Beeg | `beeg` | 1 |
 | BigPorn | `bigporn` | 3 |
 | BlogDePelis | `blogdepelis` | 1 |
@@ -447,9 +440,12 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | DaftSex | `daftsex` | 12 |
 | Desihub | `desihub` | 2 |
 | Desisins | `desisins` | 1 |
+| DigitalPlayground | `digitalplayground` | 4 |
 | DirtyShip | `dirtyship` | 1 |
 | Doeda | `doeda` | 1 |
 | DrTuber | `drtuber` | 12 |
+| EffedUpMovies | `effedupmovies` | 1 |
+| EFukt | `efukt` | 1 |
 | ePawg | `epawg` | 4 |
 | EPorner | `eporner` | 5 |
 | EroticMV | `eroticmv` | 1 |
@@ -488,6 +484,7 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | Javx | `javx` | 3 |
 | JizzBunker | `jizzbunker` | 3 |
 | Kalite18 | `kalite18` | 4 |
+| KinkySpa | `kinkyspa` | 4 |
 | Kopeda | `kopeda` | 1 |
 | KoreanPornMovie | `koreanpornmovie` | 2 |
 | LetMeJerk | `letmejerk` | 2 |
@@ -496,6 +493,7 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | MegaTube | `megatube` | 12 |
 | MilfNut | `milfnut` | 1 |
 | MissAV | `missav` | 1 |
+| Mofos | `mofos` | 8 |
 | MovieBox | `moviebox` | 1 |
 | NekoSama | `nekosama` | 4 |
 | NoodleMagazine | `noodlemagazine` | 12 |
@@ -525,11 +523,13 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | PornWatch | `pornwatch` | 3 |
 | PornZone | `pornzone` | 4 |
 | RareFilmm | `rarefilmm` | 6 |
+| RealityKings | `realitykings` | 7 |
 | Redgifs | `redgifs` | 2 |
 | RedPorn | `redporn` | 1 |
 | RedTube | `redtube` | 12 |
 | Rule34video | `rule34video` | 15 |
 | Samehadaku | `samehadaku` | 1 |
+| SerieStreaming | `seriestreaming` | 4 |
 | SexHD | `sexhd` | 4 |
 | SexTube | `sextube` | 1 |
 | SexU | `sexu` | 1 |
@@ -541,7 +541,9 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | ToonTales | `toontales` | 1 |
 | TrendyPorn | `trendyporn` | 2 |
 | Tube8 | `tube8` | 12 |
+| Tubi | `tubi` | 12 |
 | TurkPorno | `turkporno` | 1 |
+| Twistys | `twistys` | 12 |
 | Uncut99 | `uncut99` | 1 |
 | UnderHentai | `underhentai` | 9 |
 | UnusualPornX | `unusualpornx` | 16 |

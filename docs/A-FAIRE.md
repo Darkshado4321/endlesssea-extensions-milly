@@ -1,6 +1,6 @@
 # À faire — ce qu'il reste à améliorer, par ordre de rendement
 
-**État au 2026-12-31, canal v154** (pack 1.14.0, 49 serveurs) — **flux vérifiés**.
+**État au 2026-12-31, canal v155** (pack 1.14.0, 49 serveurs) — **flux vérifiés**.
 Compagnons dans ce dossier : `ETAT-DES-LIEUX.md` (les 483 entrées et leur motif),
 `LIMITES-APPLICATION.md` (ce que le bac à sable ne permet pas),
 `a-faire.csv` (les sources non-OK, une ligne chacune, avec l'action proposée),
@@ -8,9 +8,9 @@ Compagnons dans ce dossier : `ETAT-DES-LIEUX.md` (les 483 entrées et leur motif
 
 ## Où on en est
 
-| Verdict | v142 | **v154** |
+| Verdict | v142 | **v155** |
 |---|---:|---:|
-| OK (catalogue + fiche + **flux vérifié**) | 134 | **130** |
+| OK (catalogue + fiche + **flux vérifié**) | 134 | **132** |
 | PARTIEL (lisible, aucun flux vérifié) | 188 | **207** |
 | CASSÉ (le site lui-même est en panne) | 124 | **108** |
 | BLOQUÉ (géo, captcha, compte) | 37 | **39** |

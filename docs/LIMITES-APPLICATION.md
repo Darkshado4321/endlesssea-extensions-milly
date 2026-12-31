@@ -256,9 +256,12 @@ pas un défaut de nos extensions, et il ne sert à rien de les recompter comme
 **Réparé malgré tout** : `play.crawl.team` (VLXX) — playlist HLS servie sous une
 adresse sans extension, extracteur dédié ajouté au moteur.
 
-**Ce qu'il faut côté application, et qui débloque le plus** :
+**Réglé depuis (canal v156 + application 2.0.35)** :
 
-1. préambule `setTimeout` (les 8 extensions officielles françaises appellent
-   `setTimeout` sans garde : catalogue complet, 0 flux) ;
-2. `http.getRendered` pour `anikage`, `coflix.re`, `tabooporn` et les lecteurs
-   « gabarit JS » ci-dessus.
+1. `setTimeout` — livré dans 2.0.35 (`__host.sleep` + `clearTimeout`) ;
+2. `http.getRendered` — le pont existait depuis 2.0.34, **nos extensions ne
+   l'appelaient pas** ; le moteur s'en sert maintenant en repli. Gain mesuré :
+   **+10 OK** et 41 sources sorties de CASSÉ (voir `RAPPORT-ENDLESSSEA.md`).
+
+**Ce qui reste vraiment fermé** : les lecteurs de la liste ci-dessus (Turnstile,
+410, gabarits JS servis par un domaine tiers) et les 38 sources BLOQUÉES.

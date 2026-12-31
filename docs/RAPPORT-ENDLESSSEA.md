@@ -3615,3 +3615,116 @@ auto-embed, 11 routes déplacées, 8 extracteurs couverts qui ne rendent rien,
    `xalaflix`, `missav`) rendent un catalogue complet et **0 flux** ;
 2. **`http.getRendered`** — `anikage`, `coflix.re`, `tabooporn`, et les lecteurs
    « gabarit JS » (`porntop`, `vidy.st`, `videoscdn.online`).
+
+## Publication (canal v155 + application 2.0.35)
+
+### Canal Milly sur GitHub
+
+Le dépôt `Darkshado4321/endlesssea-extensions-milly` **n'existait pas** (l'API
+répondait « Not Found ») alors que l'index du canal pointe vers ses URL
+`raw.githubusercontent.com`. Il a donc été **créé en public** — un dépôt privé ne
+peut pas être lu par `raw.githubusercontent` sans jeton, et l'application n'en
+envoie pas — puis rempli et poussé :
+
+| Contenu | Taille | Vérifié en direct |
+|---|---:|---|
+| `index.json` | 511 Ko | **200**, canal v155, 483 entrées |
+| `dist/` | 75 Mo / 482 scripts | **200** (`dist/123movies.js`, 166 ko) |
+| `icons/` | 1,9 Mo / 460 vignettes | **200** (`icons/123movies.png`) |
+| `docs/` | 926 Ko | rapport, limites, langues, état des sources |
+
+L'application peut désormais s'abonner à ce canal sans zip intermédiaire.
+
+### Application 2.0.35 — l'horloge qui manquait
+
+`JsProviderEngine.kt` : le pont exposait `http.*`, `html.*`, `crypto.*` (dont
+ECDSA P-256 et `getRendered`, déjà présents en 2.0.34) mais **aucune horloge**.
+Toute extension qui fait `await new Promise(r => setTimeout(r, 100))` mourait sur
+un `ReferenceError` : les 8 extensions officielles françaises rendaient un
+catalogue complet et **0 flux**.
+
+Correctif livré : `__host.sleep(ms)` (vrai délai côté hôte, coroutine, plafond
+30 s) + `setTimeout`, `clearTimeout`, `queueMicrotask` en JS, `setInterval`
+refusé explicitement. Vérifié hors application : un minuteur de 120 ms sort à
+122 ms, un minuteur annulé ne sort pas, `await` fonctionne.
+
+Chaîne CI : commit `83e5f46` → *Android CI* **succès** (tests unitaires + debug +
+release), tag `v2.0.35` → *Release* **succès**.
+
+| Fichier publié | Taille |
+|---|---:|
+| `endless-sea-2.0.35.apk` (R8 + shrinkResources) | **16,3 Mo** |
+| `endless-sea-2.0.35-debug.apk` | 41,4 Mo |
+| `SHA256SUMS.txt` | — |
+
+**Ce qui reste à prouver** : le gain des 8 sources françaises (+5 OK attendus)
+ne peut pas être mesuré depuis mon bac à sable, qui n'est pas l'application. Il
+faut installer 2.0.35, ouvrir une fiche de chaque source et me dire ce qui
+s'affiche ; ensuite je re-mesure et je publie le barème.
+
+## Passe AY — canal v156 : les catalogues construits en JavaScript
+
+### Le manque n'était plus dans l'application, il était chez nous
+
+L'application sait rendre une page depuis 2.0.34 (`http.getRendered`,
+`getRenderedFull`, vérifiés dans le DEX de l'APK 2.0.35). **Aucune de nos 482
+extensions ne l'appelait** : zéro occurrence. Sur un site dont le catalogue est
+assemblé en JavaScript, le HTML natif revient sans carte et la source était
+déclarée morte à tort.
+
+Le moteur demande donc maintenant la page **rendue**, en repli et une seule fois
+par page :
+
+| Point d'appel | Condition |
+|---|---|
+| `getMainPage` | le HTML natif ne rend **aucune** carte |
+| `search` | idem, sur un motif de recherche configuré |
+| `loadLinks` | ni flux direct **ni** lecteur embarqué dans la fiche |
+
+Le rendu coûte un WebView : il n'est jamais tenté avant l'échec du chemin natif,
+et le moteur journalise `RENDU <taille>o <url>` pour qu'on sache ce qui a été
+payé.
+
+### Mesurer sans mentir : une WebView dans le bac à sable
+
+Ma sonde n'a que `fetch` : elle aurait répondu « 0 carte » sur les mêmes pages et
+j'aurais annoncé un gain invérifiable. `tools/render_server.py` tient donc un
+**Chromium chaud** et rend la page à la demande (`GET /render?url=…&wait=…`) ;
+`live_probe.js` et `debug_one.js` exposent alors un `http.getRendered` identique
+à celui de l'application. La mesure reproduit le pont, pas une approximation.
+
+Contrôle avant/après sur la même page (`anikage.cc`) : HTML natif → **0 carte** ;
+HTML rendu → 474 ko et **24 cartes** (`div.group.card-link`).
+
+### Effet mesuré, lot par lot
+
+| Source | Avant | Après rendu |
+|---|---|---|
+| `bangbros` | 0 carte | **OK** — 24 cartes, 12 flux, 2 vérifiés |
+| `digitalplayground` | CASSÉ | **OK** — 4 flux, 2 vérifiés |
+| `effedupmovies` | CASSÉ | **OK** — 1 flux vérifié |
+| `efukt` | **BLOQUÉ** (captcha) | **OK** — la page rendue passe |
+| `kinkyspa`, `mofos`, `realitykings`, `twistys` | CASSÉ | **OK** |
+| `seriestreaming`, `tubi` | CASSÉ | **OK** |
+| `anikage` | 0 carte | 24 cartes (fiche toujours sans flux) |
+| `animevost`, `animevostfr` | 0 carte | 60 cartes chacun |
+| `animedekho` | 0 carte | 1 carte (site presque vide) |
+| `anifo`, `anipm`, `anisnatch`, `audius` | 0 carte | 16 à 50 cartes |
+
+Les sources qui restent à 0 carte **après** rendu ne sont pas un défaut de code :
+le rendu a bien eu lieu et la page ne contient rien (domaines expirés, page
+d'attente). Elles sont consignées comme telles.
+
+### Barème v156 (mesuré, pas estimé)
+
+| | v155 | **v156** |
+|---|---:|---:|
+| OK | 132 | **142** |
+| PARTIEL | 204 | 236 |
+| CASSÉ | 108 | **67** |
+| BLOQUÉ | 39 | 38 |
+| sources avec ≥1 flux | 174 | **192** |
+
+**+10 OK, et 41 sources sortent de CASSÉ.** Les langues ne bougent pas :
+4 multilingues (`animekai`, `hianime`, `nekosama`, `xhamster`), 2 sans étiquette
+(`desisins`, `rarefilmm`).
