@@ -1,8 +1,8 @@
 {
-  "name": "Endless Sea — canal Milly (expérimental)",
+  "name": "Milly — extensions vérifiées",
   "description": "Portage en masse de 482 sources CloudStream vers Endless Sea. Canal expérimental : les sources ne sont pas vérifiées une par une comme dans le dépôt officiel.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json",
-  "version": 156,
+  "version": 157,
   "channel": "EXPERIMENTAL",
   "verifiedAt": "2026-12-31",
   "extensions": [
@@ -1391,35 +1391,6 @@
       "description": {
         "fr": "AnimeVost — catalogue anime en français, catalogue et recherche propres au site.",
         "en": "AnimeVost — French anime catalogue, with the site's own catalogue and search."
-      },
-      "author": {
-        "name": "Milly (portage Endless Sea)",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://animevost.fr"
-    },
-    {
-      "id": "dev.endlesssea.milly.ext.animevostfr",
-      "name": "AnimeVostFR",
-      "version": 1,
-      "versionName": "0.1.0",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animevostfr.js",
-      "sha256": "09981b2c0db79e8b704eba9742d7ef3ad0973d5a1e3adbfb482a15e21ab92f0f",
-      "size": 168645,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animevostfr.png",
-      "languages": [
-        "fr"
-      ],
-      "types": [
-        "ANIME"
-      ],
-      "description": {
-        "fr": "AnimeVostFR — catalogue anime en français, catalogue et recherche propres au site.",
-        "en": "AnimeVostFR — French anime catalogue, with the site's own catalogue and search."
       },
       "author": {
         "name": "Milly (portage Endless Sea)",
@@ -7989,35 +7960,6 @@
       },
       "nsfw": false,
       "sourceUrl": "https://www.megakino.global"
-    },
-    {
-      "id": "dev.endlesssea.milly.ext.megashare",
-      "name": "Megashare",
-      "version": 1,
-      "versionName": "0.1.0",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/megashare.js",
-      "sha256": "7c9ccba390b5ea0512713bb02dda45380c94760fd1b0340d1d93c1f77eeb0407",
-      "size": 168097,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/megashare.png",
-      "languages": [
-        "en"
-      ],
-      "types": [
-        "MOVIE"
-      ],
-      "description": {
-        "fr": "Megashare — catalogue films en anglais, catalogue et recherche propres au site.",
-        "en": "Megashare — English movies catalogue, with the site's own catalogue and search."
-      },
-      "author": {
-        "name": "Milly (portage Endless Sea)",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://moviespro.watch"
     },
     {
       "id": "dev.endlesssea.milly.ext.megatube",

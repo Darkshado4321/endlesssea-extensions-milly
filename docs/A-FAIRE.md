@@ -1,6 +1,6 @@
 # À faire — ce qu'il reste à améliorer, par ordre de rendement
 
-**État au 2026-12-31, canal v155** (pack 1.14.0, 49 serveurs) — **flux vérifiés**.
+**État au 2026-12-31, canal v156** (pack 1.14.0, 49 serveurs) — **flux vérifiés**.
 Compagnons dans ce dossier : `ETAT-DES-LIEUX.md` (les 483 entrées et leur motif),
 `LIMITES-APPLICATION.md` (ce que le bac à sable ne permet pas),
 `a-faire.csv` (les sources non-OK, une ligne chacune, avec l'action proposée),
@@ -8,12 +8,12 @@ Compagnons dans ce dossier : `ETAT-DES-LIEUX.md` (les 483 entrées et leur motif
 
 ## Où on en est
 
-| Verdict | v142 | **v155** |
+| Verdict | v142 | **v156** |
 |---|---:|---:|
-| OK (catalogue + fiche + **flux vérifié**) | 134 | **132** |
+| OK (catalogue + fiche + **flux vérifié**) | 134 | **142** |
 | PARTIEL (lisible, aucun flux vérifié) | 188 | **207** |
 | CASSÉ (le site lui-même est en panne) | 124 | **108** |
-| BLOQUÉ (géo, captcha, compte) | 37 | **39** |
+| BLOQUÉ (géo, captcha, compte) | 37 | **38** |
 
 Le barème baisse parce qu'il est devenu honnête : la v146 mesurait avec un bac à
 sable Node qui fournissait `URL`, `setTimeout`, `Buffer`, `Intl`,
@@ -322,3 +322,15 @@ manquant ne pèse plus de 3 sources).
    `animoflix`, `allclassicporn`.
 4. **Rendu WebView** : dès que le correctif applicatif (`app-correctifs-v2.0.33.zip`,
    P1) est livré, brancher `http.getRendered` sur `anikage`, `coflix.re`, `tabooporn`.
+
+## Publication (fait le 31/12)
+
+- Canal **v155** publié sur `github.com/Darkshado4321/endlesssea-extensions-milly`
+  (dépôt créé pour l'occasion, public : `raw.githubusercontent` ne sert pas un
+  dépôt privé). Index, `dist/`, `icons/`, `docs/` vérifiés en 200.
+- Application **2.0.35** livrée : horloge `setTimeout` dans le bac à sable
+  (`__host.sleep` réel + `clearTimeout`, `setInterval` refusé). CI verte,
+  release publiée (APK R8 16,3 Mo + debug 41,4 Mo + SHA256SUMS).
+- **À confirmer par toi** : installer 2.0.35, ouvrir une fiche de `frembed`,
+  `frenchstream`, `hdss`, `movix`, `vostfree`, `cpasmieux`, `xalaflix`, `missav`.
+  Si les flux apparaissent, je re-mesure et le barème passe (≈ +5 OK).

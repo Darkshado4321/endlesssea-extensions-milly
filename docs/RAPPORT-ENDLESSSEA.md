@@ -3728,3 +3728,41 @@ d'attente). Elles sont consignées comme telles.
 **+10 OK, et 41 sources sortent de CASSÉ.** Les langues ne bougent pas :
 4 multilingues (`animekai`, `hianime`, `nekosama`, `xhamster`), 2 sans étiquette
 (`desisins`, `rarefilmm`).
+
+## Passe AZ — canal v157 : doublons supprimés, canal renommé, Movix/AnimoFlix mesurés
+
+### 1. Les doublons étaient bien réels, et identifiés
+
+Deux **paires d'extensions pointaient vers la même adresse source** — donc deux
+fois le même catalogue dans l'application :
+
+| Site | Les deux entrées | Ce qui reste |
+|---|---|---|
+| `animevost.fr` | `animevost` et `animevostfr` | **animevost** (celle qui rend un catalogue) |
+| `moviespro.watch` | `divicast` et `megashare` | **divicast** |
+
+L'index passe de 483 à **481 entrées**. La règle est écrite dans
+`tools/exclude-slugs.json` : deux entrées pour une adresse = une seule gardée,
+celle qui rend un catalogue mesuré.
+
+### 2. Le canal s'appelle désormais « Milly — extensions vérifiées »
+
+Le canal se distingue par son titre et ses identifiants
+`dev.endlesssea.milly.*` ; les extensions gardent le nom du site, sinon on ne les
+trouve plus dans la liste. (Si tu voulais dire renommer le **dépôt** GitHub, dis
+le : je le renomme et je reconstruis l'index avec la nouvelle base d'URL dans le
+même passage — l'abonnement de l'application devra être refait.)
+
+### 3. Movix et AnimoFlix : mesurés, et ce n'est pas la fiche
+
+| Source | Ce que la sonde obtient (hors application) | Ce que le site demande en plus |
+|---|---|---|
+| `animoflix` | 1 fiche, **1 épisode, 1 lien** (AnsEmbed `ansembed.net`, Uqload, Smoothpre) | lecteur injecté en JS, aucune adresse en clair dans la page |
+| `movix` | 1 fiche, **1 lien** (`embedorigin.cc`) | **Cloudflare Turnstile** + API propre `api.movix.taxi` |
+
+Autrement dit leur code **produit bien des liens** quand il s'exécute. Si l'écran
+reste vide sur l'appareil, la cause est l'exécution — l'horloge `setTimeout`
+livrée en **2.0.35** — et non la fiche. Il faut donc reconfirmer sur 2.0.35 avec
+le journal de Diagnostics ; c'est la première chose à vérifier avant d'écrire du
+code. En revanche un portage maison de ces deux sites (Turnstile, API privée,
+lecteur JS) demande l'enquête complète d'une passe, comme HiAnime.

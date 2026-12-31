@@ -1,15 +1,15 @@
 # Rapport d'intégration — canal Milly
 
-Bundle source : 482 extensions, index v155.
-Canal produit : index v156, 483 entrées.
+Bundle source : 482 extensions, index v156.
+Canal produit : index v157, 481 entrées.
 
 ## Corrections appliquées
 
 | # | Défaut | Correction |
 |---:|---|---|
 | 1 | `apkUrl` pointait vers `raw.githubusercontent.com/TON-COMPTE/…` pour les 481 entrées : l'application ne pouvait télécharger aucun script. | Base raw réelle injectée, SHA-256 et taille recalculés. |
-| 2 | 33 identifiants identiques à ceux du dépôt officiel : ajouter les deux dépôts provoquait un conflit d'identifiant. | Préfixe `dev.endlesssea.milly.` sur les 482 entrées. |
-| 3 | 453 entrées sur 482 marquées 18+, dont des sources généralistes (123Movies, Anime-Sama…) : elles disparaissaient dès que le filtre adulte était désactivé. | Classification par hôte et par jeton (`tools/nsfw_rules.json`) : 251 repassées en non adulte, 0 promues 18+, 202 restent 18+. |
+| 2 | 33 identifiants identiques à ceux du dépôt officiel : ajouter les deux dépôts provoquait un conflit d'identifiant. | Préfixe `dev.endlesssea.milly.` sur les 480 entrées. |
+| 3 | 453 entrées sur 482 marquées 18+, dont des sources généralistes (123Movies, Anime-Sama…) : elles disparaissaient dès que le filtre adulte était désactivé. | Classification par hôte et par jeton (`tools/nsfw_rules.json`) : 250 repassées en non adulte, 0 promues 18+, 202 restent 18+. |
 | 4 | Description identique partout (« Vidéos pour adultes depuis … (18+) »), y compris pour du contenu familial. | Texte dérivé du nom, des types et de la langue. |
 | 5 | `versionName` figée à `0.1.0` sans mécanisme de mise à jour. | `index.version` incrémenté, `channel` et `verifiedAt` ajoutés. |
 | 6 | Aucune validation automatique dans le bundle. | `tools/validate_milly.py` + workflow CI. |
