@@ -572,6 +572,37 @@ function cardsFromSearchList(page, pageUrl) {
   return out;
 }
 
+/* Nettoyage final du catalogue : deux défauts vus sur les sites réels.
+ *
+ *  1. des cartes qui n'en sont pas — « Animes Stream: » ×8 sur AniWorld,
+ *     « images (14) », « download (18) » sur DocumentaryWorld : ce sont des
+ *     liens de navigation ou d'images que la lecture par ancres ramasse ;
+ *  2. le MÊME titre deux fois (grille qui répète une vignette), ce qui donne un
+ *     catalogue avec des doublons visibles.
+ *
+ * On écarte les titres vides, les titres génériques et les doublons exacts de
+ * titre, en gardant la première carte (l'ordre du site est conservé).
+ */
+const TITRE_GENERIQUE = /^(?:animes?\s*stream\s*:?|stream|watch|regarder|voir|download|t[ée]l[ée]charger|images?\s*\(\d+\)|img\s*\(?\d*\)?|photo\s*\(\d+\)|next|previous|suivant|pr[ée]c[ée]dent|home|accueil|menu|login|connexion)$/i;
+
+function filtrerCartes(items) {
+  const out = [];
+  const titres = new Set();
+  const urls = new Set();
+  for (const it of items || []) {
+    if (!it || !it.url) continue;
+    const titre = cleanText(it.title || "");
+    if (!titre || titre.length < 2) continue;
+    if (TITRE_GENERIQUE.test(titre.replace(/\s+/g, " ").trim())) continue;
+    const cle = titre.toLowerCase().replace(/\s+/g, " ").trim();
+    if (titres.has(cle) || urls.has(it.url)) continue;
+    titres.add(cle);
+    urls.add(it.url);
+    out.push(it);
+  }
+  return out;
+}
+
 function parseCards(page, pageUrl) {
   let items = dedupeItems(cardsFromSelectors(page, pageUrl));
   if (items.length < 8 && /scan-vf\.net$/i.test((SITE.base || "").replace(/\/$/, ""))) {
@@ -580,7 +611,7 @@ function parseCards(page, pageUrl) {
   if (items.length < 8) {
     items = dedupeItems(items.concat(cardsFromAnchors(page)));
   }
-  return items;
+  return filtrerCartes(items);
 }
 
 // ---------------------------------------------------------------------

@@ -11,8 +11,8 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 
 | Verdict | Entrées | Ce que ça veut dire |
 |---|---:|---|
-| **OK** | 142 | catalogue + fiche + **flux mesuré** |
-| **PARTIEL** | 236 | lisible (catalogue, recherche, fiche) mais **aucun flux** au moment de la sonde |
+| **OK** | 141 | catalogue + fiche + **flux mesuré** |
+| **PARTIEL** | 237 | lisible (catalogue, recherche, fiche) mais **aucun flux** au moment de la sonde |
 | **CASSÉ** | 67 | même le catalogue ne se lit plus |
 | **BLOQUÉ** | 38 | accès refusé (géo, captcha, compte) |
 
@@ -37,8 +37,8 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | hébergeur hors pack, ou page sans lien exploitable | 42 |
 | catalogue vide | 24 |
 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | 14 |
-| liens non vérifiés (HTTP 404 text/html) | 11 |
-| accès refusé (403) | 10 |
+| liens non vérifiés (HTTP 404 text/html) | 12 |
+| accès refusé (403) | 9 |
 | liens non vérifiés (HTTP 403 text/html) | 8 |
 | page introuvable (404) | 7 |
 | lecteur absent ou sans flux sur le titre sonde | 6 |
@@ -49,7 +49,8 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | liens non vérifiés (HTTP 200 text/html | HTTP 523 text/html) | 1 |
 | hébergeurs confiés au pack (Dailymotion) sans flux rendu | 1 |
 | hébergeurs confiés au pack (AnsEmbed, Uqload, Smoothpre) sans flux rendu | 1 |
-| hébergeurs confiés au pack (Vidmoly, Voe) sans flux rendu | 1 |
+| hébergeurs confiés au pack (Vidmoly) sans flux rendu | 1 |
+| liens non vérifiés (HTTP 403 text/plain) | 1 |
 | hébergeurs confiés au pack (Vidara, Uqload) sans flux rendu | 1 |
 | hébergeurs confiés au pack (Vidzy, Uqload) sans flux rendu | 1 |
 | hébergeurs confiés au pack (Frembed) sans flux rendu | 1 |
@@ -108,7 +109,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | AniSnatch | `anisnatch` | 2 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | AniWatch | `aniwatch` | 0 | hébergeur hors pack, ou page sans lien exploitable | — |
 | AniWaves | `aniwaves` | 0 | aucun lecteur dans la page | — |
-| Aniworld | `aniworld` | 0 | hébergeurs confiés au pack (Vidmoly, Voe) sans flux rendu | — |
+| Aniworld | `aniworld` | 0 | hébergeurs confiés au pack (Vidmoly) sans flux rendu | — |
 | AnySex | `anysex` | 6 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | Asianpinay | `asianpinay` | 11 | liens non vérifiés (HTTP 404 text/html | HTTP 404 text/html) | — |
 | AsuraScans | `asurascans` | 0 | aucun lecteur dans la page | oui |
@@ -126,8 +127,9 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Cinetimes | `cinetimes` | 0 | catalogue vide | — |
 | Coflix | `coflix` | 0 | accès refusé (403) | — |
 | Comizy | `comizy` | 0 | catalogue vide | oui |
+| DaddyLive | `daddylive` | 1 | liens non vérifiés (HTTP 403 text/plain) | — |
 | Divicast | `divicast` | 0 | catalogue vide | — |
-| DocumentaryArea | `documentaryarea` | 0 | accès refusé (403) | — |
+| DocumentaryArea | `documentaryarea` | 1 | liens non vérifiés (HTTP 404 text/html) | — |
 | DocumentaryHeaven | `documentaryheaven` | 0 | aucun lecteur dans la page | — |
 | DocumentaryNet | `documentarynet` | 0 | aucun lecteur dans la page | — |
 | DocumentaryStorm | `documentarystorm` | 0 | catalogue vide | — |
@@ -418,7 +420,7 @@ Mesure du **2026-12-30**, canal **v146**, pack **1.14.0** (49 serveurs), **flux 
 | Whoreshub | `whoreshub` | accès refusé (403) |
 | YPorn | `yporn` | accès refusé (403) |
 
-## Les OK (142)
+## Les OK (141)
 
 Elles ont rendu **au moins un flux** à la dernière mesure.
 
@@ -436,7 +438,6 @@ Elles ont rendu **au moins un flux** à la dernière mesure.
 | BlogDePelis | `blogdepelis` | 1 |
 | CornHub | `cornhub` | 1 |
 | Cumlouder | `cumlouder` | 1 |
-| DaddyLive | `daddylive` | 2 |
 | DaftSex | `daftsex` | 12 |
 | Desihub | `desihub` | 2 |
 | Desisins | `desisins` | 1 |

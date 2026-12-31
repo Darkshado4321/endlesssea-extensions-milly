@@ -3766,3 +3766,47 @@ livrée en **2.0.35** — et non la fiche. Il faut donc reconfirmer sur 2.0.35 a
 le journal de Diagnostics ; c'est la première chose à vérifier avant d'écrire du
 code. En revanche un portage maison de ces deux sites (Turnstile, API privée,
 lecteur JS) demande l'enquête complète d'une passe, comme HiAnime.
+
+## Passe BA — canal v158 : les doublons à l'écran
+
+Deux familles de doublons, toutes deux mesurées puis corrigées.
+
+### 1. Deux extensions pour un même site
+
+| Site | Les deux entrées | Reste |
+|---|---|---|
+| `animevost.fr` | `animevost`, `animevostfr` | **animevost** |
+| `moviespro.watch` | `divicast`, `megashare` | **divicast** |
+
+Index : 483 → **481**. Règle écrite dans `tools/exclude-slugs.json`.
+
+### 2. Des doublons et des faux liens *dans* un catalogue
+
+Scan des catalogues un par un (`tools/dup_check.js`, comparaison par URL **et**
+par titre) : 7 sources sur les 60 premières en avaient.
+
+| Source | Symptôme | Après `filtrerCartes()` |
+|---|---|---|
+| `aniworld` | 8 cartes « Animes Stream: » | 60 → **52** |
+| `documentaryworld` | « images (14) », « download (18) », 13 doublons | 60 → **27** |
+| `animepahe`, `daddylive`, `documentaryarea`, `donghuastream`, `badtv` | un titre en double | nettoyé |
+
+`filtrerCartes()` écarte les titres vides, génériques (`stream`, `download`,
+`images (n)`, `next`…) et les doublons exacts de titre, en conservant l'ordre du
+site. Vérifié sans régression : `badtv` reste **OK**, les six autres gardent leur
+verdict.
+
+### 3. Barème v158
+
+**OK 141 / PARTIEL 237 / CASSÉ 67 / BLOQUÉ 38.** Le seul OK perdu est
+`daddylive` : son flux est un direct dont le jeton a expiré entre deux mesures
+(2 flux vérifiés hier, 1 non vérifié aujourd'hui) — rien à voir avec le
+nettoyage, et il reviendra à la prochaine mesure s'il reprend.
+
+### 4. Les fiches : une seule cassée sur 378
+
+Sur les **378** sources qui rendent un catalogue, **1 seule** (`sex3`) ouvre une
+fiche sans détail. Autrement dit le symptôme « je ne peux pas entrer dans une
+fiche » d'AnimoFlix n'est **pas reproduit** hors application : ni en HTTP natif,
+ni en rendu. La cause est donc côté exécution sur l'appareil — à reconfirmer sur
+**2.0.35** (horloge `setTimeout`) avec le journal de Diagnostics.
