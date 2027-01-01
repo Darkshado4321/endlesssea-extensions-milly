@@ -1,8 +1,8 @@
 {
   "name": "Milly — en travaux",
-  "description": "351 sources dont le flux n'est pas encore vérifié : catalogue seul, lecteur non implémenté, site en panne ou bloqué. Aucune n'est présentée comme fonctionnelle.",
+  "description": "350 sources dont le flux n'est pas encore vérifié : catalogue seul, lecteur non implémenté, site en panne ou bloqué. Aucune n'est présentée comme fonctionnelle.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json",
-  "version": 164,
+  "version": 165,
   "channel": "EXPERIMENTAL",
   "verifiedAt": "2027-01-01",
   "extensions": [
@@ -1369,36 +1369,6 @@
       },
       "nsfw": false,
       "sourceUrl": "https://app.animexin.ch"
-    },
-    {
-      "id": "dev.endlesssea.ext.animoflix",
-      "name": "AnimoFlix",
-      "version": 15,
-      "versionName": "2.1.1",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
-      "sha256": "54cbd81a2497ce7181bf073df4ab0bd105c803989b556b48158e3b0a534dce1f",
-      "size": 34092,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
-      "languages": [
-        "fr"
-      ],
-      "types": [
-        "ANIME",
-        "SERIES"
-      ],
-      "description": {
-        "fr": "Animes en VF et VOSTFR depuis AnimoFlix",
-        "en": "Anime in French and subtitled from AnimoFlix"
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://animoflix.to"
     },
     {
       "id": "dev.endlesssea.milly.ext.anipm",

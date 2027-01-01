@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.milly.pack.extractors.milly","name":"Pack extracteurs (canal Milly)","version":17,"versionName":"1.15.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Milly","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Pack Extracteurs Milly — catalogue pack en français, catalogue et recherche propres au site.","en":"Pack Extracteurs Milly — French pack catalogue, with the site's own catalogue and search."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":true,"auth":false},"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/extractors-pack-milly.png"}
+// @manifest {"id":"dev.endlesssea.milly.pack.extractors.milly","name":"Pack extracteurs (canal Milly)","version":19,"versionName":"1.17.0","apiVersion":1,"languages":["fr"],"types":["PACK"],"author":{"name":"Milly","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Pack Extracteurs Milly — catalogue pack en français, catalogue et recherche propres au site.","en":"Pack Extracteurs Milly — French pack catalogue, with the site's own catalogue and search."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":true,"auth":false},"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/extractors-pack-milly.png"}
 // @extractors [{"name": "Uqload", "mainUrl": "https://uqload.net", "hosts": ["uqload.net", "uqload.cx", "uqload.ws", "uqload.io", "uqload.to", "uqload.co", "uqload.com", "uqload.vc"], "priority": 5, "requiresReferer": true}, {"name": "DoodStream", "mainUrl": "https://dood.yt", "hosts": ["dood.yt", "dood.to", "dood.so", "dood.la", "dood.ws", "dood.re", "dood.sh", "dood.watch", "dood.wf", "do7go.com", "ds2play.com", "ds2video.com", "d000d.com", "d0000d.com", "doodstream.com", "myvidplay.com"], "priority": 5, "requiresReferer": true}, {"name": "Voe", "mainUrl": "https://voe.sx", "hosts": ["voe.sx", "voe.to", "voe.bar", "voe-unblock.net", "audinifer.com", "alejandro.com", "lauradaydo.com", "dianaavoidthey.com", "jeremyparticipantanything.com", "juliaeachsomeone.com", "allisonargueworker.com", "teresapoliticallearn.com", "megankiddifference.com", "derricknationtop.com", "jamespatterncamera.com", "shanelocaldog.com", "susanexpectcare.com", "claireguessthousand.com", "shannoncoldalready.com"], "priority": 5, "requiresReferer": true}, {"name": "Filemoon", "mainUrl": "https://filemoon.sx", "hosts": ["filemoon.sx", "filemoon.to", "filemoon.in", "filemoon.nl", "moonplayer.io", "kerapoxy.cc", "f16px.com"], "priority": 5, "requiresReferer": true}, {"name": "Streamtape", "mainUrl": "https://streamtape.com", "hosts": ["streamtape.com", "streamtape.to", "streamtape.net", "streamtape.xyz", "stapadblockuser.xyz", "streamta.pe"], "priority": 5, "requiresReferer": true}, {"name": "Sibnet", "mainUrl": "https://video.sibnet.ru", "hosts": ["video.sibnet.ru", "sibnet.ru"], "priority": 5, "requiresReferer": true}, {"name": "SendVid", "mainUrl": "https://sendvid.com", "hosts": ["sendvid.com"], "priority": 5, "requiresReferer": true}, {"name": "Vidmoly", "mainUrl": "https://vidmoly.to", "hosts": ["vidmoly.to", "vidmoly.me", "vidmoly.net"], "priority": 5, "requiresReferer": true}, {"name": "Vidoza", "mainUrl": "https://vidoza.net", "hosts": ["vidoza.net", "vidoza.co", "videzz.net"], "priority": 5, "requiresReferer": true}, {"name": "OkRu", "mainUrl": "https://ok.ru", "hosts": ["ok.ru", "odnoklassniki.ru"], "priority": 5, "requiresReferer": true}, {"name": "MultiUp", "mainUrl": "https://multiup.io", "hosts": ["multiup.io", "multiup.us", "1.multiup.us", "multiup.org"], "priority": 5, "requiresReferer": true}, {"name": "Mixdrop", "mainUrl": "https://mixdrop.ag", "hosts": ["mixdrop.ag", "mixdrop.co", "mixdrop.to", "mixdrop.sx", "mixdrop.ch", "mixdrop.ps", "mdy48tn97.com", "mdfx9dc8n.net", "mxdrop.to", "mxdrop.net"], "priority": 5, "requiresReferer": true}, {"name": "Mp4Upload", "mainUrl": "https://mp4upload.com", "hosts": ["mp4upload.com"], "priority": 5, "requiresReferer": true}, {"name": "StreamWish", "mainUrl": "https://streamwish.to", "hosts": ["streamwish.to", "streamwish.com", "wishfast.top", "awish.pro", "dwish.pro", "mwish.pro", "strwish.com", "embedwish.com"], "priority": 5, "requiresReferer": true}, {"name": "AnsEmbed", "mainUrl": "https://ansembed.net", "hosts": ["ansembed.net", "ansembed.com", "anscdn.net"], "priority": 5, "requiresReferer": true}, {"name": "Filelions", "mainUrl": "https://filelions.to", "hosts": ["filelions.to", "filelions.online", "filelions.live", "filelions.site", "alions.pro", "dlions.pro"], "priority": 5, "requiresReferer": true}, {"name": "LuluStream", "mainUrl": "https://lulustream.com", "hosts": ["lulustream.com", "luluvdo.com", "luluvid.com"], "priority": 5, "requiresReferer": true}, {"name": "Upstream", "mainUrl": "https://upstream.to", "hosts": ["upstream.to"], "priority": 5, "requiresReferer": true}, {"name": "YourUpload", "mainUrl": "https://yourupload.com", "hosts": ["yourupload.com"], "priority": 5, "requiresReferer": true}, {"name": "Pixeldrain", "mainUrl": "https://pixeldrain.com", "hosts": ["pixeldrain.com"], "priority": 5, "requiresReferer": false}, {"name": "SuperVideo", "mainUrl": "https://supervideo.cc", "hosts": ["supervideo.cc", "supervideo.tv", "supervideo.xyz"], "priority": 5, "requiresReferer": true}, {"name": "VK Video", "mainUrl": "https://vk.com", "hosts": ["vk.com", "vkvideo.ru", "vk.ru", "m.vk.com"], "priority": 5, "requiresReferer": true}, {"name": "Vidzy", "mainUrl": "https://vidzy.org", "hosts": ["vidzy.org", "vidzy.to", "vidzy.net"], "priority": 5, "requiresReferer": true}, {"name": "Vidara", "mainUrl": "https://vidara.to", "hosts": ["vidara.to", "vidara.so", "ogbnequ.com"], "priority": 5, "requiresReferer": true}, {"name": "Smoothpre", "mainUrl": "https://smoothpre.com", "hosts": ["smoothpre.com", "movearnpre.com", "premilkyway.com", "earnvids.com", "minochinos.com", "dingtezuni.com", "vidhigh-play.com", "callistanise.com", "dintezuvio.com"], "priority": 5, "requiresReferer": true}, {"name": "FSvid", "mainUrl": "https://fsvid.lol", "hosts": ["fsvid.lol", "fsvid.to", "fsvid.cc"], "priority": 5, "requiresReferer": true}, {"name": "Lecteur", "mainUrl": "https://lecteurvideo.com", "hosts": ["lecteurvideo.com", "lecteur.video", "my.lecteurvideo.com"], "priority": 5, "requiresReferer": true}, {"name": "Dailymotion", "mainUrl": "https://dailymotion.com", "hosts": ["dailymotion.com", "dai.ly", "geo.dailymotion.com"], "priority": 5, "requiresReferer": false}, {"name": "MyVi", "mainUrl": "https://myvi.ru", "hosts": ["myvi.ru", "myvi.top", "myvi.tv", "myvi.xyz"], "priority": 5, "requiresReferer": true}, {"name": "MailRu", "mainUrl": "https://my.mail.ru", "hosts": ["my.mail.ru", "mail.ru"], "priority": 5, "requiresReferer": true}, {"name": "RuTube", "mainUrl": "https://rutube.ru", "hosts": ["rutube.ru"], "priority": 5, "requiresReferer": false}, {"name": "Vtbe", "mainUrl": "https://vtbe.to", "hosts": ["vtbe.to", "vtbe.net", "vtbe.cc"], "priority": 5, "requiresReferer": true}, {"name": "Streamlare", "mainUrl": "https://streamlare.com", "hosts": ["streamlare.com", "streamlare.net", "slmaxed.com"], "priority": 5, "requiresReferer": true}, {"name": "Streamhub", "mainUrl": "https://streamhub.to", "hosts": ["streamhub.to", "streamhub.ink", "streamhub.gg"], "priority": 5, "requiresReferer": true}, {"name": "GXPlayer", "mainUrl": "https://streamembed.net", "hosts": ["streamembed.net", "streamembed.to", "gxplayer.com", "gxplayer.xyz"], "priority": 5, "requiresReferer": true}, {"name": "Gofile", "mainUrl": "https://gofile.io", "hosts": ["gofile.io", "api.gofile.io"], "priority": 5, "requiresReferer": false}, {"name": "Krakenfiles", "mainUrl": "https://krakenfiles.com", "hosts": ["krakenfiles.com"], "priority": 5, "requiresReferer": true}, {"name": "Dropload", "mainUrl": "https://dropload.io", "hosts": ["dropload.io", "dropload.co", "dr0pstream.com", "superplayer.ws"], "priority": 5, "requiresReferer": true}, {"name": "Streamvid", "mainUrl": "https://streamvid.net", "hosts": ["streamvid.net", "streamvid.tv"], "priority": 5, "requiresReferer": true}, {"name": "VidGuard", "mainUrl": "https://vidguard.to", "hosts": ["vidguard.to", "vgfplay.com", "bembed.net"], "priority": 5, "requiresReferer": true}, {"name": "StreamDav", "mainUrl": "https://streamdav.com", "hosts": ["streamdav.com"], "priority": 5, "requiresReferer": true}, {"name": "Vido", "mainUrl": "https://vido.lol", "hosts": ["vido.lol", "pink.vido.lol", "vide0.net", "vidsonic.net"], "priority": 5, "requiresReferer": true}, {"name": "StreamHide", "mainUrl": "https://streamhide.to", "hosts": ["streamhide.to", "streamhide.sx"], "priority": 5, "requiresReferer": true}, {"name": "Embed4Me", "mainUrl": "https://lpayer.embed4me.com", "hosts": ["lpayer.embed4me.com", "embed4me.com"], "priority": 5, "requiresReferer": true}, {"name": "EmbedOrigin", "mainUrl": "https://embedorigin.cc", "hosts": ["embedorigin.cc", "embedorigin.to", "embedorigin.com", "embedorigin.st"], "priority": 6, "requiresReferer": true}, {"name": "Frembed", "mainUrl": "https://frembed.blog", "hosts": ["frembed.blog", "frembed.cv", "frembed.rest", "frembed.xyz", "frembed.top", "frembed.lol"], "priority": 7, "requiresReferer": true}, {"name": "MegaPlay", "hosts": ["megaplay.buzz", "megaplay.to", "megaplay.cc", "megaplay.live"]}, {"name": "WatchNow", "hosts": ["myupload.us", "watchnow7.space", "watchnow.space", "watchnow1.space", "watchnow2.space", "watchnow3.space", "watchnow4.space", "watchnow5.space", "watchnow6.space", "watchnow8.space", "watchnow9.space"]}, {"name": "Moviez", "mainUrl": "https://api.moviez.ac", "hosts": ["api.moviez.ac", "moviez.ac"], "priority": 5, "requiresReferer": true}, {"name": "AniSrc", "mainUrl": "https://anisrc.com", "hosts": ["anisrc.com"], "priority": 6, "requiresReferer": true}]
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
@@ -2017,11 +2017,64 @@ const HANDLERS = {
  * exposent leur lecteur en clair ou derrière un simple packer : la pêche
  * générique suffit, inutile d'écrire douze fois le même code.
  */
+/* ---------------------------------------------------------------------------
+ * Budget de temps par hebergeur.
+ *
+ * Mesure du 2026-12-29 sur `vostfree` : un seul hebergeur mort
+ * (`video.sibnet.ru`, aucune reponse) faisait attendre **10,2 s** a une fiche
+ * qui avait deja son flux chez Uqload. Le pont HTTP de l'application expire au
+ * bout de 10 s ; une extension qui attend ce silence perd dix secondes pour
+ * rien, et l'utilisateur voit « recherche des serveurs » sans fin.
+ *
+ * On ne peut pas annuler l'appel en cours (le pont n'expose pas d'annulation),
+ * mais on peut arreter de l'ATTENDRE : passe le budget, l'hebergeur est declare
+ * muet et les autres serveurs continuent. `setTimeout` existe depuis
+ * l'application 2.0.35 ; sans lui (application plus ancienne) on garde le
+ * comportement d'origine.
+ * ------------------------------------------------------------------------- */
+const BUDGET_HEBERGEUR_MS = 4500;
+
+function budget(promesse, ms) {
+  if (typeof setTimeout !== "function") return promesse;
+  return Promise.race([
+    promesse,
+    new Promise(function (resolve) {
+      setTimeout(function () { resolve(null); }, ms);
+    }),
+  ]);
+}
+
 async function resolveExtractor(name, url, referer) {
+  /* Tolerance d'appel : le pont natif a deja appele les packs de deux facons,
+   * `resolveExtractor(nom, url, referer)` et `resolveExtractor(url, referer)`.
+   * Sans cette reconnaissance, la seconde forme donnait `HANDLERS[url]` = rien
+   * et l'application recevait une liste vide sans aucune erreur. */
+  if (referer === undefined && typeof name === "string" && /^https?:\/\//i.test(name)) {
+    referer = typeof url === "string" && url ? url : null;
+    url = name;
+    name = "";
+  }
+  if (!name) {
+    const hote = String(url || "").replace(/^https?:\/\//i, "").split("/")[0].split(":")[0].toLowerCase();
+    name = PACK_HOST_MAP[hote] || "";
+    if (!name) {
+      for (const h in PACK_HOST_MAP) {
+        if (hote === h || hote.endsWith("." + h)) { name = PACK_HOST_MAP[h]; break; }
+      }
+    }
+  }
   const handler = HANDLERS[name];
-  try {
+  const travail = (async function () {
     if (handler) return await handler(url, referer);
     return await genericPage(name, url, referer);
+  })();
+  try {
+    const resultat = await budget(travail, BUDGET_HEBERGEUR_MS);
+    if (resultat == null) {
+      console.log("hebergeur muet au-dela de " + BUDGET_HEBERGEUR_MS + " ms : " + url);
+      return [];
+    }
+    return resultat;
   } catch (e) {
     return [];
   }

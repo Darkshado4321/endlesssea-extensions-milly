@@ -4243,3 +4243,68 @@ trois tours) :
 
 `vostfree` (10 s), `adkami` (0 flux) et `movix` (API lente) sont dans le dépôt
 **officiel** : leur correction demande un accord, elles ne sont pas touchées ici.
+
+## Passe BM — l'hébergeur muet, et le dépôt officiel corrigé à la source
+
+La passe BL laissait un mystère : `vostfree` rendait son flux en **10,0 s**
+alors que son `loadLinks` tient en une ligne (`ES.resolveAll`, tout en
+parallèle). Le journal du pack a tranché : un seul appel,
+`video.sibnet.ru`, **10 200 ms pour 0 octet**. Sibnet ne répond pas ; le pont
+HTTP expire à 10 s, et l'extension attendait ce silence pendant qu'Uqload
+avait déjà donné le flux. Aucune extension ne pouvait s'en sortir seule : le
+délai est dans **le pack**, et le pack n'avait aucune borne.
+
+Correctif : le pack **abandonne un hébergeur au bout de 4,5 s** et poursuit
+avec les autres. Il accepte aussi bien `resolveExtractor(nom, url, referer)`
+que `resolveExtractor(url, referer)` — le pont a utilisé les deux formes selon
+les versions, et la seconde renvoyait une liste vide sans erreur. Pack **v19**
+(`1.17.0`).
+
+Mesure A/B (médianes de 2 tours, mêmes fixtures, pack v18 → v19) :
+
+| source | avant | après | flux |
+|---|---:|---:|---|
+| vostfree | 10 000 ms | **4 506 ms** | 1 → 1 |
+| animoflix | 3 610 ms | 3 376 ms | 1 → 1 |
+| movix | 1 468 ms | 1 286 ms | 1 → 1 |
+| adkami | 984 ms | 766 ms | 0 → 0 (source sans flux, inchangée) |
+| hdss | 2 793 ms | 2 722 ms | 2 → 2 |
+| cpasmieux | 372 ms | 611 ms | site muet par intermittence (0 octet, 20 s) |
+
+### Le dépôt officiel, corrigé chez lui
+
+Le reste du temps n'était pas dans le pack mais dans les extensions
+officielles elles-mêmes, qui résolvaient leurs lecteurs **l'un après
+l'autre** : `adkami` (`for (const p of players) … await ES.resolveAll`),
+`movix` (jusqu'à 8 lecteurs), `frembed` (`link1..link8` en série),
+`animoflix` (VF puis VOSTFR). Toutes suivent maintenant leurs lecteurs par
+**paquets de quatre**, avec arrêt dès trois flux ; `hdss` garde son relais par
+paquets.
+
+Le pack `dist/extractors-pack-milly.js` du dépôt officiel n'était, lui, qu'un
+**ancien moteur** (`types: []`, aucune ligne `@extractors`, signature
+`resolveExtractor(url, referer)`) : l'application n'y trouvait aucun
+extracteur d'hébergeur. Il est remplacé par le pack v19 (`1.1.0`).
+
+| extension | avant | après |
+|---|---:|---|
+| adkami | 2.1.0 | **2.2.0** |
+| animoflix | 2.1.1 | **2.2.0** |
+| frembed | 2.1.1 | **2.2.0** |
+| hdss | 2.0.1 | **2.1.0** |
+| movix | 2.0.1 | **2.1.0** |
+| pack extracteurs Milly | 1.0.0 | **1.1.0** |
+
+`index.json` **v267** (64 entrées), `index.stable.json` **v265**,
+`index.full.json` **v266** — tailles et SHA-256 recalculés,
+`tools/validate_repository.py` : « Index v267 valide : 64 entrées, tailles et
+SHA-256 conformes ».
+
+### Canal v165
+
+Canal reconstruit avec le pack v19 : `index.json` **130 entrées, 0 anomalie**,
+`en-travaux/index.json` **350, 0 anomalie**. Livraison
+`endlesssea-extensions-milly-v165.zip` (31,1 Mo),
+`extensions-milly-v165-tout.zip` (7,6 Mo), `a-faire-v165.zip`,
+`SHA256SUMS-v165.txt`. Barème inchangé : **OK 129 / PARTIEL 247 / CASSÉ 69 /
+BLOQUÉ 38**.
