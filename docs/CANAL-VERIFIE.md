@@ -1,6 +1,6 @@
 # Canal vérifié — sources dont un flux a été lu
 
-Mesure du **2027-01-01**. 146 sources. Un flux (URL de flux ou d'iframe,
+Mesure du **2027-01-01**. 131 sources. Un flux (URL de flux ou d'iframe,
 langue identifiée) a été récupéré en direct pour chacune.
 
 Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json`
@@ -15,23 +15,19 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | BadTv | EN | MOVIE | 1 |
 | BangBros | EN | MOVIE | 2 |
 | Beeg | EN | MOVIE | 1 |
-| BigPorn | EN | MOVIE | 2 |
 | BlogDePelis | EN | MOVIE | 1 |
 | Coflix | FR | MOVIE | 2 |
 | CornHub | EN | MOVIE | 1 |
 | CpasMieux | FR | MOVIE, SERIES, ANIME | 1 |
 | Cumlouder | EN | MOVIE | 1 |
-| DaftSex | EN | MOVIE | 2 |
 | Desihub | EN | MOVIE | 2 |
 | Desisins | EN | MOVIE | 1 |
 | DigitalPlayground | EN | MOVIE | 2 |
 | DirtyShip | EN | MOVIE | 1 |
 | Doeda | EN | MOVIE | 1 |
-| DrTuber | EN | MOVIE | 2 |
 | EffedUpMovies | EN | MOVIE | 1 |
 | EFukt | EN | MOVIE | 1 |
 | ePawg | EN | MOVIE | 1 |
-| EPorner | EN | MOVIE | 2 |
 | EroticMV | EN | MOVIE | 1 |
 | EroticTube | EN | MOVIE | 2 |
 | Evooli | EN | MOVIE | 1 |
@@ -47,12 +43,10 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Fyptt | EN | MOVIE | 1 |
 | GFsVids | EN | MOVIE | 1 |
 | HD-EasyPorn | EN | MOVIE | 2 |
-| HD21 | EN | MOVIE | 2 |
 | HDSS (French-Stream) | FR | MOVIE, SERIES | 1 |
 | HeavyR | EN | MOVIE | 1 |
 | Hellporno | EN | MOVIE | 2 |
 | Hentai VostFR | FR | ANIME | 1 |
-| HentaiBear | EN | ANIME | 2 |
 | HentaiCity | EN | ANIME | 1 |
 | HentaiFox | EN | ANIME | 1 |
 | HentaiLand | EN | ANIME | 1 |
@@ -65,12 +59,9 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | HiAnime | EN | ANIME | 2 |
 | HiWebXSeries | FR | MOVIE | 2 |
 | HobyBuchanon | EN | MOVIE | 2 |
-| Iceporn | EN | MOVIE | 2 |
 | InternetChicks | EN | MOVIE | 1 |
 | Javtiful | EN | MOVIE | 1 |
 | Javx | EN | MOVIE | 1 |
-| JizzBunker | EN | MOVIE | 2 |
-| Kalite18 | EN | MOVIE | 2 |
 | KinkySpa | EN | MOVIE | 2 |
 | Kopeda | EN | MOVIE | 1 |
 | KoreanPornMovie | EN | MOVIE | 1 |
@@ -81,7 +72,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | MilfNut | EN | MOVIE | 1 |
 | MissAV | JA, EN | MOVIE | 1 |
 | Mofos | EN | MOVIE | 2 |
-| MovieBox | EN | MOVIE | 1 |
 | NekoSama | EN | ANIME | 2 |
 | NoodleMagazine | EN | MOVIE | 2 |
 | Notmik | EN | MOVIE | 1 |
@@ -101,10 +91,8 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Pornobae | EN | MOVIE | 1 |
 | PornoFlix | EN | MOVIE | 1 |
 | PornoHub | EN | MOVIE | 1 |
-| PornoKing | EN | MOVIE | 1 |
 | PornoLaba | EN | MOVIE | 1 |
 | PornOne | EN | MOVIE | 2 |
-| Pornslash | EN | MOVIE | 2 |
 | Porntotal | EN | MOVIE | 1 |
 | PornVideos | EN | MOVIE | 2 |
 | PornWatch | EN | MOVIE | 1 |
@@ -129,9 +117,7 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Tube8 | EN | MOVIE | 2 |
 | Tubi | EN | MOVIE | 2 |
 | TurkPorno | EN | MOVIE | 1 |
-| Twistys | EN | MOVIE | 2 |
 | Uncut99 | EN | MOVIE | 1 |
-| UnderHentai | EN | ANIME | 2 |
 | UnusualPornX | EN | MOVIE | 2 |
 | VideoPorn | EN | MOVIE | 1 |
 | Vlxx | EN | MOVIE | 1 |
@@ -140,7 +126,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | WatchPorn | EN | MOVIE | 2 |
 | XChina | EN | MOVIE | 1 |
 | XHamster | EN | MOVIE | 2 |
-| XMoviesForYou | EN | MOVIE | 2 |
 | XNalgas | EN | MOVIE | 1 |
 | XNXX | EN | MOVIE | 2 |
 | Xozilla | EN | MOVIE | 2 |

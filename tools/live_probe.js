@@ -918,8 +918,25 @@ async function verifieUnLien(l, timeoutMs) {
     if ((res.status === 200 || res.status === 206) && /^#EXTM3U/.test(body.slice(0, 200))) {
       return { ok: true, detail: "HLS ok" };
     }
+    /* TAILLE RÉELLE DU FICHIER. Signalé par l'utilisateur : « 5 Mo, c'est la
+     * taille de l'épisode quand j'ai voulu télécharger ». Il avait raison : le
+     * test ne regardait que le type MIME, donc un `video/mp4` de 36 789 octets
+     * (vidéo de démonstration, mesurée sur Anime-Sama/SendVid) était compté
+     * comme un flux vérifié. Sous 900 ko, ce n'est pas un épisode : extrait,
+     * aperçu ou page d'attente. Les playlists HLS ne sont pas concernées (une
+     * playlist fait 1 ko, ce n'est pas la taille de la vidéo). */
+    const plage = /\/(\d+)\s*$/.exec(String(res.headers.get("content-range") || ""));
+    const longueur = Number(res.headers.get("content-length") || 0);
+    const octets = plage ? Number(plage[1]) : (res.status === 200 ? longueur : 0);
+    if (octets > 0 && octets < 900000) {
+      return {
+        ok: false,
+        detail: "extrait de " + Math.round(octets / 1024) + " ko, pas un épisode",
+        reseau: false,
+      };
+    }
     if ((res.status === 200 || res.status === 206) && /video|octet-stream|mp4/i.test(type)) {
-      return { ok: true, detail: "média ok" };
+      return { ok: true, detail: "média ok" + (octets ? " (" + Math.round(octets / 1048576) + " Mo)" : "") };
     }
     if (res.status === 206 && !/html|json|xml/i.test(type) && !/^\s*</.test(body)) {
       // 206 sans type déclaré mais contenu binaire : c'est un média servi par

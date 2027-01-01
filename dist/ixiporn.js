@@ -2169,6 +2169,99 @@ function nettoyerLiens(links) {
   return out;
 }
 
+/* TAILLE D'UN FICHIER DIRECT — le seul moyen de repérer un extrait.
+ *
+ * Signalé par l'utilisateur : « 5 Mo, c'est la taille de l'épisode quand j'ai
+ * voulu télécharger ». Il avait raison : la sonde ne regardait que le type MIME
+ * et comptait donc comme « flux vérifié » un `video/mp4` de 36 789 octets —
+ * mesuré sur Anime-Sama / SendVid, où le fichier est une vidéo de
+ * démonstration. Beaucoup de sites pour adultes publient de même un
+ * `preview.mp4` de quelques centaines de kilo-octets à côté du vrai flux HLS.
+ *
+ * On demande la taille SANS télécharger : `Range: bytes=0-0` renvoie
+ * `Content-Range: bytes 0-0/<total>`. Coût borné : une requête par lien direct,
+ * et seulement quand la liste est courte.
+ */
+const TAILLE_MIN_FICHIER = 900000;
+
+async function tailleFichier(url) {
+  if (typeof http === "undefined" || typeof http.getFull !== "function") return null;
+  try {
+    const entetes = Object.assign(JSON.parse(headersFor(url)), {
+      Range: "bytes=0-0",
+      Accept: "*/*",
+    });
+    const raw = await http.getFull(url, JSON.stringify(entetes));
+    let res = null;
+    try { res = JSON.parse(raw); } catch (e) { return null; }
+    if (!res || typeof res !== "object") return null;
+    const h = res.headers || {};
+    const lire = function (nom) {
+      for (const cle in h) {
+        if (String(cle).toLowerCase() === nom) return h[cle];
+      }
+      return "";
+    };
+    const plage = /\/(\d+)\s*$/.exec(String(lire("content-range") || ""));
+    if (plage) return Number(plage[1]);
+
+    const longueur = Number(lire("content-length"));
+    if (longueur > 0) return longueur;
+    return null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function estFichierDirect(url) {
+  const u = analyserUrl(url);
+  if (!u) return false;
+  return /\.(?:mp4|m4v|webm|mkv|mov)$/i.test(u.pathname || "");
+}
+
+/* Écarte les extraits et met les vrais flux HLS devant. Un HLS n'est pas
+ * mesurable ainsi (une playlist fait 1 ko) : il n'est jamais écarté. */
+const HOTES_EXEMPLE = /(?:^|\.)(?:zencdn\.net|test-videos\.co\.uk|sample-videos\.com|w3schools\.com|commondatastorage\.googleapis\.com)$/i;
+
+async function ecarterExtraits(links) {
+  const liste = Array.isArray(links) ? links : [];
+
+  const aTester = liste.filter(function (l) {
+    return l && l.url && estFichierDirect(l.url) && (l.streamType || "") !== "HLS";
+  });
+  const trop = liste.length > 6 || aTester.length > 4;
+  const tailles = {};
+  if (!trop) {
+    await Promise.all(
+      aTester.map(async function (l) {
+        tailles[l.url] = await tailleFichier(l.url);
+      })
+    );
+  }
+  const garde = [];
+  for (const l of liste) {
+    const u = analyserUrl(l && l.url);
+    if (u && HOTES_EXEMPLE.test(u.hostname || "")) {
+      log("extrait écarté (vidéo d'exemple hébergée chez " + u.hostname + ") : " + String(l.url).slice(0, 80));
+      continue;
+    }
+    const t = tailles[l.url];
+    if (t != null && t > 0 && t < TAILLE_MIN_FICHIER) {
+      log("extrait écarté (" + Math.round(t / 1024) + " ko, pas un épisode) : " + String(l.url).slice(0, 90));
+      continue;
+    }
+    garde.push(l);
+  }
+  // HLS d'abord : un MP4 direct de quelques centaines de kilo-octets est le
+  // plus souvent un aperçu, alors que le HLS porte l'épisode entier.
+  garde.sort(function (a, b) {
+    const da = (a.streamType || "") === "HLS" ? 0 : 1;
+    const db = (b.streamType || "") === "HLS" ? 0 : 1;
+    return da - db;
+  });
+  return garde;
+}
+
 function linkObject(url, qualityLabel, referer, forceType) {
   const q = qualityOf(qualityLabel || url);
   const headers = linkHeaders(url, referer);
@@ -4366,7 +4459,7 @@ async function loadLinksRaw(payloadJson) {
 // Tous les liens sortants passent ici : une seule porte, donc pas de chemin
 // secondaire qui laisserait filer une adresse difforme.
 async function loadLinks(payloadJson) {
-  return nettoyerLiens(await loadLinksRaw(payloadJson));
+  return ecarterExtraits(nettoyerLiens(await loadLinksRaw(payloadJson)));
 }
 
 async function resolveExtractor(url, referer) {

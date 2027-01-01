@@ -1,7 +1,7 @@
 # Rapport d'intégration — canal Milly
 
-Bundle source : 482 extensions, index v159.
-Canaux produits : index vérifié v160 (147 entrées) et en-travaux (334 entrées).
+Bundle source : 482 extensions, index v160.
+Canaux produits : index vérifié v161 (132 entrées) et en-travaux (349 entrées).
 
 ## Séparation marche / ne marche pas
 
@@ -19,12 +19,12 @@ Listes nominatives : `docs/CANAL-VERIFIE.md`, `docs/CANAL-EN-TRAVAUX.md`.
 |---:|---|---|
 | 1 | `apkUrl` pointait vers `raw.githubusercontent.com/TON-COMPTE/…` pour les 481 entrées : l'application ne pouvait télécharger aucun script. | Base raw réelle injectée, SHA-256 et taille recalculés. |
 | 2 | 33 identifiants identiques à ceux du dépôt officiel : ajouter les deux dépôts provoquait un conflit d'identifiant. | Préfixe `dev.endlesssea.milly.` sur les 480 entrées. |
-| 3 | 453 entrées sur 482 marquées 18+, dont des sources généralistes (123Movies, Anime-Sama…) : elles disparaissaient dès que le filtre adulte était désactivé. | Classification par hôte et par jeton (`tools/nsfw_rules.json`) : 250 repassées en non adulte, 0 promues 18+, 106 restent 18+. |
+| 3 | 453 entrées sur 482 marquées 18+, dont des sources généralistes (123Movies, Anime-Sama…) : elles disparaissaient dès que le filtre adulte était désactivé. | Classification par hôte et par jeton (`tools/nsfw_rules.json`) : 250 repassées en non adulte, 0 promues 18+, 95 restent 18+. |
 | 4 | Description identique partout (« Vidéos pour adultes depuis … (18+) »), y compris pour du contenu familial. | Texte dérivé du nom, des types et de la langue. |
 | 5 | `versionName` figée à `0.1.0` sans mécanisme de mise à jour. | `index.version` incrémenté, `channel` et `verifiedAt` ajoutés. |
 | 6 | Aucune validation automatique dans le bundle. | `tools/validate_milly.py` + workflow CI. |
 | 7 | Aucune mesure de fonctionnement réel. | `tools/live_probe.js`, sonde réseau du parcours complet, résultats dans `docs/verification-live.json`. |
-| 8 | 0 sources pointaient vers des routes inventées (`/catalogue`, `/movies` → 404) : catalogue vide. | `tools/discover_categories.js` découvre les rubriques réelles depuis la page d'accueil et ne retient que celles qui rendent un catalogue ; seules les découvertes qui améliorent la mesure sont conservées. |
+| 8 | 211 sources pointaient vers des routes inventées (`/catalogue`, `/movies` → 404) : catalogue vide. | `tools/discover_categories.js` découvre les rubriques réelles depuis la page d'accueil et ne retient que celles qui rendent un catalogue ; seules les découvertes qui améliorent la mesure sont conservées. |
 
 ## Points qui restent ouverts
 
@@ -46,14 +46,3 @@ node tools/live_probe.js --dir dist --concurrency 14 --json docs/verification-li
 ```
 
 Base raw utilisée : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main`
-
-## Mesure après corrections
-
-| Verdict | Extensions |
-|---|---:|
-| OK | 146 |
-| PARTIEL | 229 |
-| BLOQUÉ | 38 |
-| CASSÉ | 67 |
-
-Détail par extension : `docs/ETAT-DES-SOURCES.md`.
