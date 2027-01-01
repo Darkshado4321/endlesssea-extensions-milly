@@ -4376,3 +4376,64 @@ Le canal reste en **v165** : cette passe n'a touché aucun script d'extension. E
 ajoute des outils (`sandbox.js`, `essai_multi.js`, `bilan_multi.py`,
 `sonde_hotes.js`, `ajoute_hotes.py`, `serveurs_oublies.js`) et deux dossiers de
 mesure.
+
+## Passe BO — les deux plateformes qui restaient : Abyss déchiffré, Byse muré
+
+Ordre donné : construire les extracteurs manquants, Byse d'abord (39
+occurrences), puis Abyssplayer (10). Les deux ont été menés jusqu'au bout de ce
+qu'une extension HTTP peut faire. Un seul aboutit, et il n'est **pas livrable**
+— voici pourquoi, avec les preuves.
+
+### Abyssplayer : le format est résolu
+
+`tools/abyss_decode.js` décode un lecteur Abyss en entier, hors application :
+
+```
+datas (base64) → JSON {slug, md5_id, user_id, media:"<chiffré>"}
+  media : AES-256-CTR, clé md5(hex) de "user_id:slug:md5_id",
+          IV = les 16 premiers octets de cette clé
+  clair : {"mp4":{"sources":[{label,res_id,size,codec,path,url}],"domains":[…],
+                  "fristDatas":[…],"services":[…]}}
+  URL   : sources[].url + "/" + sources[].path
+```
+
+Exécution réelle sur `player.abyssplayer.com/hnDtmYuKhP` :
+
+| | |
+|---|---|
+| clé | `md5("231153:hnDtmYuKhP:33264368") = 230c91073911a4903d3492a07c139dd6` |
+| sources | 480p / 375 Mo · 720p / 803 Mo |
+| URLs | `https://aytgzfk1k8.sssrr.org/c/4/7/…392754537.3` → **206 octet-stream** |
+
+Et c'est là que ça s'arrête : **la tête du fichier est chiffrée**. Même mode,
+clé `md5(nom du fichier)` — vérifié, on retrouve `00 00 00 20 66 74 79 70`
+(`ftyp`) et `mp42` après déchiffrement des 64 premiers Kio. Le lecteur d'Abyss
+réinjecte ces octets via un service worker. L'application, elle, n'a aucun
+mandataire : servir l'URL nue donnerait un lecteur qui cale sur une tête
+illisible — exactement le « mauvais lien » que le pack s'interdit depuis
+l'incident Big Buck Bunny.
+
+### Byse : le mur est l'attestation, pas les sélecteurs
+
+`tools/byse_sonde.js` déroule la chaîne en direct, exemple réel sur
+`bysezejataos.com/e/qx7q3w51mwvx` :
+
+| étape | résultat |
+|---|---|
+| 1. page `/e/<code>` | HTTP 200, 5 064 o, **aucun média** dans le HTML |
+| 2. `/api/videos/<code>/embed/details` | HTTP 200 → frame `ahetxy.org/z01/…`, `direct_base hello.ahetxy.org` |
+| 3. `<frame>/api/videos/<code>/embed/settings` | HTTP 403 sans les en-têtes de la frame |
+| 4. `hello.<…>/api/videos/access/challenge` | HTTP 200 → `challenge_id`, `nonce` (24 o), `operation: access_challenge` |
+| 5. la suite | **signature ECDSA P-256 du nonce** avec une clé d'appareil, puis `/embed/captcha` et `/embed/playback` |
+
+L'étape 5 n'est pas contournable par des motifs : elle lie la requête à une
+empreinte d'appareil et à un captcha. Une extension qui ne dispose que de
+`http.get` ne peut pas la produire. Byse reste donc hors de portée, et c'est
+écrit pour que le chemin ne soit pas refait.
+
+### Ce qui est livré
+
+Deux outils de mesure et de décodage (`abyss_decode.js`, `byse_sonde.js`) et
+la documentation des deux plateformes ; **aucun script d'extension modifié**,
+donc le canal reste en **v165** et le pack en v19. Ajouter un lien qui ne se lit
+pas aurait été une régression déguisée en fonctionnalité.
