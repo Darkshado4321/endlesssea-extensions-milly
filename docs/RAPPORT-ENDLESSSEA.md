@@ -4574,3 +4574,84 @@ faux). La compilation et les tests sont passés par le CI de la release v2.0.39.
 ### Reste ouvert
 
 Byse (signature ECDSA P-256 + captcha) : inchangé.
+
+## BR — MovieBox : « pas de serveur », la vraie cause
+
+Signalé ainsi : « la fiche s'ouvre mais aucun serveur ne s'affiche ». Ce n'était
+ni le site, ni le réseau : c'était **un appel à une fonction qui n'existe pas**
+dans le script livré.
+
+### Ce que disait le code
+
+Deux copies de MovieBox circulaient : `0.1.0` (canal, en travaux) et `0.2.0`
+(dépôt officiel). Dans la `0.1.0`, le chemin générique de fiche appelle
+`cleanDisplayTitle(...)` — fonction présente dans le moteur qui a généré les 469
+autres scripts, mais **absente du fichier livré**. Résultat :
+
+1. la fiche est ouverte sans le paramètre `id=`
+   (`/play/<slug>` seul, lien recopié, redirection courte) ;
+2. la branche MovieBox ne peut pas construire l'appel d'API sans `subjectId` ;
+3. le moteur bascule sur le chemin générique ;
+4. `cleanDisplayTitle is not defined` → l'exception tue `load()`, donc **zéro
+   épisode, donc zéro serveur**, alors que la page, elle, s'affiche.
+
+Le réseau était innocent : l'API répondait déjà correctement.
+
+### Ce qui a été corrigé
+
+| Correctif | Effet mesuré |
+|---|---|
+| `movieBoxIdsComplets` : si `id=` manque, le `subjectId` est retrouvé par le moteur de recherche du site (`/web/searchResult`, comparaison du slug) | fiche **sans `id=`** → 1 lien vérifié (avant : 0) |
+| `movieBoxApiBase` : les API `wefeed-h5api-bff` sont appelées sur le domaine réel de la fiche | `movieboxhd.net` redirige vers `moviebox26.com` ; l'extension suit au lieu de casser |
+| `isMovieBox()` reconnaît `moviebox*` et non plus `movieboxhd.net` en dur | mêmes raisons |
+| `cleanDisplayTitle` → `cleanText` sur le chemin générique + propagation du moteur (`rebuild_dist.py`) | plus d'exception possible sur ce chemin |
+| 42 scripts publiés appelaient `isChallenge` (13) ou `attrOf` sans les définir | ajoutés ; `adkami`, qui n'affichait aucun lien, passe en **vérifié** |
+
+### Mesures (harnais `essai_multi`, sonde Range + `ftyp`)
+
+| Cas | Avant | Après |
+|---|---|---|
+| MovieBox, 3 fiches / 2 payloads | partiel | **3 fiches, 3 liens, 3 vérifiés** (`macdn.aoneroom.com`) |
+| fiche avec `?id=` | 1 lien | 1 lien |
+| fiche **sans** `?id=` | exception → 0 | **1 lien vérifié** |
+| `adkami`, `hdss`, `movix`, `frembed`, `vostfree`, `cpasmieux`, `missav`… | 4 vides sur 14 | **9 vérifiés sur 14**, dont adkami |
+
+MovieBox `0.1.1` passe du canal « en travaux » au canal **vérifié** (131
+entrées) ; le dépôt officiel passe en `0.2.1`.
+
+## BS — Les autres serveurs « que 1DM+ sait prendre »
+
+Question posée : y a-t-il d'autres sources comme Abyss, où le site déchiffre
+dans son lecteur et où un gestionnaire de téléchargement ne récupère qu'un
+fichier illisible ?
+
+### Méthode
+
+Balayage de 64 sources en travaux avec le harnais multi-œuvres, qui relève
+**l'hôte de chaque flux** et sonde son contenu (`Range` + type). Puis
+classification de chaque hôte « hors pack ».
+
+### Résultat
+
+| Hôte | Ce que c'est | Verdict |
+|---|---|---|
+| `abyssplayer.com`, `abyss.to` | la plateforme Abyss | **couverte** : extracteur du pack + déchiffrement et téléchargement 2.0.39 |
+| `plextream.work` | page d'embed qui ne sert qu'une iframe `abyssplayer.com` | **couverte** par ricochet |
+| `macdn.aoneroom.com` | CDN MP4 direct de MovieBox | MP4 en clair, `ftyp` |
+| `xiaoshenke.net`, `allclassic.porn`, `nhplayer.com`, `mfw09.org` | pages HTML servies à la place d'un flux (référent absent ou page morte) | pas de chiffrement : simple 404/403 |
+| `qqqcdn.cloud`, `vww.animeflv.one`, `image.tmdb.org`, `mc.yandex.ru` | affiches, vignettes, compteurs de visites | pas du média |
+| `sbfull.com`, `vudeo.io`, `upvid.co`, `ninjastream.to` | hôtes morts (déjà connus) | rien à en tirer |
+
+**Aucune nouvelle plateforme à déchiffrer n'a été trouvée** dans cet
+échantillon : Abyss reste le seul cas de liens non-HTTP, et il est désormais
+couvert de bout en bout. La formule qui avait marché pour Abyss (déchiffrement
+partagé dans `core/`, aiguillage du `DownloadManager`, sonde `ftyp`) reste en
+place pour un futur cas du même genre, mais il n'y a rien à y brancher
+aujourd'hui.
+
+### Reste ouvert
+
+- 22 sources en travaux sur 40 ne rendent aucune carte (site client-side ou
+  mort) : ce n'est pas un problème de serveur mais de catalogue.
+- `streamtape.com` répond encore du HTML sur ses liens directs : extracteur à
+  revoir quand le site ne renverra plus sa page de pub.

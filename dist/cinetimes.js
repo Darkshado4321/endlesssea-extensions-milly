@@ -1,4 +1,9 @@
 // @manifest {"id":"dev.endlesssea.milly.ext.cinetimes","name":"Cinetimes","version":3,"versionName":"1.1.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Cinetimes — catalogue films en français, catalogue et recherche propres au site.","en":"Cinetimes — French movies catalogue, with the site's own catalogue and search."},"nsfw":false,"sourceUrl":"https://cinetimes.org","iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cinetimes.png"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
