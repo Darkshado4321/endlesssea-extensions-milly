@@ -4437,3 +4437,79 @@ Deux outils de mesure et de décodage (`abyss_decode.js`, `byse_sonde.js`) et
 la documentation des deux plateformes ; **aucun script d'extension modifié**,
 donc le canal reste en **v165** et le pack en v19. Ajouter un lien qui ne se lit
 pas aurait été une régression déguisée en fonctionnalité.
+
+---
+
+## BP — Abyssplayer : le verrou tombe dans le lecteur (2.0.38, pack v20)
+
+La passe BO s'arrêtait sur une phrase juste mais provisoire : « la tête est
+chiffrée, l'application n'a aucun mandataire ». La consigne a changé — le code
+de l'application est ouvert — donc le mandataire a été écrit.
+
+### Le format, mesuré une dernière fois
+
+Deux étages, tous deux AES-256-CTR, IV = 16 premiers octets de la clé :
+
+| Étage | Chiffré | Clé | Portée |
+|---|---|---|---|
+| page | le JSON `media` du blob `datas` | `md5("user_id:slug:md5_id")` | tout |
+| fichier | la tête du MP4 | `md5(nom du fichier)` | **65 536 octets**, pas plus |
+
+La limite a été établie par maillage de boîtes, pas par déduction : sur un
+fichier de 388 103 177 o, `ftyp` (32 o) et `moov` (4 651 320 o) sont chiffrés ;
+`free` (8 o) puis `mdat` sont **en clair dès l'octet 4 651 352**. Une hypothèse
+« la limite est la fin de `moov` » avait été testée puis abandonnée : elle
+aurait fait déchiffrer 4,6 Mo de données déjà claires, c'est-à-dire corrompu
+tous les fichiers plus gros.
+
+### Le lecteur
+
+`player/src/main/java/dev/endlesssea/player/EsAbyssDataSource.kt`, `DataSource`
+Media3 branché dans `EsPlayer` autour de `linkDataSourceFactory` :
+
+- schéma `esabyss://abyss/<charge>`, charge = JSON base64url — deux formes :
+  `{k:"p", d:<blob>}` (le pack a lu la page) ou `{k:"p", u:<page>}` (l'étage 1
+  se refait ici), plus `{k:"m", u:<cdn>, n:<nom>}` pour une URL finale ;
+- choix de la **meilleure qualité** (plus grand label numérique, `status` faux
+  écarté) plutôt que la première source ;
+- requêtes `Range: bytes=<position>-` vers le CDN, en-têtes du lien conservés ;
+- déchiffrement des seuls `min(65536 - position, n)` premiers octets ;
+- décalage CTR : compteur = `IV + P/16` (addition 128 bits big-endian) puis
+  `P%16` octets de flot jetés. Sans cela, la première avance du curseur rend des
+  octets faux — le bug type qui « marche au début ».
+
+Tout le reste passe par la fabrique sans être touché (`esabyss` mis à part).
+
+### Le pack
+
+`Abyss` (v20 / `1.18.0`) : 5 domaines (`player.abyssplayer.com`,
+`play.abyssplayer.com`, `abyssplayer.com`, `abyss.to`, `playhydrax.com`), une
+seule requête (la page), aucune crypto en JavaScript. Si le blob manque, la
+charge porte l'URL de la page et le lecteur la relit.
+
+### La vérification
+
+`work/milly/tools/verifie_abyss_app.js` rejoue **ce que fait le lecteur** :
+même charge, mêmes clés, mêmes `Range`, même décalage. Sur les 5 pages Abyss
+présentes dans les mesures, appartenant à trois œuvres différentes :
+
+| Page | Qualité | Tête déchiffrée | Milieu intact | Décalage 12 345 / 12 336 |
+|---|---|---|---|---|
+| `player.abyssplayer.com/hnDtmYuKhP` | 720p | `ftyp` `isom` | oui | identique |
+| `abyssplayer.com/Wl6XXx9to` | 1080p | `ftyp` `isom` | oui | identique |
+| `abyssplayer.com/rFpyyzP8E` | 720p | `ftyp` `isom` | oui | identique |
+| `player.abyssplayer.com/P06H5GebF` | 1080p | `ftyp` `isom` | oui | identique |
+| `abyssplayer.com/E8fvLknmR` | 1080p | `ftyp` `mp42` | oui | identique |
+
+Les œuvres concernées côté sources : `banglaplex`, `pinoymoviepedia`,
+`piratexplay`.
+
+### Ce qui reste ouvert
+
+Le **téléchargement**. `ExternalDownload.canHandle`, `SourcePriorityEngine` et
+`HeadlessStreamSniffer` n'acceptent que `http(s)` : un lien `esabyss://` est
+classé non téléchargeable. C'est cohérent — on ne télécharge pas un fichier
+dont la tête est chiffrée sans le même déchiffrement — mais c'est une limite à
+dire, pas à laisser découvrir.
+
+Byse reste muré (signature ECDSA P-256 + captcha) : rien n'a changé de ce côté.

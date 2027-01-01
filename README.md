@@ -34,7 +34,7 @@ collision avec le dépôt officiel, les deux peuvent cohabiter.
 
 ## État publié
 
-- index **v165**, mesure du 2027-01-01 ;
+- index **v166**, mesure du 2027-01-01 ;
 - canal vérifié : **130 entrées** ; canal en travaux : **350 entrées** ;
 - **93** sources marquées 18+ dans le canal vérifié ;
 - tailles et empreintes SHA-256 recalculées pour chaque script ;
@@ -143,7 +143,7 @@ Le détail par source (catalogues, cartes, recherche, serveurs) est dans
 | NekoSama | `dev.endlesssea.milly.ext.nekosama` | 0.1.0 | en | ANIME | non | OK |
 | NoodleMagazine | `dev.endlesssea.milly.ext.noodlemagazine` | 0.1.0 | en | MOVIE | oui | OK |
 | Notmik | `dev.endlesssea.milly.ext.notmik` | 0.1.0 | en | MOVIE | non | OK |
-| Pack Extracteurs Milly | `dev.endlesssea.milly.pack.extractors.milly` | 1.17.0 | fr | — | non | CASSÉ |
+| Pack Extracteurs Milly | `dev.endlesssea.milly.pack.extractors.milly` | 1.18.0 | fr | — | non | CASSÉ |
 | Papystreaming | `dev.endlesssea.milly.ext.papystreaming` | 0.1.0 | fr | MOVIE | non | OK |
 | Pinoymoviepedia | `dev.endlesssea.milly.ext.pinoymoviepedia` | 0.1.0 | en | MOVIE | non | OK |
 | PMVHaven | `dev.endlesssea.milly.ext.pmvhaven` | 0.1.0 | en | MOVIE | non | OK |

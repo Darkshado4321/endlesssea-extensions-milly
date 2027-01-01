@@ -1,7 +1,7 @@
 # Rapport d'intégration — canal Milly
 
-Bundle source : 482 extensions, index v164.
-Canaux produits : index vérifié v165 (130 entrées) et en-travaux (350 entrées).
+Bundle source : 482 extensions, index v165.
+Canaux produits : index vérifié v166 (130 entrées) et en-travaux (350 entrées).
 
 ## Séparation marche / ne marche pas
 
