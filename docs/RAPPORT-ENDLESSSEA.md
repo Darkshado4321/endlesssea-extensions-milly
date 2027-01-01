@@ -4218,3 +4218,28 @@ Canal **v163** : `index.json` **130 entrées** (129 sources + pack),
 `SHA256SUMS-v163.txt`. Barème inchangé : **OK 129 / PARTIEL 247 / CASSÉ 69 /
 BLOQUÉ 38** — cette passe ne change pas les verdicts, elle change le temps
 qu'ils mettent à arriver.
+
+## Passe BL — canal v164 : le pack d'extracteurs enfin corrigé
+
+Le premier correctif (v163) ne pouvait pas aider les sources **officielles**
+françaises : `hdss`, `frembed`, `cpasmieux`, `movix`… ne passent pas par notre
+moteur, elles appellent `extractors.resolve`, c'est-à-dire **le pack**. Or la
+chaîne `frembed` du pack suivait `link1..link8` **relais par relais** — une
+redirection (~0,9 s) puis l'hébergeur (~0,5 s) par relais.
+
+Correctif : relais suivis **par paquets de quatre**, adresses dédoublonnées,
+plafond 10 relais, arrêt dès 4 flux. Pack publié en **v18** (`1.16.0`).
+
+Mesure A/B à fichiers officiels identiques, seul le pack change (médiane de
+trois tours) :
+
+| source | pack v17 | pack v18 | flux |
+|---|---:|---:|---|
+| hdss | 4 769 ms | **2 439 ms** | 2 → 2 (Vidara + Uqload) |
+| cpasmieux | 10 276 ms | **730 ms** | 1 → 1 |
+| movix | 1 428 ms | 1 120 ms | 1 → 1 |
+| animoflix | 3 692 ms | 3 381 ms | 1 → 1 |
+| vostfree | 9 998 ms | 10 247 ms | 1 → 1 (**son propre code**) |
+
+`vostfree` (10 s), `adkami` (0 flux) et `movix` (API lente) sont dans le dépôt
+**officiel** : leur correction demande un accord, elles ne sont pas touchées ici.

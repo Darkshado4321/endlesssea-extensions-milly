@@ -2,7 +2,7 @@
   "name": "Milly — extensions vérifiées",
   "description": "130 sources dont un flux a été mesuré en direct le 2027-01-01. Les sources en travaux sont dans un canal séparé (`en-travaux/index.json`).",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json",
-  "version": 163,
+  "version": 164,
   "channel": "VERIFIED",
   "verifiedAt": "2027-01-01",
   "extensions": [
@@ -1988,14 +1988,14 @@
     {
       "id": "dev.endlesssea.milly.pack.extractors.milly",
       "name": "Pack Extracteurs Milly",
-      "version": 17,
-      "versionName": "1.15.0",
+      "version": 18,
+      "versionName": "1.16.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/extractors-pack-milly.js",
-      "sha256": "034ec427587c36b35fcd1892182d5820545ed7ebd5648535ab110eae18e926bf",
-      "size": 98976,
+      "sha256": "2139c574ea59f713c5645d2b765b5b7b4044ee0b5816cb6e1c79fa749753608c",
+      "size": 99691,
       "languages": [
         "fr"
       ],

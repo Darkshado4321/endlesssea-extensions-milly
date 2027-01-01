@@ -2,7 +2,7 @@
   "name": "Milly — en travaux",
   "description": "351 sources dont le flux n'est pas encore vérifié : catalogue seul, lecteur non implémenté, site en panne ou bloqué. Aucune n'est présentée comme fonctionnelle.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json",
-  "version": 163,
+  "version": 164,
   "channel": "EXPERIMENTAL",
   "verifiedAt": "2027-01-01",
   "extensions": [

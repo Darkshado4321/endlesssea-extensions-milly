@@ -1503,21 +1503,36 @@ async function frembed(url, referer) {
   }
   const out = [];
   const seen = {};
+  const cibles = [];
   for (const rel of rels) {
     if (typeof rel !== "string" || !rel) continue;
     const target = resolveUrl(base, String(rel));
-    const hop = await fetchPage(target, pageReferer);
-    if (!hop) continue;
-    const finalUrl = String(hop.finalUrl || "");
-    if (!/^https?:\/\//i.test(finalUrl)) continue;
-    if (hostOf(finalUrl).indexOf("frembed") >= 0) continue; // pas de redirection
-    if (seen[finalUrl]) continue;
-    seen[finalUrl] = true;
-    const nested = await resolveByHost(finalUrl, pageReferer, 1);
-    for (const link of nested) {
-      if (!link || !link.url) continue;
-      out.push(link);
+    if (!target || cibles.indexOf(target) >= 0) continue;
+    cibles.push(target);
+    if (cibles.length >= 10) break;
+  }
+  // §vitesse : ces relais etaient suivis L'UN APRES L'AUTRE — un relais = une
+  // redirection (~0,9 s) puis l'hebergeur (~0,5 s). Quatre serveurs = 4,5 s,
+  // et c'est ce temps qu'on voyait sur les fiches HDSS / Frembed. Par paquets
+  // de quatre, et on s'arrete des qu'on a de quoi lire.
+  for (let debut = 0; debut < cibles.length; debut += 4) {
+    const lot = cibles.slice(debut, debut + 4);
+    const resultats = await Promise.all(lot.map(async function (target) {
+      const hop = await fetchPage(target, pageReferer);
+      if (!hop) return [];
+      const finalUrl = String(hop.finalUrl || "");
+      if (!/^https?:\/\//i.test(finalUrl)) return [];
+      if (hostOf(finalUrl).indexOf("frembed") >= 0) return []; // pas de redirection
+      return await resolveByHost(finalUrl, pageReferer, 1);
+    }));
+    for (const nested of resultats) {
+      for (const link of nested || []) {
+        if (!link || !link.url || seen[link.url]) continue;
+        seen[link.url] = true;
+        out.push(link);
+      }
     }
+    if (out.length >= 4) break;
   }
   return out;
 }
