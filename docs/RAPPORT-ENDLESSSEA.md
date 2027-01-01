@@ -3987,3 +3987,62 @@ séances, JS), puis les gros catalogues. Wiflix est un cas à part : `wiflix.al`
 est aujourd'hui un site de **séances** (aucun lecteur), l'ancien Wiflix a changé
 de nom et ses miroirs sont des copies — l'adresse reste à retrouver, ce n'est
 pas une correction de code.
+
+## Passe BH — canal v161 : « 5 Mo, c'est la taille de l'épisode »
+
+Signalement de l'utilisateur, et il avait raison. Le test de flux ne regardait
+que le type MIME : un `video/mp4` de **36 789 octets** était donc compté comme
+« flux vérifié ». Mesuré sur Anime-Sama / SendVid : le cinquième lecteur, celui
+qu'on venait de brancher, sert une vidéo de démonstration de 36 ko.
+
+### 1. La règle de taille
+
+La vérification demande maintenant la taille réelle sans télécharger le fichier
+(`Range: bytes=0-0` → `Content-Range: bytes 0-0/<total>`). Sous **900 ko**, ce
+n'est pas un épisode : extrait, aperçu, ou page d'attente. Les playlists HLS ne
+sont pas concernées — une playlist fait 1 ko et ne dit rien de la taille de la
+vidéo.
+
+Deuxième garde-fou, côté extension : les hôtes de vidéos d'exemple
+(`vjs.zencdn.net`, `test-videos.co.uk`, `sample-videos.com`…) sont écartés, et
+les flux HLS passent **devant** les MP4 directs — un MP4 de 300 ko est presque
+toujours l'aperçu d'un flux qui existe en HLS.
+
+### 2. Ce que la règle a fait tomber
+
+**15 sources** passaient pour vérifiées alors qu'elles n'exposent qu'un aperçu :
+
+| Source | Taille des fichiers exposés |
+|---|---|
+| `pornoking` | 62 ko |
+| `iceporn` | 130 à 244 ko |
+| `daftsex`, `drtuber` | 149 à 262 ko |
+| `hentaibear` | 178 à 184 ko |
+| `hd21` | 179 à 252 ko |
+| `pornslash` | 197 à 281 ko |
+| `xmoviesforyou` | 384 à 670 ko |
+| `underhentai` | 432 à 555 ko |
+| `bigporn`, `jizzbunker` | 501 à 750 ko |
+| `eporner` | 627 ko |
+| `twistys` | 650 à 698 ko |
+| `kalite18` | 192 à 755 ko |
+| `moviebox` | 805 ko |
+
+Elles passent en canal « en travaux », avec leur motif. Le correctif de fond est
+le même pour toutes : **prendre le HLS quand le MP4 est un aperçu**, ce qui
+demande de relire chaque site — c'est écrit dans `docs/PLAN-FR.md`.
+
+### 3. Anime-Sama, compte honnête
+
+Le cinquième lecteur est bien lu (c'était le défaut de la passe BG), mais ce
+qu'il sert est un fichier de 36 ko : il est écarté. **Anime-Sama rend donc un
+seul flux réel, Vidmoly en HLS (`Q1440`)** — et non « deux serveurs » comme
+annoncé en v160. La correction précédente reste juste sur le fond : le site
+déclare bien cinq lecteurs, deux seulement sont lisibles en HTTP.
+
+### 4. Barème v161
+
+**OK 131 / PARTIEL 246 / CASSÉ 68 / BLOQUÉ 38** (v160 : 146/231/68/38).
+Le canal vérifié passe de 147 à **132 entrées** (131 sources + le pack), le
+canal en travaux de 334 à **349**. La baisse de OK n'est pas une régression :
+c'est la fin d'un faux positif — ces sources ne jouaient pas.
