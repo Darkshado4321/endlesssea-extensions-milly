@@ -4527,3 +4527,50 @@ La compilation Kotlin a été confirmée par le CI (l'étape « unit tests and a
 debug APK » est passée), pas seulement par relecture : `work/app-2.0.36` n'a pas
 de SDK Android, et installer un compilateur Kotlin dans le bac à sable l'a mis à
 genoux (1,6 Go de RAM pour 2 Go). Le CI est donc le juge, et il a dit oui.
+
+---
+
+## BQ — Abyss se télécharge aussi (2.0.39)
+
+La passe BP avait rendu Abyss **lisible** ; le téléchargement restait fermé, et
+c'était écrit noir sur blanc. Corrigé en 2.0.39.
+
+### Pourquoi ce n'était pas qu'un réglage
+
+Le moteur de téléchargement n'ouvre que des URL ; un lien `esabyss://` n'en est
+pas une. Et comme les 64 premiers Kio du fichier sont chiffrés, un
+gestionnaire externe (1DM+ compris) récupère un fichier à la tête illisible.
+Ce qui manquait n'était donc pas une autorisation, c'était **le même
+déchiffrement, appliqué à l'écriture**.
+
+### Ce qui a été fait
+
+| Endroit | Rôle |
+|---|---|
+| `core/.../abyss/EsAbyss.kt` | une seule implémentation : charge, blob `datas`, meilleure qualité, CTR décalé, flux déchiffrant |
+| `player/.../EsAbyssDataSource.kt` | simple adaptation Media3 par-dessus |
+| `downloader/.../DownloadManager.runAbyssTask` | écrit le `.part` au fil du déchiffrement, reprise, espace disque, SHA-256, publication |
+| `app/.../StreamProbe.kt` | vérifie un lien Abyss pour de vrai (lit la tête, attend `ftyp`) au lieu de le rejeter comme « schéma non HTTP » |
+| `app/.../DetailsEpisodesSection.kt` | affiche la taille annoncée par le CDN |
+
+Un seul flux, volontairement : mesuré à **53 Mo/s** sur le CDN d'Abyss avec une
+connexion, quatre connexions en parallèle étant refusées. Découper en tranches
+n'aurait rien apporté et aurait multiplié les reprises à gérer.
+
+### Mesures
+
+| Contrôle | Résultat |
+|---|---|
+| reprise à 1 Mio dans un `.part` | fichier **identique** à une lecture d'un seul tenant |
+| tête après reprise | `ftyp` / `isom` |
+| octets au-delà de 64 Kio | en clair, non retouchés |
+| référent absent | HTTP 403 — il est donc toujours envoyé |
+| débit | 53,2 Mo/s (une connexion) |
+
+Tests unitaires hors réseau sur le point fragile (positions 1, 15, 16, 17, 1234,
+12 345, 65 535 + contrôle négatif montrant que sans décalage le résultat est
+faux). La compilation et les tests sont passés par le CI de la release v2.0.39.
+
+### Reste ouvert
+
+Byse (signature ECDSA P-256 + captcha) : inchangé.
