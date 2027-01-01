@@ -34,7 +34,7 @@ collision avec le dépôt officiel, les deux peuvent cohabiter.
 
 ## État publié
 
-- index **v162**, mesure du 2027-01-01 ;
+- index **v163**, mesure du 2027-01-01 ;
 - canal vérifié : **130 entrées** ; canal en travaux : **351 entrées** ;
 - **93** sources marquées 18+ dans le canal vérifié ;
 - tailles et empreintes SHA-256 recalculées pour chaque script ;

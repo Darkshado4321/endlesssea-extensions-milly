@@ -4089,3 +4089,132 @@ fichier de taille réelle. Les 4 pertes sont les mêmes faux positifs d'aperçu.
 **OK 129 / PARTIEL 247 / CASSÉ 69 / BLOQUÉ 38.** Canal vérifié : **130 entrées**
 (129 sources + le pack) ; canal en travaux : **351**. Moins de OK qu'en v161
 (131) mais aucun d'entre eux ne livre plus un fichier de trois secondes.
+
+## Passe BJ — l'arc de One Piece qui manquait (application 2.0.36)
+
+### 1. Le défaut n'était pas dans la source
+
+`animesama` fournit **26 sagas et 1375 épisodes** pour One Piece ; l'export
+complet de l'extension le confirme, saga par saga, jusqu'à `Saga 12 Elbaf`
+(1156–1180, 25 ép.). Le manque était donc dans l'application.
+
+`EpisodeSections.kt` ignorait les saisons de l'extension dès que le titre valait
+« One Piece » : elle regroupait les épisodes d'après une table d'arcs **écrite en
+dur**, qui s'arrête à `Arc Egghead` (premier épisode 1086).
+
+| La source annonce | L'application affichait (2.0.35) |
+|---|---|
+| `Saga 11 Egghead`, 74 ép. | `Arc Egghead` **113 ép.** (1086–1180) |
+| `Saga 12 Elbaf`, 25 ép. | **aucun groupe** — avalé par Egghead |
+| `Saga 10 Pays des Wa`, 222 ép. (878–1099) | `Arc Pays des Wa` **196 ép.** + `Arc Reverie` 12 ép. |
+| `Films` 17, `Kai - Saga 1..11` 138, `One Piece Log` 21, `Heroines` 1 | fondus dans les premiers arcs, **45 couples (arc, numéro) en double** |
+
+C'est le symptôme exact rapporté : « il manque un arc ». Aucun épisode n'était
+perdu, mais Elbaf n'avait plus de groupe à lui.
+
+### 2. Correctif
+
+- dès qu'une source nomme ses sagas (≥ 3 noms), **ses noms et son ordre
+  commandent** ; la table codée en dur ne sert plus qu'aux sources muettes ;
+- le repli couvre désormais Elbaf (`OnePieceArc(33, 1156, "Arc Elbaf")`) ;
+- le sélecteur annonce le nombre d'épisodes par groupe (`Saga 10 Pays des Wa ·
+  222 ép.`), pour qu'un arc de 222 épisodes affiché par tranches de 25 ne passe
+  plus pour tronqué.
+
+### 3. Vérification hors application
+
+`tools/op_arcs_audit.py` rejoue le regroupement sur le vrai catalogue exporté :
+
+- **avant** : 32 groupes, Elbaf absent, Egghead 113 ép., 45 doublons de numéros ;
+- **après** : **26 groupes = les 26 sagas de la source**, 1375 épisodes,
+  Elbaf 25, Egghead 74, Pays des Wa 222, aucun groupe vide, somme = 1375.
+
+Le code Kotlin patché a été compilé et exécuté hors application (kotlinc 2.0.21)
+sur les 1375 épisodes réels : 19 contrôles OK. Les 9 tests unitaires de
+`EpisodeSectionsTest` passent, dont les deux ajoutés
+(`onePieceFollowsTheNamedSagasOfTheProvider`, `onePieceFallbackTableReachesElbaf`).
+
+### 4. État de publication
+
+Version **2.0.36** (code 136) prête dans `work/app-2.0.36` : commit, tag
+`v2.0.36` et release CI restent à faire (jeton GitHub à fournir).
+
+## Passe BK — « la recherche des serveurs est trop lente » (canal v163)
+
+### 1. Le temps n'était pas dans les sites, il était dans l'ordre de nos requêtes
+
+Mesure instrumentée (le journal de `debug_one.js` imprime désormais un repère
+avant et après `loadLinks`), sur les 32 sources françaises :
+
+| source | fiche | **recherche des serveurs** | flux |
+|---|---:|---:|---:|
+| coflix | 2,0 s | **10,1 s** | 2 |
+| hdss | 0,6 s | **5,5 s** | 2 |
+| animoflix | 1,8 s | **3,5 s** | 1 |
+| vostfree | 1,7 s | **3,3 s** | 1 |
+| animesama | 2,2 s | **3,0 s** | 2 |
+| frembed | 1,4 s | **2,7 s** | 2 |
+| adkami | 1,9 s | **2,0 s** | 0 |
+
+Trois boucles séquentielles expliquaient tout, et les trois sont dans notre
+moteur :
+
+1. **`info.players`** (les lecteurs publiés par la page) étaient résolus l'un
+   après l'autre. `anime-sama` en publie cinq, à ~1,5 s pièce (page du lecteur
+   + page de l'hébergeur), dont **SendVid deux fois** — résolu deux fois.
+2. **Le thème `cfx`** (`coflix`) demandait ses huit serveurs un par un à l'API,
+   puis résolvait huit lecteurs un par un : 10 s pour 2 flux.
+3. **La chaîne `frembed`** (`hdss`, `frembed`…) rend `link1..link8` qui sont des
+   **redirections** à suivre ; le pack d'extracteurs les suivait relais par
+   relais (4,5 s pour quatre serveurs).
+
+### 2. Correctif : paquets de quatre, doublons supprimés, arrêt dès qu'on peut lire
+
+- lecteurs résolus **par paquets de 4**, adresses dédoublonnées, arrêt dès
+  **3 flux** trouvés ;
+- thème `cfx` : appels `mode=server` et résolutions de lecteurs **par paquets**,
+  arrêt à 3 flux ;
+- `frembed` traité par le moteur lui-même (et non plus relais par relais par le
+  pack) : relais suivis **par paquets de 4**, plafond 10 relais, arrêt à 4 flux.
+
+### 3. Mesure A/B, même réseau, même minute
+
+`tools/ab_temps.py` alterne ancien moteur (canal v162) et nouveau, plusieurs
+tours, et compare les **médianes** :
+
+| source | avant | après | gain | flux |
+|---|---:|---:|---:|---|
+| coflix | 12 372 ms | **2 903 ms** | **−77 %** | 2 → 2 |
+| mangakawaii | 439 ms | 132 ms | −70 % | 0 → 0 |
+| animesama | ~3,2 s | ~3,0 s | = | 2 → 2 |
+| 11 autres FR déjà rapides | < 600 ms | < 600 ms | = | inchangés |
+
+`coflix` était la source la plus lente du canal : c'est la seule dont le temps
+de recherche dépassait celui du chargement de la fiche. `animesama` reste à
+~3 s **volontairement** : ses cinq lecteurs existent, les interroger est ce qui
+donne deux serveurs au lieu d'un.
+
+**Non-régression** : 8 sources OK re-sondées (badtv, evooli, notmik, porn300,
+sexu, xmoviesforyou, xvideos, eporner) — mêmes verdicts, mêmes flux. `eporner`
+sort PARTIEL avec l'ancien moteur **comme** avec le nouveau : c'est la sonde de
+taille du jour, pas le changement.
+
+### 4. Ce qui reste lent et pourquoi ce canal ne peut pas le corriger
+
+Onze sources françaises sont **officielles** (`hdss`, `frembed`, `animoflix`,
+`vostfree`, `adkami`, `cinetimes`, `cpasmieux`, `frenchstream`, `hentaivostfr`,
+`movix`, `xalaflix`) : elles n'embarquent pas notre moteur, leur code est
+généré par le `build.sh` du dépôt **`Darkshado4321/endlesssea-extensions`**.
+Elles portent exactement le même défaut (`hdss` 5,5 s, `animoflix` 3,5 s,
+`vostfree` 3,3 s, `adkami` 2,0 s). Le correctif y est identique — paralléliser
+`es-runtime.js` — mais il faut pousser sur le canal officiel : **en attente
+d'accord**, conformément à la consigne.
+
+### 5. Livraison
+
+Canal **v163** : `index.json` **130 entrées** (129 sources + pack),
+`en-travaux/index.json` **351**. Livraison `endlesssea-extensions-milly-v163.zip`
+(30,9 Mo), `extensions-milly-v163-tout.zip` (7,6 Mo), `a-faire-v163.zip`,
+`SHA256SUMS-v163.txt`. Barème inchangé : **OK 129 / PARTIEL 247 / CASSÉ 69 /
+BLOQUÉ 38** — cette passe ne change pas les verdicts, elle change le temps
+qu'ils mettent à arriver.

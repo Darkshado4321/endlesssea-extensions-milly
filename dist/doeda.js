@@ -3171,26 +3171,44 @@ async function cfxPlayerLinks(page, pageUrl) {
   // `mode=refresh` ne remplit que le premier serveur : les autres arrivent avec
   // `url` vide. Ils se demandent un par un (`mode=server&server=<id>`), sinon
   // cinq serveurs sur six — donc presque toutes les langues — sont perdus.
-  for (const srv of annonces.slice(0, 8)) {
-    if (!srv || !srv.id || srv.url) continue;
-    try {
-      const one = JSON.parse(await fetchPage(
-        api + "?mode=server&season=" + season + "&episode=" + episode +
-        "&server=" + encodeURIComponent(srv.id), pageUrl));
-      const s1 = one && one.server;
-      if (s1 && s1.url) push(s1.url, s1.label || srv.label);
-    } catch (e) {}
-  }
-  if (cibles.length === 0) {
-    for (const srv of (cfg.servers || []).slice(0, 8)) {
-      if (!srv || !srv.id) continue;
+  /* Ces appels partaient l'un après l'autre : huit serveurs à ~0,3 s faisaient
+   * déjà 2,4 s avant même de résoudre le premier lecteur. Par paquets de
+   * quatre, et le premier serveur qui répond n'attend plus les autres. */
+  for (let debut = 0; debut < Math.min(annonces.length, 8); debut += LECTEURS_PAR_LOT) {
+    const lot = annonces.slice(debut, debut + LECTEURS_PAR_LOT);
+    const reponses = await Promise.all(lot.map(async function (srv) {
+      if (!srv || !srv.id || srv.url) return null;
       try {
         const one = JSON.parse(await fetchPage(
           api + "?mode=server&season=" + season + "&episode=" + episode +
           "&server=" + encodeURIComponent(srv.id), pageUrl));
-        const s1 = one && one.server;
-        if (s1 && s1.url) push(s1.url, s1.label || srv.label);
-      } catch (e) {}
+        return { one: one, label: srv.label };
+      } catch (e) { return null; }
+    }));
+    for (const r of reponses) {
+      if (!r) continue;
+      const s1 = r.one && r.one.server;
+      if (s1 && s1.url) push(s1.url, s1.label || r.label);
+    }
+  }
+  if (cibles.length === 0) {
+    const secours = (cfg.servers || []).slice(0, 8);
+    for (let debut = 0; debut < secours.length; debut += LECTEURS_PAR_LOT) {
+      const lot = secours.slice(debut, debut + LECTEURS_PAR_LOT);
+      const reponses = await Promise.all(lot.map(async function (srv) {
+        if (!srv || !srv.id) return null;
+        try {
+          const one = JSON.parse(await fetchPage(
+            api + "?mode=server&season=" + season + "&episode=" + episode +
+            "&server=" + encodeURIComponent(srv.id), pageUrl));
+          return { one: one, label: srv.label };
+        } catch (e) { return null; }
+      }));
+      for (const r of reponses) {
+        if (!r) continue;
+        const s1 = r.one && r.one.server;
+        if (s1 && s1.url) push(s1.url, s1.label || r.label);
+      }
     }
   }
   const urls = cibles.map(function (c) { return c.url; });
@@ -3207,19 +3225,25 @@ async function cfxPlayerLinks(page, pageUrl) {
     return liens;
   };
   const out = [];
-  for (const cible of cibles) {
-    const url = cible.url;
-    if (/\.(m3u8|mp4)(\?|$)/i.test(url) || /\/hls\?/i.test(url)) {
-      // Le proxy rend un flux HLS dont l'adresse ne finit pas par .m3u8.
-      const lien = linkObject(url, "", pageUrl, /\/hls\?/i.test(url) ? "HLS" : "");
-      out.push.apply(out, etiqueter([lien], cible.label));
-      continue;
+  /* Résolution des lecteurs par paquets : huit serveurs l'un après l'autre,
+   * avec un hébergeur qui met une seconde, faisaient 10 s de « recherche des
+   * serveurs » sur la fiche (mesuré sur coflix). */
+  for (let debut = 0; debut < cibles.length; debut += LECTEURS_PAR_LOT) {
+    const lot = cibles.slice(debut, debut + LECTEURS_PAR_LOT);
+    const resultats = await Promise.all(lot.map(async function (cible) {
+      const url = cible.url;
+      if (/\.(m3u8|mp4)(\?|$)/i.test(url) || /\/hls\?/i.test(url)) {
+        // Le proxy rend un flux HLS dont l'adresse ne finit pas par .m3u8.
+        return [linkObject(url, "", pageUrl, /\/hls\?/i.test(url) ? "HLS" : "")];
+      }
+      // Sinon c'est un lecteur (vidzy, voe, vidmoly, playmogo…) : on le résout.
+      try { return await resolveEmbedDeep(url, pageUrl, 1); } catch (e) { return []; }
+    }));
+    for (let i = 0; i < resultats.length; i++) {
+      out.push.apply(out, etiqueter(resultats[i] || [], lot[i].label));
     }
-    // Sinon c'est un lecteur (vidzy, voe, vidmoly, playmogo…) : on le résout.
-    try {
-      const inner = await resolveEmbedDeep(url, pageUrl, 1);
-      out.push.apply(out, etiqueter(inner, cible.label));
-    } catch (e) {}
+    // De quoi lire dans les langues proposées : on n'attend pas les suivants.
+    if (out.length >= LIENS_AVANT_ARRET) break;
   }
   if (out.length) log("cfx : " + out.length + " flux sur " + urls.length + " serveur(s)");
   return out;
@@ -3719,9 +3743,129 @@ function isNoiseUrl(url) {
   return false;
 }
 
+/* ---------------------------------------------------------------------------
+ * Relais Frembed : la page /embed/(movie|serie)/<tmdb> ne porte aucun flux.
+ * Son API (GET <base>/api/films?id=…&idType=tmdb, avec le Referer de sa propre
+ * page) rend link1..link8 (+ variantes vostfr/vo) ; chaque linkN n'est pas une
+ * adresse de vidéo mais une REDIRECTION vers un hébergeur, et c'est cet
+ * hébergeur qui porte le flux.
+ *
+ * Le pack d'extracteurs de l'application suit ces redirections une par une.
+ * Mesuré le 2026-12-29 sur HDSS (frvideosrc -> frembed) : quatre serveurs =
+ * 4,5 s, alors que le pack en annonce jusqu'à 24. La recherche des serveurs
+ * devenait plus longue que le chargement de la fiche. On les suit donc par
+ * paquets de quatre, et on s'arrête dès qu'on a de quoi lire.
+ * ------------------------------------------------------------------------- */
+const FREM_HOTE = /(?:^|\.)frembed\.[a-z]+$/i;
+const FREM_LOT = 4;
+const FREM_MAX_RELS = 10;
+
+function hoteDe(url) {
+  const u = analyserUrl(url);
+  return (u && u.hostname) || "";
+}
+
+/* Suit une redirection et rend l'adresse finale, sans perdre le Referer de la
+ * page de lecture : l'API de Frembed refuse tout ce qui vient d'ailleurs. */
+async function fremHop(url, referer) {
+  const headers = JSON.stringify(headersFor(referer));
+  try {
+    const raw = await http.getFull(url, headers);
+    const res = JSON.parse(raw);
+    return { code: res.code || 0, finalUrl: String(res.finalUrl || ""), body: String(res.body || "") };
+  } catch (e) {
+    if (isChallenge(e)) throw e;
+    log("relais frembed injoignable : " + url + " (" + e + ")");
+    return null;
+  }
+}
+
+async function frembedLinks(url, referer) {
+  const m = /\/embed\/(movie|serie)\/(\d+)/i.exec(String(url || ""));
+  if (!m) return [];
+  const genre = m[1].toLowerCase();
+  const id = m[2];
+  const base = (/^https?:\/\/[^/]+/i.exec(String(url)) || ["", "https://frembed.blog"])[0];
+  const pageReferer = base + (genre === "serie" ? "/series?id=" + id : "/films?id=" + id);
+  let chemin = "/api/films?id=" + id + "&idType=tmdb";
+  if (genre === "serie") {
+    const sa = (/[?&]sa=(\d+)/.exec(url) || [])[1] || "1";
+    const epi = (/[?&]epi=(\d+)/.exec(url) || [])[1] || "1";
+    chemin = "/api/series?id=" + id + "&sa=" + sa + "&epi=" + epi + "&idType=tmdb";
+  }
+  let meta = null;
+  try {
+    const body = await fetchPage(base + chemin, pageReferer);
+    meta = JSON.parse(body);
+  } catch (e) {
+    if (isChallenge(e)) throw e;
+    return [];
+  }
+  if (!meta || meta.error) return [];
+
+  const rels = [];
+  for (let i = 1; i <= 8; i++) {
+    for (const suffixe of ["", "vostfr", "vo"]) {
+      const v = meta["link" + i + suffixe];
+      if (v) rels.push(String(v));
+    }
+  }
+  if (Array.isArray(meta.links)) {
+    for (const it of meta.links.slice(0, 24)) {
+      if (it && typeof it.url === "string" && it.url) rels.push(it.url);
+    }
+  }
+  const vus = new Set();
+  const cibles = [];
+  for (const rel of rels) {
+    const cible = absUrl(rel, base);
+    if (!cible || vus.has(cible)) continue;
+    vus.add(cible);
+    cibles.push(cible);
+    if (cibles.length >= FREM_MAX_RELS) break;
+  }
+  if (!cibles.length) return [];
+
+  const out = [];
+  const dejaVu = new Set();
+  for (let i = 0; i < cibles.length; i += FREM_LOT) {
+    const lot = cibles.slice(i, i + FREM_LOT);
+    const resultats = await Promise.all(lot.map(async function (cible) {
+      const hop = await fremHop(cible, pageReferer);
+      if (!hop || !/^https?:\/\//i.test(hop.finalUrl)) return [];
+      const hote = hoteDe(hop.finalUrl);
+      if (!hote || FREM_HOTE.test(hote)) return [];   // pas de redirection : rien à lire
+      try {
+        return await resolveEmbedDeep(hop.finalUrl, pageReferer, 1);
+      } catch (e) {
+        if (isChallenge(e)) throw e;
+        return [];
+      }
+    }));
+    for (const liens of resultats) {
+      for (const link of liens || []) {
+        if (link && link.url && !dejaVu.has(link.url)) {
+          dejaVu.add(link.url);
+          out.push(link);
+        }
+      }
+    }
+    if (out.length >= 4) break;   // assez de serveurs pour lire et choisir
+  }
+  if (out.length) log("frembed : " + out.length + " flux sur " + cibles.length + " relais");
+  return out;
+}
+
 async function resolveEmbedDeep(embed, pageUrl, depth) {
   const out = [];
   if (isNoiseUrl(embed)) return out;
+
+  // Frembed : chaine dediee, par paquets (voir frembedLinks). Le pack la traite
+  // relais par relais, ce qui coutait plusieurs secondes par fiche française.
+  if (FREM_HOTE.test(hoteDe(embed))) {
+    const frem = await frembedLinks(embed, pageUrl);
+    if (frem.length) return frem;
+  }
 
   // Une adresse qui *est* déjà le fichier vidéo n'est pas un lecteur : inutile
   // d'aller la télécharger pour y chercher un flux (Porn300 :
@@ -4253,6 +4397,11 @@ async function hianimeLinks(pageUrl) {
   return liens;
 }
 
+/* Combien de lecteurs on résout en même temps, et combien de flux suffisent
+ * pour arrêter d'en chercher. */
+const LECTEURS_PAR_LOT = 4;
+const LIENS_AVANT_ARRET = 3;
+
 async function loadLinksRaw(payloadJson) {
   let req = {};
   try {
@@ -4312,27 +4461,47 @@ async function loadLinksRaw(payloadJson) {
   // Lecteurs fournis par la page (bloc JSON) : on les confie au pack.
   if (info && Array.isArray(info.players) && info.players.length > 0) {
     const lang = info.lang && /^(VF|VOSTFR|EN|VO)$/i.test(info.lang) ? String(info.lang).toUpperCase() : null;
+    /* Les lecteurs d'une même page étaient résolus L'UN APRÈS L'AUTRE : cinq
+     * lecteurs d'anime-sama, à ~1,5 s pièce, faisaient 7,5 s d'attente avant
+     * le premier flux. On les résout par paquets de quatre, et on ne résout
+     * qu'une fois une adresse qui revient deux fois (SendVid était résolu
+     * deux fois sur la même fiche). */
+    const aResoudre = [];
+    const urlsVues = new Set();
     for (const entree of info.players.slice(0, 8)) {
       const playerUrl = typeof entree === "string" ? entree : (entree && entree.url);
-      const langueLecteur = typeof entree === "object" && entree
-        ? String(entree.lang || "").toUpperCase() || null
-        : null;
       if (!playerUrl) continue;
-      let links = [];
-      try {
-        links = await resolveEmbedDeep(playerUrl, pageUrl, 0);
-      } catch (e) {
-        if (isChallenge(e)) throw e;
-        log("lecteur en échec " + playerUrl + " : " + e);
+      const cle = String(playerUrl).replace(/#.*$/, "");
+      if (urlsVues.has(cle)) continue;
+      urlsVues.add(cle);
+      aResoudre.push({
+        url: playerUrl,
+        langue: typeof entree === "object" && entree ? String(entree.lang || "").toUpperCase() || null : null,
+      });
+    }
+    for (let debut = 0; debut < aResoudre.length; debut += LECTEURS_PAR_LOT) {
+      const lot = aResoudre.slice(debut, debut + LECTEURS_PAR_LOT);
+      const resultats = await Promise.all(lot.map(async function (lecteur) {
+        try {
+          return { langue: lecteur.langue, links: await resolveEmbedDeep(lecteur.url, pageUrl, 0) };
+        } catch (e) {
+          if (isChallenge(e)) throw e;
+          log("lecteur en échec " + lecteur.url + " : " + e);
+          return { langue: lecteur.langue, links: [] };
+        }
+      }));
+      for (const resultat of resultats) {
+        for (const link of resultat.links || []) {
+          if (!link || !link.url || seenAll.has(link.url)) continue;
+          seenAll.add(link.url);
+          // Langue du lecteur d'abord : c'est la piste du site, pas une déduction.
+          collected.push(Object.assign({}, link, {
+            audioLang: resultat.langue || (lang || link.audioLang || null),
+          }));
+        }
       }
-      for (const link of links || []) {
-        if (!link || !link.url || seenAll.has(link.url)) continue;
-        seenAll.add(link.url);
-        // Langue du lecteur d'abord : c'est la piste du site, pas une déduction.
-        collected.push(Object.assign({}, link, {
-          audioLang: langueLecteur || (lang || link.audioLang || null),
-        }));
-      }
+      // De quoi lire et choisir : inutile d'attendre les lecteurs suivants.
+      if (collected.length >= LIENS_AVANT_ARRET) break;
     }
     if (collected.length > 0) return collected;
   }
