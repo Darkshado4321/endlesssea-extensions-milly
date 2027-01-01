@@ -4308,3 +4308,71 @@ Canal reconstruit avec le pack v19 : `index.json` **130 entrées, 0 anomalie**,
 `extensions-milly-v165-tout.zip` (7,6 Mo), `a-faire-v165.zip`,
 `SHA256SUMS-v165.txt`. Barème inchangé : **OK 129 / PARTIEL 247 / CASSÉ 69 /
 BLOQUÉ 38**.
+
+## Passe BN — plusieurs contenus par source, et les serveurs qui n'étaient pas listés
+
+La source d'erreur restante était méthodologique : une extension jugée sur **une**
+fiche et **un** épisode. Un film de 90 minutes, une série à cinq saisons et un
+animé de 863 épisodes ne passent pas par le même chemin — ni la même charge
+utile.
+
+Nouveau harnais `tools/essai_multi.js` : il parcourt **toutes** les rubriques,
+prend des cartes différentes dans chacune, charge la fiche, puis joue jusqu'à
+trois payloads (premier, dernier, milieu). Chaque lien est ensuite revérifié
+comme le fait l'application. Résultat sur les 37 sources non adultes du canal :
+**35 vérifiées**, 2 « cassées » dont une fausse alerte (voir plus bas).
+
+| variantes couvertes | nombre |
+|---|---:|
+| fiches essayées | 103 |
+| films / one-shots (aucun épisode) | 1 |
+| fiches courtes (1 à 3 épisodes) | 74 |
+| fiches longues (> 50 épisodes) | 4 |
+| fiches multi-saisons | 5 |
+| plus long : `animegg` | **863 épisodes** |
+
+### La fausse alerte `effedupmovies`
+
+Le premier passage l'a rendue « cassée : aucune rubrique ». Le site est derrière
+Cloudflare et passe par le pont `getRendered` ; le **serveur de rendu local**
+(`tools/render_server.py`, port 8791) tournait encore mais son navigateur était
+mort (`TargetClosedError`). Redémarré : 12 cartes, flux vérifié. Reprise ciblée
+sur `coflix`, `effedupmovies`, `rarefilmm`, `cpasmieux`, `xmoviesforyou`, `tubi`
+— **6/6 vérifiées**, `tubi` jusqu'à 48 épisodes. Leçon : un harnais qui tombe
+n'est pas une source qui meurt.
+
+### Les serveurs non listés : 24 hôtes, zéro extracteur à ajouter tel quel
+
+`tools/sonde_hotes.js` a sondé chacun des 24 hôtes que le pack ne reconnaît pas
+(détail complet dans `audit/serveurs-non-listes.md`) :
+
+| classe | hôtes | suite |
+|---|---|---|
+| sites morts (code 0, aucune réponse) | `vudeo.io`, `vudeo.net`, `vudeo.co`, `vudeo.ws`, `upvid.co`, `ninjastream.to`, `sbfull.com`, `sbspeed.com`, `sbthe.com`, `openload.co`, `streamango.com` | rien à construire |
+| régies publicitaires | `a.adtng.com`, `creative.whitetrafsa.com`, `engine.sadbaguette.com`, `fapgoat.com` | à ignorer, jamais à résoudre |
+| plateforme « Byse » | `trakx.lol` (33), `bysezejataos.com` (6) | ingénierie inverse du bundle (308 ko) |
+| Abyssplayer | `player.abyssplayer.com` (10) | déchiffrement du blob `datas` |
+| Cloudflare / anti-intégration | `kokoflix.lol`, `tryembed.site`, `playmogo.com`, `my3cloud.com` | WebView seulement |
+| pages de garde | `brittanytotalunder.com`, `ashleyhardat.com` | rien : ce ne sont pas des lecteurs |
+
+Tentative faite et **annulée** : ajouter `my3cloud.com` et `playmogo.com` à
+l'extracteur DoodStream, `brittanytotalunder.com` à Voe. Mesure : **0 lien** dans
+les trois cas (Cloudflare, page de garde, embed restreint à son domaine). Le pack
+a été restauré à l'identique (`35f2cec7…`, 101 911 o) — un domaine ajouté sans
+preuve peut faire servir la mauvaise vidéo, et le pack a déjà connu ce défaut.
+
+Point de méthode : ces hôtes ne coûtent **aucun temps** aujourd'hui. Le pack ne
+les reconnaissant pas, `extractors.resolve` rend `[]` immédiatement. Les mettre en
+liste noire n'apporterait rien — c'est l'erreur de diagnostic tentante.
+
+### Serveurs « oubliés » : vérifiés, aucun
+
+`tools/serveurs_oublies.js` relit la page de l'épisode et résout **tous** ses
+lecteurs, y compris ceux que `loadLinks` ne rend pas : sur `hdss` et `frembed`,
+les seuls lecteurs en plus sont le **même** embed Frembed répété. Le plafond
+« arrêt à trois flux » n'a donc rien coupé sur ces deux sources.
+
+Le canal reste en **v165** : cette passe n'a touché aucun script d'extension. Elle
+ajoute des outils (`sandbox.js`, `essai_multi.js`, `bilan_multi.py`,
+`sonde_hotes.js`, `ajoute_hotes.py`, `serveurs_oublies.js`) et deux dossiers de
+mesure.
