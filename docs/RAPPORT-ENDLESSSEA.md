@@ -4655,3 +4655,52 @@ aujourd'hui.
   mort) : ce n'est pas un problème de serveur mais de catalogue.
 - `streamtape.com` répond encore du HTML sur ses liens directs : extracteur à
   revoir quand le site ne renverra plus sa page de pub.
+
+## BT — Application 2.0.41 : « Aucun serveur trouvé » dit enfin pourquoi
+
+La réparation de MovieBox (passe BR) a mis au jour un défaut **de l'app**, pas
+d'un site : quand une extension échouait, la fiche affichait « Aucun serveur
+trouvé pour cet épisode » et l'exception réelle partait dans un journal
+invisible. Un défaut de script ressemblait donc exactement à une panne de
+réseau, et « Relancer la recherche » ne relançait rien de neuf.
+
+### Ce qui a changé
+
+| Endroit | Changement |
+|---|---|
+| `DetailsState.linksErrorByEpisode` | la raison d'échec est gardée **par épisode** (le message global, lui, était écrasé par le premier épisode suivant) |
+| `DetailsLinkFailure.kt` | trois fonctions : lire la raison, la mémoriser/oublier, la journaliser ; plus `jsonStr`/`formatBytes` sortis du ViewModel |
+| `DetailsViewModel.loadLinks` / `reloadLinks` | raison posée quand rien ne sort ; « Relancer la recherche » jette l'instance en mémoire (`registry.invalidate`) et remet à zéro le disjoncteur « 3 échecs = 120 s » |
+| `DetailsScreen` | l'écran reçoit la raison de l'épisode avant le message global |
+| `DetailsDownloadHelper.writeOfflineMetadata` | `details.json` + pochette sortis du ViewModel (il dépassait la limite de 2 500 lignes que vérifie la CI) |
+
+### La ligne de versions était cassée — réparée
+
+La 2.0.40 publiée la veille (refonte de l'accueil, résolution des serveurs plus
+transparente, 32 commits) venait d'une branche `feature/home-hero-variants`
+**jamais fusionnée** : `main` était resté sur la 2.0.39. Publier pardessus
+aurait fait perdre ces 32 commits à l'utilisateur. La 2.0.41 **fusionne les
+deux** (deux conflits, résolus à la main) et devient la ligne officielle.
+
+### Mesures
+
+| Contrôle | Résultat |
+|---|---|
+| Android CI (compilation + tests unitaires) | **succès** sur `80c96a2` |
+| Android instrumented | **succès** |
+| Release (APK sur le tag `v2.0.41`) | **succès**, `endless-sea-2.0.41.apk` — 15,6 Mo |
+| arbre distant vs arbre local (4 fichiers témoins) | identiques |
+
+Ce qui s'affiche désormais à la place du silence :
+
+```
+erreur de script : cleanDisplayTitle is not defined
+[Relancer la recherche]
+```
+
+### Note d'outillage
+
+`work/api_push.py` publie par l'API (le `git push` HTTPS est refusé sur ce
+dépôt). Il compare maintenant l'arbre local à **`main` distant**, et non au
+parent local : deux publications partielles ont été rattrapées comme ça avant
+la release. Le tag a été supprimé et reposé une fois l'arbre complet vérifié.
