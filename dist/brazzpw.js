@@ -2097,6 +2097,31 @@ function urlFluxPropre(url) {
   return s;
 }
 
+/* Deux adresses qui ne diffèrent QUE par leur signature désignent le même
+ * fichier. Mesuré sur Anime-Sama / SendVid : le site sert le même MP4 deux fois
+ * avec `validfrom`/`validto`/`hash` décalés d'une seconde, et l'application
+ * affichait deux serveurs identiques. On garde donc les paramètres qui portent
+ * un sens (qualité, piste, langue) et on écarte ceux qui ne font qu'autoriser.
+ */
+const PARAMS_AUTORISATION = /^(?:t|ts|token|tok|sig|sig2|signature|hash|h|exp|expire|expires|e|s|sp|st|auth|apikey|api_key|key|policy|signature|key-pair-id|validfrom|validto|hdnts|hdntl|hdnea|asn|srv|i|p|ref|rnd|rand|_|cb)$/i;
+
+function cleMedia(url) {
+  const u = analyserUrl(url);
+  if (!u) return String(url || "");
+  const gardes = [];
+  const requete = String(u.search || "").replace(/^\?/, "");
+  if (requete) {
+    for (const morceau of requete.split("&")) {
+      if (!morceau) continue;
+      const nom = morceau.split("=")[0];
+      if (PARAMS_AUTORISATION.test(decodeURIComponent(nom))) continue;
+      gardes.push(morceau);
+    }
+  }
+  gardes.sort();
+  return (u.host || "") + (u.pathname || "") + (gardes.length ? "?" + gardes.join("&") : "");
+}
+
 function nettoyerLiens(links) {
   const out = [];
   const seen = new Set();
@@ -2107,8 +2132,9 @@ function nettoyerLiens(links) {
       log("URL de flux rejetée (difforme) : " + String(link.url).slice(0, 120));
       continue;
     }
-    if (seen.has(propre)) continue;
-    seen.add(propre);
+    const cle = cleMedia(propre);
+    if (seen.has(cle)) continue;
+    seen.add(cle);
     const base = propre === link.url ? link : Object.assign({}, link, { url: propre });
     // Étiquetage de langue au dernier moment, quand le serveur ou l'URL dit
     // quelque chose. Une langue déjà posée (VFQ, VOSTFR…) n'est pas touchée.
@@ -2684,6 +2710,14 @@ function hexBytes(str) {
 // la course à la promesse utile (mesuré sur Anime-Sama : `Promise.race` avec une
 // échéance instantanée rend 0 lien). Sans minuterie, l'échéance n'existe pas :
 // la promesse reste en attente et c'est le résultat réel qui gagne.
+/* À N'UTILISER QU'AVEC PRUDENCE. Dans l'application il n'y a pas de vrai
+ * minuteur : le `setTimeout` fourni par le moteur plus haut est une attente
+ * coopérative bornée à 400 tours de micro-tâches, qui se termine en quelques
+ * millisecondes quel que soit le délai demandé. Une course `Promise.race`
+ * contre `echeance(6000)` coupe donc TOUT au bout de quelques ms : c'est ce
+ * qui a fait mesurer 0 flux sur Anime-Sama en bac à sable strict alors que la
+ * même source rendait 2 flux avec de vrais minuteurs. Ne s'en servir que pour
+ * rendre la main à l'utilisateur, jamais pour attendre un réseau. */
 function echeance(ms, valeur) {
   if (typeof setTimeout !== "function") return new Promise(function () {});
   return new Promise(function (r) {
@@ -3747,54 +3781,93 @@ async function asPost(url, payload, referer, csrf, cookie) {
   return await http.post(url, JSON.stringify(payload), headers);
 }
 
-async function asVidmolyCodes(pageUrl, body, ep, lecteurs, lang, csrf, cookie) {
-  const path = ((/^https?:\/\/[^/]+(\/[^?#]*)/.exec(pageUrl) || [])[1] || "").replace(/\/+$/, "");
-  if (!path) return [];
-  const signUrl = AS_BASE + "/api/player/sign" + path.replace(/^\/catalogue/, "");
-  // Les lecteurs sont indépendants : les interroger en série coûtait
-  // 4 × (POST sign + 3 GET) ≈ 6 s pour un épisode. En parallèle, la même
-  // lecture tient dans le temps du plus lent.
-  // Échéance par lecteur : un lecteur muet ne doit pas retenir l'épisode.
-  // Mesuré le 30/12 : 9,5 s sur un épisode de One Piece alors que deux sources
-  // étaient déjà signées — c'est un des quatre lecteurs qui traînait.
-  const withDeadline = function (promise, ms) {
-    return Promise.race([
-      promise,
-      echeance(ms, ""),
-    ]);
+/* Lecteurs qu'on sait nommer depuis une page `embed`, quand le site les
+ * masque derrière son propre relais. Liste BORNÉE : un hôte absent d'ici ne
+ * produit aucun lecteur — on préfère zéro lien à une devinette. */
+const AS_HOTES = [
+  "vidmoly", "sendvid", "sibnet", "voe.sx", "voe.sx", "voe", "lulustream",
+  "luluvdo", "vidsrc", "streamtape", "dood", "filemoon", "uqload", "ok.ru",
+  "vk.com", "vk.video", "my.mail.ru", "mail.ru", "ansembed", "smoothpre",
+  "vidzy", "morencius", "wishonly", "embedorigin", "lecteurvideo", "emmmmbed",
+  "playmogo", "framestream", "cdnly", "flyfile", "oneupload", "vudeo",
+];
+
+function asLecteurNom(url) {
+  const h = ((/^https?:\/\/([^/]+)/i.exec(String(url || "")) || [])[1] || "").toLowerCase();
+  if (!h) return "";
+  if (/vidmoly/.test(h)) return "Vidmoly";
+  if (/sendvid/.test(h)) return "SendVid";
+  if (/sibnet/.test(h)) return "Sibnet";
+  if (/voe/.test(h)) return "Voe";
+  if (/lulu/.test(h)) return "LuluStream";
+  if (/vk\.(com|video)|vk-portal/.test(h)) return "VK Video";
+  if (/ok\.ru/.test(h)) return "OkRu";
+  if (/mail\.ru/.test(h)) return "MailRu";
+  return h.replace(/^www\./, "").split(".")[0];
+}
+
+/* Les lecteurs d'une page `embed` d'Anime-Sama.
+ *
+ * Relevé le 31/12 sur une saison réelle — les cinq lecteurs du site ne sont PAS
+ * le même hébergeur, et le code ne connaissait que Vidmoly (`cv=`) :
+ *   lecteur 1 → Vidmoly  (cv=<code>)                    → flux HLS lu
+ *   lecteur 2 → VK Video (embed en JS, aucun src)       → illisible en HTTP
+ *   lecteur 3 → relais publicitaire (page de 128 ko)    → illisible en HTTP
+ *   lecteur 4 → réponse de 38 octets (vide)             → rien
+ *   lecteur 5 → SendVid  (sendvid.com/embed/<id>)       → flux lu
+ * Le lecteur 5 n'était même pas DEMANDÉ : la boucle s'arrêtait à 4.
+ */
+function asCiblesDans(body, base) {
+  const out = [];
+  const vu = new Set();
+  const push = function (url, serveur) {
+    if (!url) return;
+    const plein = /^https?:\/\//i.test(url) ? url : base + (url.charAt(0) === "/" ? "" : "/") + url;
+    if (vu.has(plein)) return;
+    if (!AS_HOTES.some(function (h) { return plein.toLowerCase().indexOf(h) >= 0; })) return;
+    vu.add(plein);
+    out.push({ url: plein, serveur: serveur || asLecteurNom(plein) });
   };
-  const perLecteur = await Promise.all(
-    lecteurs.map(function (lecteur) {
-      const run = (async function () {
-      try {
-        const raw = await asPost(signUrl, { ep: ep, lecteur: lecteur }, pageUrl, csrf, cookie);
-        let j = null;
-        try { j = JSON.parse(raw); } catch (e) {}
-        if (!j || !j.url) {
-          log("signature refusée (lecteur " + lecteur + ") : " + String(raw).slice(0, 90));
-          return "";
-        }
-        const playerUrl = AS_BASE + j.url;
-        const pbody = await asGet(playerUrl, pageUrl, cookie);
-        const fb = /data-fallback-url="([^"]+)"/.exec(pbody || "");
-        if (!fb) return "";
-        const fbody = await asGet(AS_BASE + fb[1].replace(/&amp;/g, "&"), playerUrl, cookie);
-        const code = /cv=([A-Za-z0-9]{8,})/.exec(fbody || "") || /embed-([A-Za-z0-9]{8,})\.html/.exec(fbody || "");
-        return code ? code[1] : "";
-      } catch (e) {
-        log("lecteur " + lecteur + " (ep " + ep + ") : " + e);
-        return "";
-      }
-      })();
-      return withDeadline(run, 4500);
-    })
-  );
-  const codes = [];
-  for (const code of perLecteur) {
-    if (code && codes.indexOf(code) < 0) codes.push(code);
+  const texte = String(body || "");
+  // 1) Vidmoly : le code `cv=` est la seule identité du lecteur.
+  const cv = /[?&"']cv=([A-Za-z0-9]{8,})/.exec(texte) || /\bcv=([A-Za-z0-9]{8,})/.exec(texte);
+  if (cv) push("https://vidmoly.biz/embed-" + cv[1] + ".html", "Vidmoly");
+  // 2) SendVid : adresse d'embed explicite.
+  const sv = /sendvid\.com\/embed\/([A-Za-z0-9]+)/i.exec(texte);
+  if (sv) push("https://sendvid.com/embed/" + sv[1], "SendVid");
+  // 3) Sibnet : identifiant dans le chemin ou la requête.
+  const sib = /(?:video\.sibnet\.ru\/|sibnet\.ru\/shell\.php\?videoid=)([A-Za-z0-9]{6,})/i.exec(texte);
+  if (sib) push("https://video.sibnet.ru/shell.php?videoid=" + sib[1], "Sibnet");
+  // 4) Tout autre lecteur reconnu, en iframe ou dans un attribut data-*.
+  const re = /(?:src|data-src|data-url|data-embed|href)\s*=\s*["']((?:https?:)?\/\/[^"'\s]{8,300})["']/gi;
+  let m;
+  while ((m = re.exec(texte)) !== null) {
+    const u = m[1];
+    if (/\.(?:js|css|png|jpe?g|gif|svg|woff2?)(?:\?|$)/i.test(u)) continue;
+    if (!/\/(?:embed|e\/|v\/|video|player|shell\.php)/i.test(u)) continue;
+    push(u, "");
+    if (out.length > 8) break;
   }
-  log("anime-sama : " + codes.length + " source(s) Vidmoly pour l'épisode " + ep + " (" + lang + ")");
-  return codes;
+  return out;
+}
+
+/* Signature d'un lecteur : POST /api/player/sign → page /player/... signée,
+ * dont `data-fallback-url` mène à la page `embed`. On rapporte la PAGE, pas un
+ * hébergeur supposé. */
+async function asPageLecteur(signUrl, ep, lecteur, pageUrl, csrf, cookie) {
+  const raw = await asPost(signUrl, { ep: ep, lecteur: lecteur }, pageUrl, csrf, cookie);
+  let j = null;
+  try { j = JSON.parse(raw); } catch (e) {}
+  if (!j || !j.url) {
+    log("signature refusée (lecteur " + lecteur + ") : " + String(raw).slice(0, 90));
+    return [];
+  }
+  const playerUrl = AS_BASE + j.url;
+  const pbody = await asGet(playerUrl, pageUrl, cookie);
+  const fb = /data-fallback-url="([^"]+)"/.exec(pbody || "");
+  if (!fb) return [];
+  const fbody = await asGet(AS_BASE + fb[1].replace(/&amp;/g, "&"), playerUrl, cookie);
+  return asCiblesDans(fbody || "", AS_BASE);
 }
 
 async function animesamaFluxLinks(pageUrl, body, info) {
@@ -3803,8 +3876,10 @@ async function animesamaFluxLinks(pageUrl, body, info) {
   let lecteurs = (info && Array.isArray(info.lecteurs) ? info.lecteurs : []).filter(function (n) {
     return n > 0 && n <= 12;
   });
-  if (lecteurs.length === 0) lecteurs = [1, 2, 3, 4];
-  lecteurs = lecteurs.slice(0, 4);
+  if (lecteurs.length === 0) lecteurs = [1, 2, 3, 4, 5];
+  // On ne s'arrête plus à 4 : le site en déclare 5 sur la saison mesurée, et le
+  // cinquième (SendVid) rend un flux que personne ne demandait.
+  lecteurs = lecteurs.slice(0, 12);
 
   // La signature est liee a la session : sans le PHPSESSID rendu par la page
   // de saison, /api/player/sign repond 419 « csrf » meme avec le bon jeton.
@@ -3828,29 +3903,64 @@ async function animesamaFluxLinks(pageUrl, body, info) {
     log("anime-sama : jeton csrf absent de la page de saison");
     return [];
   }
-  const codes = await asVidmolyCodes(pageUrl, sessionBody, ep, lecteurs, lang, csrfM[1], cookie);
-  // Les codes Vidmoly sont indépendants : les résoudre en série ajoutait un
-  // aller-retour par source (mesuré : 7,9 s sur l'épisode 901 pour 2 sources).
-  const resolved = await Promise.all(
-    codes.map(async function (code) {
+  const signUrl = AS_BASE + "/api/player/sign" +
+    (((/^https?:\/\/[^/]+(\/[^?#]*)/.exec(pageUrl) || [])[1] || "")).replace(/\/+$/, "").replace(/^\/catalogue/, "");
+  // Chaque lecteur est indépendant : on les interroge en parallèle. Un lecteur
+  // muet ne doit pas retenir l'épisode (mesuré : 9,5 s sur One Piece quand un
+  // seul traînait), d'où l'échéance par lecteur.
+  /* PAS d'échéance à minuterie ici. Mesuré le 31/12 : dans le bac à sable
+   * STRICT (celui qui reproduit l'application, sans `setTimeout`), le moteur
+   * installe son attente coopérative à base de micro-tâches ; `echeance(6000)`
+   * se résolvait donc au bout de quelques millisecondes et coupait les cinq
+   * lecteurs avant qu'aucune réponse n'arrive. Résultat : 0 flux mesuré en
+   * strict, 2 flux en bac à sable « avec minuteurs » — autrement dit un faux
+   * négatif dans l'application. On attend les lecteurs, tout simplement, et on
+   * borne le nombre de lecteurs interrogés. */
+  const parLecteur = await Promise.all(
+    lecteurs.slice(0, 6).map(async function (lecteur) {
       try {
-        return await resolveEmbedDeep("https://vidmoly.biz/embed-" + code + ".html", pageUrl, 0);
+        const cibles = await asPageLecteur(signUrl, ep, lecteur, pageUrl, csrfM[1], cookie);
+        for (const cible of cibles || []) {
+          log("anime-sama : lecteur " + lecteur + " = " + cible.serveur);
+        }
+        return cibles || [];
       } catch (e) {
-        log("vidmoly " + code + " : " + e);
+        log("lecteur " + lecteur + " (ep " + ep + ") : " + e);
         return [];
       }
     })
   );
-  const out = [];
-  const seen = new Set();
-  for (const links of resolved) {
-    for (const link of links || []) {
-      if (!link || !link.url || seen.has(link.url)) continue;
-      seen.add(link.url);
-      out.push(Object.assign({}, link, { audioLang: lang }));
+  const cibles = [];
+  const vues = new Set();
+  for (const lot of parLecteur) {
+    for (const cible of lot) {
+      if (!cible || !cible.url || vues.has(cible.url)) continue;
+      vues.add(cible.url);
+      cibles.push(cible);
     }
   }
-  return out;
+  // Chaque lecteur reconnu est résolu par le pack : c'est lui qui prouve le
+  // flux. Ce qu'il ne sait pas ouvrir reste compté comme lecteur vu, pas comme
+  // flux.
+  const resolved = await Promise.all(
+    cibles.map(async function (cible) {
+      try {
+        const liens = await resolveEmbedDeep(cible.url, pageUrl, 0);
+        return (liens || []).map(function (l) {
+          return Object.assign({}, l, { server: cible.serveur || l.server });
+        });
+      } catch (e) {
+        log("lecteur " + cible.serveur + " : " + e);
+        return [];
+      }
+    })
+  );
+  log("anime-sama : " + cibles.length + " lecteur(s) distinct(s) pour l'épisode " + ep +
+      " (" + lang + ")" + (cibles.length ? " — " + cibles.map(function (c) { return c.serveur; }).join(", ") : ""));
+  const plats = [].concat.apply([], resolved).map(function (l) {
+    return Object.assign({}, l, { audioLang: lang });
+  });
+  return nettoyerLiens(plats);
 }
 
 /* ------------------------------------------------------------------ */

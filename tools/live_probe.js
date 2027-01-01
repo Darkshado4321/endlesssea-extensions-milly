@@ -618,6 +618,17 @@ async function probe(file) {
     if (nom === "URL") sandbox.URL = URL;
     else if (nom === "URLSearchParams") sandbox.URLSearchParams = URLSearchParams;
     else if (nom === "setTimeout") { sandbox.setTimeout = setTimeout; sandbox.clearTimeout = clearTimeout; }
+    /* `--inject timers` : l'horloge livrée par l'application 2.0.35, et RIEN de
+     * plus (pas d'`URL`, pas de `Buffer`, pas de `TextDecoder`). C'est le bac à
+     * sable fidèle à l'appareil depuis la 2.0.35 : `__host.sleep` y donne un
+     * vrai délai, donc `setTimeout` existe réellement. Mesurer sans horloge
+     * (bac à sable strict) est plus dur que l'application et fabrique des faux
+     * négatifs. */
+    else if (nom === "timers") {
+      sandbox.setTimeout = setTimeout;
+      sandbox.clearTimeout = clearTimeout;
+      if (typeof queueMicrotask === "function") sandbox.queueMicrotask = queueMicrotask;
+    }
     else if (nom === "TextEncoder") sandbox.TextEncoder = TextEncoder;
     else if (nom === "TextDecoder") sandbox.TextDecoder = TextDecoder;
     else if (nom === "Buffer") sandbox.Buffer = Buffer;

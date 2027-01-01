@@ -1,6 +1,6 @@
 # Deux canaux : ce qui marche, ce qui ne marche pas encore
 
-Mesure du **2026-12-31** — 481 sources sondées en direct.
+Mesure du **2027-01-01** — 481 sources sondées en direct.
 
 Jusqu'ici les 481 sources arrivaient dans une seule liste : celles dont un
 flux venait d'être lu comme celles qui ne rendent qu'un catalogue vide.
@@ -9,13 +9,13 @@ La publication est donc coupée en deux, sur un critère unique et vérifiable :
 
 | Canal | Adresse à coller dans l'application | Entrées |
 |---|---|---|
-| **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 141 |
-| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 340 |
+| **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 146 |
+| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 335 |
 
 Le pack d'extracteurs (`dev.endlesssea.milly.pack.extractors.milly`) est publié
 en plus, toujours dans le canal vérifié : ce n'est pas un catalogue, il n'est
 jamais sondé, mais la plupart des hébergeurs ne se résolvent que par lui.
-`index.json` compte donc **142 entrées**, `en-travaux/index.json` **340**.
+`index.json` compte donc **147 entrées**, `en-travaux/index.json` **335**.
 Les deux vivent dans le **même dépôt** et le même `dist/` : c'est la liste
 d'entrées qui change, pas les fichiers. Une source peut donc passer de l'un à
 l'autre sans que rien d'autre ne bouge, et un abonné au canal vérifié ne se
@@ -23,19 +23,19 @@ retrouve jamais avec une source en chantier dans son catalogue.
 
 ## Ce que contient chaque canal
 
-### Canal vérifié — 141 sources
+### Canal vérifié — 146 sources
 
 Un flux a été **lu** (URL de flux ou d'iframe récupérée, langue identifiée)
 lors de la dernière sonde. C'est le seul critère d'entrée. Liste complète :
 [CANAL-VERIFIE.md](CANAL-VERIFIE.md).
 
-### Canal en travaux — 340 sources
+### Canal en travaux — 335 sources
 
 | Verdict mesuré | Nombre | Signification |
 |---|---|---|
-| PARTIEL | 234 | catalogue/recherche/fiche OK, flux non obtenu |
-| CASSÉ | 67 | le site ne rend rien d'exploitable |
-| BLOQUÉ | 39 | fermé à la mesure : challenge anti-bot, zone géo, lecteur en JS impossible à suivre |
+| PARTIEL | 229 | catalogue/recherche/fiche OK, flux non obtenu |
+| CASSÉ | 68 | le site ne rend rien d'exploitable |
+| BLOQUÉ | 38 | fermé à la mesure : challenge anti-bot, zone géo, lecteur en JS impossible à suivre |
 
 Rien n'y est présenté comme fonctionnel : une source du canal en travaux peut
 afficher des cartes et ne rien lire. Liste complète avec la raison mesurée :

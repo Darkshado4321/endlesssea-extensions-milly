@@ -1,6 +1,6 @@
 # Canal vérifié — sources dont un flux a été lu
 
-Mesure du **2026-12-31**. 141 sources. Un flux (URL de flux ou d'iframe,
+Mesure du **2027-01-01**. 146 sources. Un flux (URL de flux ou d'iframe,
 langue identifiée) a été récupéré en direct pour chacune.
 
 Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json`
@@ -10,14 +10,16 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Aagmaal | EN | MOVIE | 1 |
 | AdultTube | EN | MOVIE | 1 |
 | Al4a | EN | MOVIE | 2 |
-| Anime-Sama | FR | ANIME | 1 |
+| Anime-Sama | FR | ANIME | 2 |
 | AnimeGG | EN | ANIME | 2 |
 | BadTv | EN | MOVIE | 1 |
 | BangBros | EN | MOVIE | 2 |
 | Beeg | EN | MOVIE | 1 |
 | BigPorn | EN | MOVIE | 2 |
 | BlogDePelis | EN | MOVIE | 1 |
+| Coflix | FR | MOVIE | 2 |
 | CornHub | EN | MOVIE | 1 |
+| CpasMieux | FR | MOVIE, SERIES, ANIME | 1 |
 | Cumlouder | EN | MOVIE | 1 |
 | DaftSex | EN | MOVIE | 2 |
 | Desihub | EN | MOVIE | 2 |
@@ -37,6 +39,8 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Freeporno | EN | MOVIE | 1 |
 | FreeUsePorn | EN | MOVIE | 2 |
 | FreeVideo | EN | MOVIE | 2 |
+| Frembed | FR | MOVIE, SERIES | 1 |
+| French-Stream | FR | MOVIE, SERIES, ANIME | 1 |
 | FullPorner | EN | MOVIE | 2 |
 | Fulltube | EN | MOVIE | 2 |
 | FXPrnHD | EN | MOVIE | 2 |
@@ -44,6 +48,7 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | GFsVids | EN | MOVIE | 1 |
 | HD-EasyPorn | EN | MOVIE | 2 |
 | HD21 | EN | MOVIE | 2 |
+| HDSS (French-Stream) | FR | MOVIE, SERIES | 1 |
 | HeavyR | EN | MOVIE | 1 |
 | Hellporno | EN | MOVIE | 2 |
 | Hentai VostFR | FR | ANIME | 1 |
@@ -111,7 +116,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | RedTube | EN | MOVIE | 2 |
 | Rule34video | EN | MOVIE | 2 |
 | Samehadaku | EN | ANIME | 1 |
-| SerieStreaming | FR | MOVIE | 2 |
 | SexHD | EN | MOVIE | 1 |
 | SexTube | EN | MOVIE | 1 |
 | SexU | EN | MOVIE | 1 |
@@ -132,6 +136,7 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | VideoPorn | EN | MOVIE | 1 |
 | Vlxx | EN | MOVIE | 1 |
 | VoirAnime | EN | ANIME | 1 |
+| VostFree | FR | ANIME, MOVIE, SERIES | 1 |
 | WatchPorn | EN | MOVIE | 2 |
 | XChina | EN | MOVIE | 1 |
 | XHamster | EN | MOVIE | 2 |

@@ -1,7 +1,7 @@
 # Rapport d'intégration — canal Milly
 
-Bundle source : 482 extensions, index v158.
-Canaux produits : index vérifié v159 (142 entrées) et en-travaux (339 entrées).
+Bundle source : 482 extensions, index v159.
+Canaux produits : index vérifié v160 (147 entrées) et en-travaux (334 entrées).
 
 ## Séparation marche / ne marche pas
 
@@ -24,7 +24,7 @@ Listes nominatives : `docs/CANAL-VERIFIE.md`, `docs/CANAL-EN-TRAVAUX.md`.
 | 5 | `versionName` figée à `0.1.0` sans mécanisme de mise à jour. | `index.version` incrémenté, `channel` et `verifiedAt` ajoutés. |
 | 6 | Aucune validation automatique dans le bundle. | `tools/validate_milly.py` + workflow CI. |
 | 7 | Aucune mesure de fonctionnement réel. | `tools/live_probe.js`, sonde réseau du parcours complet, résultats dans `docs/verification-live.json`. |
-| 8 | 211 sources pointaient vers des routes inventées (`/catalogue`, `/movies` → 404) : catalogue vide. | `tools/discover_categories.js` découvre les rubriques réelles depuis la page d'accueil et ne retient que celles qui rendent un catalogue ; seules les découvertes qui améliorent la mesure sont conservées. |
+| 8 | 0 sources pointaient vers des routes inventées (`/catalogue`, `/movies` → 404) : catalogue vide. | `tools/discover_categories.js` découvre les rubriques réelles depuis la page d'accueil et ne retient que celles qui rendent un catalogue ; seules les découvertes qui améliorent la mesure sont conservées. |
 
 ## Points qui restent ouverts
 
@@ -46,3 +46,14 @@ node tools/live_probe.js --dir dist --concurrency 14 --json docs/verification-li
 ```
 
 Base raw utilisée : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main`
+
+## Mesure après corrections
+
+| Verdict | Extensions |
+|---|---:|
+| OK | 146 |
+| PARTIEL | 229 |
+| BLOQUÉ | 38 |
+| CASSÉ | 67 |
+
+Détail par extension : `docs/ETAT-DES-SOURCES.md`.

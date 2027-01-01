@@ -3897,3 +3897,93 @@ et non 141.
   vérifié** → canal en travaux. Prochaine étape : faire passer `movixApiLinks()`
   par un extracteur qui lit vraiment les 23 lecteurs.
 - `animoflix` : parseur JSON à réparer, mais site derrière Turnstile.
+
+## Passe BG — canal v160 : le français d'abord, les serveurs ensuite
+
+Trois demandes, traitées dans cet ordre.
+
+### 1. « Les extensions qui marchent n'ont pas assez de serveurs » — Anime-Sama
+
+Mesuré sur une saison réelle (`/catalogue/tis-time-for-torture-princess/saison1/vostfr`) :
+le site déclare **cinq lecteurs**, et n'en servait **qu'un**.
+
+| Lecteur | Hébergeur réel | Ce que faisait le code |
+|---:|---|---|
+| 1 | Vidmoly | lu (code `cv=`) |
+| 2 | VK Video (embed JS, aucun `src`) | ignoré |
+| 3 | relais publicitaire (page de 128 ko) | ignoré |
+| 4 | réponse de 38 octets, vide | ignoré |
+| 5 | **SendVid** (`sendvid.com/embed/<id>`) | **jamais demandé** : la boucle s'arrêtait à 4 |
+
+Deux défauts, tous les deux de notre côté :
+
+1. **plafond de 4** lecteurs alors que le site en publie 5 → le 5ᵉ n'était même
+   pas interrogé ;
+2. **un seul hébergeur reconnu** (`cv=` de Vidmoly). Chaque page `embed` est
+   maintenant identifiée par son hôte (Vidmoly, SendVid, Sibnet, Voe, Lulu,
+   VK Video, OkRu, MailRu…) avant d'être confiée au pack, qui seul décide s'il
+   y a un flux.
+
+Résultat mesuré : **1 serveur → 2 serveurs vérifiés** (Vidmoly `Q1440` +
+SendVid, tous deux en VOSTFR). Les lecteurs 2 et 3 restent non lisibles en HTTP
+(JS) : ils sont comptés comme lecteurs vus, jamais comme flux.
+
+Au passage, un défaut d'affichage corrigé : SendVid sert le **même** fichier
+sous plusieurs débits, avec `validfrom`/`validto`/`hash` décalés d'une seconde.
+L'application affichait deux fois le même serveur. Une règle unique
+(`cleMedia`) considère désormais que deux adresses qui ne diffèrent que par
+leur signature désignent le même fichier.
+
+### 2. Le faux négatif qui cachait des sources : l'horloge
+
+La sonde tournait dans un bac à sable **sans horloge** — plus dur que
+l'application depuis la 2.0.35, qui fournit `__host.sleep` donc un vrai
+`setTimeout`. Une extension qui attend 300 ms avant de relire une page était
+donc déclarée morte alors qu'elle fonctionne sur l'appareil.
+
+Mode fidèle ajouté : `--inject timers` (horloge réelle, **et rien de plus** :
+ni `URL`, ni `Buffer`, ni `TextDecoder`, que l'application n'a toujours pas).
+
+Deuxième conséquence, plus grave, trouvée en même temps : le moteur installait
+son attente coopérative à base de micro-tâches, si bien qu'une course
+`Promise.race([travail, echeance(6000)])` se résolvait **en quelques
+millisecondes** au lieu de 6 s. C'est ce qui faisait mesurer 0 flux sur
+Anime-Sama dans un bac à sable strict alors que la même source rendait 2 flux
+avec de vrais minuteurs. L'échéance a été retirée du chemin Anime-Sama et
+documentée comme piège à ne pas réutiliser pour attendre un réseau.
+
+### 3. Français d'abord — barème
+
+Les 30 sources françaises ont été re-mesurées avec l'horloge de la 2.0.35.
+
+| Source | Avant | Après |
+|---|---|---|
+| `animesama` | 1 serveur | **2 serveurs vérifiés** |
+| `hdss` | PARTIEL (0 flux) | **OK** (1 flux, Uqload VF) |
+| `vostfree` | PARTIEL | **OK** |
+| `cpasmieux` | CASSÉ | **OK** |
+| `frembed` | PARTIEL | **OK** |
+| `frenchstream` | PARTIEL | **OK** |
+| `coflix` | PARTIEL | **OK** (2 flux) |
+| `seriestreaming` | OK | **CASSÉ** — l'accueil ne rend plus de carte, deux mesures |
+
+**Sources françaises avec un flux vérifié : 6 → 10.** Barème général :
+**OK 146 / PARTIEL 231 / CASSÉ 68 / BLOQUÉ 38** (v159 : 141/237/67/38).
+
+### 4. Deux sources lentes, pas cassées
+
+`movix` (43 cartes, 23 lecteurs trouvés par l'API) et `voirfilm` (20 cartes)
+dépassent le plafond de la sonde **avec** l'horloge réelle : leur catalogue
+passe par un rendu de page **par rubrique** (11 rubriques pour Movix). Leur
+verdict mesuré est conservé et ils passent en tête de la file de travail :
+un seul rendu de la page d'accueil doit suffire à en déduire toutes les
+rubriques.
+
+### 5. La file de travail
+
+`docs/PLAN-FR.md` liste les 30 sources françaises une par une avec leur
+blocage mesuré (site sans lecteur, compte requis, domaine devenu un site de
+séances, JS), puis les gros catalogues. Wiflix est un cas à part : `wiflix.al`
+est aujourd'hui un site de **séances** (aucun lecteur), l'ancien Wiflix a changé
+de nom et ses miroirs sont des copies — l'adresse reste à retrouver, ce n'est
+pas une correction de code.
