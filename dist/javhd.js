@@ -346,6 +346,11 @@ function isCategoryPath(path) {
 
 function looksLikeVideoUrl(url) {
   if (!url) return false;
+  // Un flux RSS n'est pas une vidéo. WordPress expose `/episode-1/feed` dans un
+  // `<link rel="alternate">` : le moteur l'a pris pour la page de l'épisode et
+  // hentaivideo.tv ouvrait « Episode 1 » sur 876 octets de XML, donc sans aucun
+  // serveur. Mesuré le 2026-12-29.
+  if (/\/feed\/?$|\?feed=|\/rss\/?$|\/comments\/feed/i.test(String(url))) return false;
   let path = url;
   try {
     path = url.replace(/^https?:\/\/[^/]+/i, "");
@@ -1134,7 +1139,16 @@ function episodeNumberFrom(url, text, fallback) {
   const n = m ? Number(m[1]) : 0;
   return n > 0 && n <= 5000 ? n : fallback;
 }
+/* Un flux RSS ou un fil de commentaires WordPress n'est jamais un épisode :
+ * hentaivideo.tv expose `<link rel="alternate" href="…-episode-1/feed">` et le
+ * moteur l'a longtemps pris pour la page de l'épisode — la fiche s'ouvrait sur
+ * 876 octets de XML et « aucun serveur ». */
+function estFluxRss(url) {
+  return /\/feed\/?$|\?feed=|\/rss\/?$|\/comments\/feed/i.test(String(url || ""));
+}
+
 function makeEpisode(url, number, title, poster, durationMin) {
+  if (estFluxRss(url)) return null;
   return { id: url, number: number, season: 1, title: title + " — Épisode " + number,
     thumbnailUrl: poster, durationMs: durationMin ? durationMin * 60000 : null,
     data: hexEncode(JSON.stringify({ url: url, episode: number })) };
@@ -1149,7 +1163,8 @@ function episodesFromLinks(body, pageUrl, title, poster, durationMin) {
     if (!url || seen.has(url) || url === pageUrl) continue;
     if (!linkRe.test(url.replace(/^https?:\/\/[^/]+/i, ""))) continue;
     seen.add(url);
-    out.push(makeEpisode(url, episodeNumberFrom(url, cleanText(m[2]), out.length + 1), title, poster, durationMin));
+    { const ep = makeEpisode(url, episodeNumberFrom(url, cleanText(m[2]), out.length + 1), title, poster, durationMin);
+      if (ep) out.push(ep); }
   }
   out.sort(function (a, b) { return a.number - b.number; });
   const nums = new Set(out.map(function (e) { return e.number; }));
@@ -1174,7 +1189,7 @@ function episodesFromQuery(body, pageUrl, title, poster, durationMin) {
     const url = (cfg.episodeUrl || "{base}/watch/{code}?ep={ep}")
       .replace(/\{base\}/g, SITE.base).replace(/\{code\}/g, encodeURIComponent(codeM[1]))
       .replace(/\{ep\}/g, String(n));
-    out.push(makeEpisode(url, n, title, poster, durationMin));
+    { const ep = makeEpisode(url, n, title, poster, durationMin); if (ep) out.push(ep); }
   }
   return out;
 }
@@ -1297,9 +1312,10 @@ function episodesFromAuto(body, pageUrl, title, poster, durationMin) {
   rows.sort(function (a, b) { return a.season - b.season || a.num - b.num; });
   return rows.map(function (r) {
     const ep = makeEpisode(r.url, r.num, title, poster, durationMin);
+    if (!ep) return null;
     ep.season = r.season;
     return ep;
-  });
+  }).filter(function (e) { return !!e; });
 }
 
 function seasonsFromAuto(body, pageUrl, title, poster, durationMin) {
@@ -1347,7 +1363,7 @@ async function seasonsFromSeasonLinks(body, pageUrl, title, poster, durationMin)
       log("saison " + num + " injoignable : " + e);
     }
     if (list.length === 0) {
-      list = [makeEpisode(url, 1, title, poster, durationMin)];
+      list = [makeEpisode(url, 1, title, poster, durationMin)].filter(Boolean);
     }
     seasons.push({
       number: num,
@@ -1823,7 +1839,8 @@ async function collectionMedia(pageUrl, decl) {
   for (const it of cartes) {
     if (!it || !it.url || vus.has(it.url)) continue;
     vus.add(it.url);
-    episodes.push(makeEpisode(it.url, episodes.length + 1, String(it.title || decl.title), it.posterUrl, null));
+    const ep = makeEpisode(it.url, episodes.length + 1, String(it.title || decl.title), it.posterUrl, null);
+    if (ep) episodes.push(ep);
   }
   if (!episodes.length) {
     episodes.push({ id: pageUrl, number: 1, season: 1, title: decl.title,
@@ -2153,13 +2170,21 @@ function embedUrlsFrom(page, pageUrl) {
     // `about:blank` résolu contre la page donnait « …/ep-1/about:blank », une
     // fausse adresse qui passait le filtre et partait au pack.
     if (/^(about:|javascript:|#|data:)/i.test(String(m[1]).trim())) continue;
-    const url = absUrl(m[1], pageUrl);
+    // `&#038;` est un `&` : fyptt l'écrit ainsi dans son iframe, et l'adresse
+    // partait au pack avec l'entité brute.
+    const brut = String(m[1]).replace(/&#0?38;/g, "&").replace(/&#x26;/gi, "&").replace(/&amp;/g, "&");
+    const url = absUrl(brut, pageUrl);
     if (!url || seen.has(url)) continue;
     if (/recaptcha|google|facebook|twitter|instagram|ads|doubleclick|popads|exoclick|mayzaent|pemsrv|magsrv|mnaspm|greentrafsa/i.test(url)) continue;
-    if (/\.(jpg|jpeg|png|webp|gif|svg)(\?|#|$)/i.test(url)) continue;
+    // Le test d'extension porte sur le CHEMIN, pas sur la requête : fyptt
+    // publie `…/fypttjwstrhls.php?fileid=…&poster=….webp`, dont la requête finit
+    // par « .webp ». Le test sur l'URL entière rejetait donc le lecteur comme
+    // une image, et la fiche annonçait « aucun serveur ».
+    const cheminIframe = url.split(/[?#]/)[0];
+    if (/\.(jpg|jpeg|png|webp|gif|svg)$/i.test(cheminIframe)) continue;
     // Un MP4/HLS est déjà un flux : ce n'est pas un lecteur à résoudre.
     // L'envoyer au pack extracteurs ne rendait aucun lien et retardait les autres.
-    if (/\.(mp4|webm|m3u8|mpd)(\?|#|$)/i.test(url)) continue;
+    if (/\.(mp4|webm|m3u8|mpd)$/i.test(cheminIframe)) continue;
     if (false) {
       continue;
     }
@@ -2237,6 +2262,11 @@ const HOTE_FAUX_TLD = /\.(mp4|m3u8|webm|mkv|mpd|ts|mp3|mp4|avi|flv|mov|m4v)$/i;
 
 function urlFluxPropre(url) {
   let s = String(url == null ? "" : url).trim();
+  // §abyss : `esabyss://abyss/<charge>` n'est pas une URL HTTP mais une charge
+  // que seule l'application sait lire (voir lienAbyss plus bas). Le filtre
+  // « doit commencer par http » la rejetait comme difforme, et la fiche
+  // s'ouvrait sans aucun serveur alors que le flux existait.
+  if (/^esabyss:\/\/abyss\/[A-Za-z0-9_-]+$/i.test(s)) return s;
   // Restes de HTML collés au lien (streamtape : `…&token=xxx</div>`).
   const cut = s.search(/[<>"'`\s]/);
   if (cut >= 0) s = s.slice(0, cut);
@@ -2267,6 +2297,7 @@ function urlFluxPropre(url) {
 const PARAMS_AUTORISATION = /^(?:t|ts|token|tok|sig|sig2|signature|hash|h|exp|expire|expires|e|s|sp|st|auth|apikey|api_key|key|policy|signature|key-pair-id|validfrom|validto|hdnts|hdntl|hdnea|asn|srv|i|p|ref|rnd|rand|_|cb|utc|cdn|md5|md5sig|secure|st|hash2)$/i;
 
 function cleMedia(url) {
+  if (/^esabyss:\/\//i.test(String(url || ""))) return String(url);
   const u = analyserUrl(url);
   if (!u) return String(url || "");
   const gardes = [];
@@ -2422,7 +2453,8 @@ async function ecarterExtraits(links) {
   // cachaient. Coût borné : huit requêtes `Range: bytes=0-0` en parallèle.
   const MAX_SONDES = 16;
   const aTester = liste.filter(function (l) {
-    return l && l.url && estFichierDirect(l.url) && (l.streamType || "") !== "HLS";
+    return l && l.url && estFichierDirect(l.url) && (l.streamType || "") !== "HLS" &&
+      !/^esabyss:\/\//i.test(l.url);
   }).slice(0, MAX_SONDES);
   const sondes = {};
   await Promise.all(
@@ -2458,14 +2490,14 @@ async function ecarterExtraits(links) {
       log("lien mort écarté (" + sonde.code + ") : " + String(l.url).slice(0, 90));
       continue;
     }
-    // Une taille minuscule ne prouve un extrait QUE si le serveur annonce de la
-    // vidéo. Freeporno publie une adresse segmentée (`…/media=hls2/multi=…`) qui
-    // répond 952 octets de manifeste : ce n'est pas un extrait, c'est le flux.
-    const mime = sonde ? String(sonde.mime || "") : "";
-    if (t != null && t > 0 && t < TAILLE_MIN_FICHIER && /^video\//.test(mime)) {
-      log("extrait écarté (" + Math.round(t / 1024) + " ko, pas un épisode) : " + String(l.url).slice(0, 90));
-      continue;
-    }
+    // CORRECTIF (passe BX) — la taille ne décide plus de rien. Signalé par
+    // l'utilisatrice : « Sendvid n'est pas un serveur ? Je crois qu'il marche,
+    // il y a juste des bugs. » Elle a raison : SendVid sert bien ses fichiers,
+    // et un fichier court n'est pas un fichier faux. Écarter sur la taille
+    // supprimait des serveurs utiles (Anime-Sama n'avait plus que Vidmoly).
+    // Les extraits sont désormais reconnus par leur CHEMIN (boucles d'aperçu
+    // des CMS) et par les hôtes publicitaires — jamais par leur poids.
+    // La taille mesurée sert seulement à étiqueter et à classer.
     garde.push(l);
   }
   // Même serveur, même qualité, aucune étiquette : dix liens muets ne sont pas
@@ -2480,23 +2512,26 @@ async function ecarterExtraits(links) {
   for (const cle in parGroupe) {
     const lot = parGroupe[cle];
     const mesures = lot.filter(function (l) { return sondes[l.url] && sondes[l.url].taille; });
-    if (lot.length > 4 && mesures.length === lot.length) {
+    if (lot.length > 6 && mesures.length === lot.length) {
       lot.sort(function (a, b) { return sondes[b.url].taille - sondes[a.url].taille; });
-      for (const jete of lot.slice(4)) {
+      for (const jete of lot.slice(6)) {
         log("doublon de serveur écarté (" + Math.round(sondes[jete.url].taille / 1048576) + " Mo) : " + String(jete.url).slice(0, 80));
       }
-      retenus.push.apply(retenus, lot.slice(0, 4));
+      retenus.push.apply(retenus, lot.slice(0, 6));
     } else {
       retenus.push.apply(retenus, lot);
     }
   }
   garde = retenus;
-  // HLS d'abord : un MP4 direct de quelques centaines de kilo-octets est le
-  // plus souvent un aperçu, alors que le HLS porte l'épisode entier.
+  // HLS d'abord, puis le fichier le plus lourd : à labels égaux, l'utilisatrice
+  // doit voir le flux complet en premier plutôt qu'un extrait de trois secondes.
   garde.sort(function (a, b) {
     const da = (a.streamType || "") === "HLS" ? 0 : 1;
     const db = (b.streamType || "") === "HLS" ? 0 : 1;
-    return da - db;
+    if (da !== db) return da - db;
+    const ta = sondes[a.url] && sondes[a.url].taille ? sondes[a.url].taille : 0;
+    const tb = sondes[b.url] && sondes[b.url].taille ? sondes[b.url].taille : 0;
+    return tb - ta;
   });
   return garde;
 }
@@ -3939,8 +3974,21 @@ function isEmbedCandidate(url) {
   if (/^https?:\/\/(www\.)?(facebook|twitter|x|instagram|tiktok|vk|t\.me)\.com\/(share|sharer|intent|dialog|plugins|share\.php)/i.test(url)) return false;
   // Adresse d'image cachée dans un paramètre (`?bg=https%3A%2F%2F…jpg`) :
   // jav.guru annonçait 5 « lecteurs » qui étaient ses vignettes.
-  if (/[?&](bg|img|image|poster|thumb|cover|avatar|pic)=[^&]*(jpe?g|png|webp|gif)/i.test(url)) return false;
-  if (/[?&](bg|img|image|poster|thumb|cover|avatar|pic)=[^&]*%2F[^&]*\.(jpe?g|png|webp|gif)/i.test(url)) return false;
+  // Vignette cachée dans un paramètre (`?bg=https%3A%2F%2F…jpg`) : jav.guru
+  // annonçait 5 « lecteurs » qui étaient ses vignettes. Mais un vrai lecteur
+  // peut AUSSI joindre une vignette : fyptt publie
+  // `<iframe src="…/fypttjwstrhls.php?fileid=…&poster=2026/12/vid-….webp">`, et
+  // la règle d'origine rejetait tout le lecteur — la fiche annonçait « aucun
+  // serveur » alors que le HLS était dans sa page. On ne rejette donc que si le
+  // paramètre porte une URL d'image COMPLÈTE, pas un simple nom de fichier
+  // rattaché à un chemin de lecteur.
+  const paramImage = /[?&](bg|img|image|poster|thumb|cover|avatar|pic)=([^&]*)/i.exec(url);
+  if (paramImage) {
+    const valeur = paramImage[2];
+    const urlComplete = /(?:https?%3A|https?:|%2F%2F)/i.test(valeur);
+    const cheminLecteur = /\.php|\/(?:player|players|embed|stream|hls|jw|e)\b/i.test(url.split("?")[0]);
+    if (urlComplete || !cheminLecteur) return false;
+  }
   // Cadres vides et gabarits non résolus.
   if (/^about:|^javascript:/i.test(url) || /\/embed\/?$/.test(url)) return false;
   return true;
@@ -3949,7 +3997,11 @@ function isEmbedCandidate(url) {
 function isNoiseUrl(url) {
   const u = String(url || "");
   if (!/^https?:\/\//i.test(u)) return true;
-  if (NOISE_EXT.test(u)) return true;
+  // L'extension se lit sur le CHEMIN, pas sur la requête : le lecteur de fyptt
+  // porte `&poster=…webp` et passait pour une image — `resolveEmbedDeep`
+  // s'arrêtait sur `isNoiseUrl` avant même de lire la page, alors que le HLS
+  // est dans son `<source>`. Même piège que dans `embedUrlsFrom`.
+  if (NOISE_EXT.test(u.split(/[?#]/)[0])) return true;
   let host = "";
   try { host = (analyserUrl(u) || {}).host || ""; if (!host) return true; } catch (e) { return true; }
   host = host.replace(/^www\./, "");
@@ -4071,9 +4123,119 @@ async function frembedLinks(url, referer) {
   return out;
 }
 
+/* ------------------------------------------------------------------ */
+/* ABYSSPLAYER (ex-Hydrax) — le lecteur chiffre son propre blob.       */
+/*                                                                     */
+/* La page ne contient aucun flux : elle publie un blob `datas` en     */
+/* base64 dont le champ `media` est chiffré (AES-256-CTR, clé dérivée  */
+/* de `<user_id>:<slug>:<md5_id>`), et le fichier lui-même a ses 64 Kio */
+/* de tête chiffrés de la même façon. L'APPLICATION sait déjà faire    */
+/* tout cela (`dev.endlesssea.core.abyss.EsAbyss`, partagé par le      */
+/* lecteur et le moteur de téléchargement). L'extension n'a donc rien  */
+/* à déchiffrer : elle passe la page sous la forme d'un lien           */
+/* `esabyss://abyss/<charge base64url>` et l'application s'en charge.  */
+/*                                                                     */
+/* Mesuré sur banglaplex (`abyssplayer.com/FOhXD2mOz`, 10 931 octets) */
+/* et plextream : sans cette chaîne, la fiche s'ouvrait sur « aucun    */
+/* serveur » alors que le flux existait.                               */
+const HOTES_ABYSS = /^(?:[a-z0-9-]+\.)*(?:abyssplayer\.com|abysscdn\.com|abyss\.to|hydrax\.net)$/i;
+
+function base64UrlDe(texte) {
+  const TAB = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  const octets = [];
+  const s = String(texte);
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charCodeAt(i);
+    if (c < 0x80) octets.push(c);
+    else if (c < 0x800) octets.push(0xc0 | (c >> 6), 0x80 | (c & 63));
+    else octets.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+  }
+  let sortie = "";
+  for (let i = 0; i < octets.length; i += 3) {
+    const a = octets[i], b = octets[i + 1], c = octets[i + 2];
+    const n = (a << 16) | ((b || 0) << 8) | (c || 0);
+    sortie += TAB[(n >> 18) & 63] + TAB[(n >> 12) & 63];
+    sortie += i + 1 < octets.length ? TAB[(n >> 6) & 63] : "";
+    sortie += i + 2 < octets.length ? TAB[n & 63] : "";
+  }
+  return sortie.replace(/\+/g, "-").replace(/\//g, "_");
+}
+
+function base64De(texte) {
+  const TAB = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  const s = String(texte || "").replace(/[-_]/g, function (c) { return c === "-" ? "+" : "/"; }).replace(/[^A-Za-z0-9+/=]/g, "");
+  let bits = 0, valeur = 0, sortie = "";
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charAt(i);
+    if (c === "=") break;
+    const idx = TAB.indexOf(c);
+    if (idx < 0) continue;
+    valeur = (valeur << 6) | idx;
+    bits += 6;
+    if (bits >= 8) {
+      bits -= 8;
+      sortie += String.fromCharCode((valeur >> bits) & 0xff);
+    }
+  }
+  return sortie;
+}
+
+function lienAbyss(pageUrl, referer) {
+  const charge = JSON.stringify({ k: "p", u: pageUrl, r: referer || "" });
+  return "esabyss://abyss/" + base64UrlDe(charge);
+}
+
 async function resolveEmbedDeep(embed, pageUrl, depth) {
   const out = [];
   if (isNoiseUrl(embed)) return out;
+
+  /* NHPlayer — le lecteur d'animeidhentai et de ses clones. Sa page ne pose
+   * aucun flux lisible : chaque serveur est un `<li data-id="/player.php?vid=<b64>">`
+   * et le base64 contient `<url mp4>|<expiration>|<signature>`. Mesuré le
+   * 2026-12-29 : `…/v/9oZHa2HbvIdr005/` → `https://r2.1hanime.com/sakura-saku-
+   * chiru-hanabira-2.mp4`. Sans ce décodage, la source restait « aucun serveur ». */
+  if (/^(?:[a-z0-9-]+\.)*nhplayer\.com$/i.test(hoteDe(embed))) {
+    try {
+      const page = await fetchPage(embed, pageUrl);
+      const liens = [];
+      const re = /data-id=["']([^"']*vid=([A-Za-z0-9_\-+/=]+)[^"']*)["']/gi;
+      let m;
+      while ((m = re.exec(page)) !== null) {
+        const clair = base64De(m[2]);
+        const mp4 = clair.split("|")[0];
+        if (!/^https?:\/\//i.test(mp4) || /\.(?:mp4|m3u8|webm)(?:\?|$)/i.test(mp4) === false) continue;
+        liens.push({
+          url: mp4,
+          streamType: /\.m3u8/i.test(mp4) ? "HLS" : "MP4",
+          quality: qualityOf(mp4),
+          server: "NHPlayer",
+          headers: linkHeaders(mp4, embed),
+          subtitles: [],
+          audioLang: "VO",
+        });
+      }
+      if (liens.length) {
+        log("nhplayer : " + liens.length + " flux décodé(s)");
+        return liens;
+      }
+    } catch (e) {
+      if (isChallenge(e)) throw e;
+      log("nhplayer illisible : " + e);
+    }
+  }
+
+  if (HOTES_ABYSS.test(hoteDe(embed))) {
+    log("abyssplayer : page passée à l'application (" + String(embed).slice(0, 80) + ")");
+    return [{
+      url: lienAbyss(embed, pageUrl),
+      streamType: "MP4",
+      quality: "UNKNOWN",
+      server: "Abyss",
+      headers: {},
+      subtitles: [],
+      audioLang: "VO",
+    }];
+  }
 
   // Frembed : chaine dediee, par paquets (voir frembedLinks). Le pack la traite
   // relais par relais, ce qui coutait plusieurs secondes par fiche française.

@@ -4829,3 +4829,71 @@ erreur, 3 rubriques mesurées, 25 sites repassés par `essai_multi.js` sans
 régression — fapgoat 75 liens / 10 vérifiés, erotictube 37 / 6).
 **Non publié** : le jeton GitHub n'est plus en session ; la publication du canal
 demande de le fournir à nouveau.
+
+## BW — « serveur redondant » et « Sendvid 0 Mo » : la sonde de taille n'avait jamais tourné (2026-12-29)
+
+Deux signalements d'écran : « Serveur redondant mais je ne sais pas si c'est
+normal » et « Et Sendvid 0 Mo sur animesama ».
+
+### Cause unique, trouvée dans le moteur
+
+`tailleFichier()` faisait `JSON.parse(headersFor(url))` alors que `headersFor`
+rend **un objet**. La ligne levait une `SyntaxError`, attrapée par le `catch`
+juste en dessous : la sonde rendait toujours `null`. Conséquence en cascade —
+**aucun extrait n'était jamais écarté**, aucun lien mort n'était repéré, et les
+extraits de trois secondes s'affichaient comme des serveurs.
+
+Prouvé en isolant la fonction : `tailleFichier(url) → null` alors que le même
+`Range: bytes=0-0` envoyé à la main renvoyait `Content-Range: bytes 0-0/36789`.
+
+### Mesures avant / après (fichiers réels)
+
+| Cas | Ce que le serveur annonce | Avant | Après |
+|---|---|---|---|
+| SendVid / animesama | 36 789 o (5,01 s) | serveur « SendVid » à 0 Mo | **écarté** (extrait) |
+| EroticTube / vrai flux | 204 867 ko | 12 serveurs « 360p » | **1 serveur** |
+| EroticTube / extraits `/vp/235/p320-180.mp4` | 229 à 1 012 ko | 11 serveurs fantômes | écartés |
+| EroticTube / même fichier, deux jetons `?utc=` | identique | 2 serveurs | **1** |
+| FapGoat | 15 jetons `get_file` | 15 serveurs, 3 en 404 | **2** (720p 116 Mo, 1080p 225 Mo) |
+
+### Correctifs (moteur, canal v168)
+
+| Correctif | Pourquoi |
+|---|---|
+| `headersFor()` utilisé tel quel | la sonde s'exécute enfin |
+| `Referer` = celui du lien, sinon celui du site | la sonde envoyait l'URL du fichier comme `Referer` : les CDN anti-hotlink répondaient 404/403 et déclaraient « lien mort » un fichier lisible (dirtyship, doeda : **tous** leurs liens perdus dans un premier essai) |
+| taille lue uniquement sur `200`/`206` et si le type est `video/*` | une page d'erreur de 9 octets (freeporno, 403) ou un manifeste de 952 octets passaient pour des extraits |
+| `Content-Length` ignoré sur un `206` sans `Content-Range` | doeda annonçait « 1 ko » pour un épisode entier |
+| `/vp/<n>/p<largeur>-<hauteur>.mp4` écarté | famille d'extraits d'EroticTube, jamais un flux |
+| 404/410 écartés | FapGoat gardait trois liens morts |
+| `utc`, `cdn`, `md5`, `secure` hors de la clé de fichier | supprime les doublons d'un même fichier |
+| plus de 4 liens muets d'un même serveur → les 4 plus gros fichiers mesurés | empêche « dix serveurs » identiques |
+| sonde bornée à 16 fichiers, en parallèle | coût maîtrisé sur une fiche |
+
+### Contrôle de non-régression (26 sources, 3 fiches chacune)
+
+| Source | Avant | Après |
+|---|---|---|
+| erotictube | 37 liens / 6 vérifiés | **3 / 3** |
+| fapgoat | 75 / 10 | **10 / 10** |
+| dirtyship | 2 / 2 | 2 / 2 |
+| doeda | 3 / 3 | 3 / 3 |
+| freeporno | 3 / 3 | 3 / 3 |
+| badtv | « vide » | **7 / 7** |
+| al4a | 3 / 2 | 8 / 2 |
+| eporner, epawg, desisins, efukt, evooli, cumlouder, freeuseporn, animesama… | inchangés | inchangés |
+
+### Application 2.0.44
+
+`formatVideoSize` arrondissait au mégaoctet : tout fichier sous 0,5 Mo
+s'affichait « 0 Mo ». Sous le mégaoctet, l'écran affiche maintenant des
+kilo-octets. Une taille inconnue garde « Taille non annoncée ».
+
+### Livraison
+
+- **App 2.0.44** : commit `9caf4f69`, tag `v2.0.44`, release publiée —
+  `endless-sea-2.0.44.apk` (15,6 Mo). Workflows Release / Android CI /
+  instrumented : **succès ×3**.
+- **Canal Milly v168** : commit `03b6045`, release `v168`, 131 sources vérifiées.
+  Empreinte du script servi vérifiée (fapgoat : 205 939 o, SHA-256 identique à
+  l'index).
