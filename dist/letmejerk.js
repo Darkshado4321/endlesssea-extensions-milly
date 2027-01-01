@@ -628,6 +628,71 @@ function extraCategories() {
 }
 
 
+// §filtres-par-site — chaque site a sa structure. Certaines rubriques ne sont
+// pas des listes de vidéos mais des index (actrices, studios, chaînes, tags) :
+// une carte de ces index ouvre la liste des vidéos qui lui sont rattachées.
+// Rien n'est imposé : la rubrique existe seulement si le site la déclare.
+function collectionsDeclarees() {
+  return Array.isArray(SITE.collections) ? SITE.collections : [];
+}
+function collectionParCle(key) {
+  const k = String(key || "");
+  if (k.indexOf("collection:") !== 0) return null;
+  const want = k.slice("collection:".length);
+  return collectionsDeclarees().find(function (c) { return c.key === want; }) || null;
+}
+function collectionParUrl(url) {
+  const s = String(url || "");
+  const path = s.replace(/^https?:\/\/[^/]+/i, "");
+  return collectionsDeclarees().find(function (c) {
+    if (!c.itemPath) return false;
+    if (s.indexOf(String(c.url).split("?")[0]) !== 0) return false;
+    return new RegExp(c.itemPath, "i").test(path);
+  }) || null;
+}
+function collectionUrl(decl, page) {
+  const p = Math.max(1, Number(page) || 1);
+  if (p <= 1) return decl.url;
+  if (String(decl.url).indexOf("{page}") >= 0) return String(decl.url).replace("{page}", String(p));
+  if (decl.pageTemplate) return String(decl.pageTemplate).replace("{page}", String(p));
+  return decl.url;
+}
+function collectionCards(body, pageUrl, decl) {
+  const re = new RegExp(decl.itemPath, "i");
+  const out = [];
+  const seen = new Set();
+  const here = String(pageUrl).replace(/[?#].*$/, "");
+  // 2000 et non 600 : une carte d'index (vignette + nom + drapeau + compteur)
+  // dépasse 600 caractères et l'ancre était alors ignorée.
+  const anchorRe = /<a\b([^>]*)>([\s\S]{0,2000}?)<\/a>/gi;
+  let m;
+  while ((m = anchorRe.exec(String(body))) !== null) {
+    const href = absUrl(attrOf("<a " + m[1] + ">", "href"), pageUrl);
+    if (!href) continue;
+    if (!re.test(href.replace(/^https?:\/\/[^/]+/i, ""))) continue;
+    const key = href.replace(/[?#].*$/, "");
+    if (seen.has(key) || key === here) continue;
+    seen.add(key);
+    const imgTag = (m[2].match(/<img\b[^>]*>/i) || [""])[0];
+    let title = attrOf("<a " + m[1] + ">", "title") || attrOf(imgTag, "alt") || cleanText(m[2]);
+    title = cleanText(title);
+    if (!title) title = decodeURIComponent(key.split("/").filter(Boolean).pop() || "").replace(/[-_]/g, " ");
+    if (!title || title.length < 2) continue;
+    let poster = attrOf(imgTag, "data-src") || attrOf(imgTag, "data-original") || attrOf(imgTag, "src");
+    poster = poster ? absUrl(poster, pageUrl) : "";
+    if (/logo|favicon|sprite|placeholder|blank|avatar/i.test(poster)) poster = "";
+    out.push({
+      id: key,
+      title: title,
+      url: key,
+      posterUrl: poster || null,
+      type: SITE.type || "MOVIE",
+      description: decl.title,
+    });
+  }
+  return out;
+}
+
 // Playlist M3U personnelle (lien fourni par l'utilisatrice) : chaînes live.
 let _m3uCache = null;
 async function m3uEntries() {
@@ -698,6 +763,11 @@ async function categories() {
     return { key: c.key, title: c.title };
   });
   const seen = new Set(base.map(function (c) { return c.title.toLowerCase(); }));
+  for (const c of collectionsDeclarees()) {
+    if (seen.has(c.title.toLowerCase())) continue;
+    seen.add(c.title.toLowerCase());
+    base.push({ key: "collection:" + c.key, title: c.title });
+  }
   for (const c of extraCategories()) {
     if (!seen.has(c.title.toLowerCase())) base.push({ key: c.key, title: c.title });
   }
@@ -751,6 +821,20 @@ async function getMainPage(page, category) {
     );
     const items = ((data && data.gifs) || []).map(redgifsItem).filter(Boolean);
     return { items: items, page: p, hasNextPage: items.length >= 15 };
+  }
+  const index = collectionParCle(category);
+  if (index) {
+    const cUrl = collectionUrl(index, p);
+    try {
+      const body = await fetchPage(cUrl, SITE.base + "/");
+      const cartes = collectionCards(body, cUrl, index);
+      log("index " + index.title + " " + cUrl + " -> " + cartes.length + " cartes");
+      return { items: cartes, page: p, hasNextPage: cartes.length >= 8 };
+    } catch (e) {
+      if (isChallenge(e)) throw e;
+      log("index indisponible : " + e);
+      return { items: [], page: p, hasNextPage: false };
+    }
   }
   const url = categoryUrl(category, p);
   try {
@@ -1748,6 +1832,34 @@ function cleanDisplayTitle(raw, fallback) {
   return t || cleanText(fallback || "");
 }
 
+// Fiche « collection » : une actrice, un studio, une chaîne. Ses vidéos sont
+// les épisodes ; chaque épisode suit ensuite le chemin normal des liens.
+async function collectionMedia(pageUrl, decl) {
+  const body = await fetchPage(pageUrl, SITE.base + "/");
+  const cartes = parseCards(body, pageUrl);
+  const episodes = [];
+  const vus = new Set();
+  for (const it of cartes) {
+    if (!it || !it.url || vus.has(it.url)) continue;
+    vus.add(it.url);
+    episodes.push(makeEpisode(it.url, episodes.length + 1, String(it.title || decl.title), it.posterUrl, null));
+  }
+  if (!episodes.length) {
+    episodes.push({ id: pageUrl, number: 1, season: 1, title: decl.title,
+      thumbnailUrl: null, durationMs: null,
+      data: hexEncode(JSON.stringify({ url: pageUrl })) });
+  }
+  const h1 = cleanText((body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || "");
+  const titre = h1 || cleanText((body.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || "") || decl.title;
+  const premiere = episodes.find(function (e) { return e.thumbnailUrl; });
+  return {
+    id: pageUrl, url: pageUrl, title: titre, synopsis: decl.title + " · " + episodes.length + " vidéos",
+    posterUrl: premiere ? premiere.thumbnailUrl : null, bannerUrl: premiere ? premiere.thumbnailUrl : null,
+    type: SITE.type || "MOVIE", genres: [decl.title], durationMin: null,
+    seasons: [{ number: 1, name: decl.title, episodes: episodes }],
+  };
+}
+
 async function load(url) {
   const pageUrl = absUrl(url);
   if (SITE.m3uUrl) {
@@ -1766,6 +1878,8 @@ async function load(url) {
       }] }],
     };
   }
+  const indexItem = collectionParUrl(pageUrl);
+  if (indexItem) return collectionMedia(pageUrl, indexItem);
   if (SITE.api === "redgifs" && pageUrl.indexOf("/watch/") >= 0) {
     const id = pageUrl.split("/watch/")[1].split(/[/?#]/)[0].toLowerCase();
     const data = await redgifsApi("/gifs/" + encodeURIComponent(id));
@@ -2165,7 +2279,11 @@ function urlFluxPropre(url) {
  * affichait deux serveurs identiques. On garde donc les paramètres qui portent
  * un sens (qualité, piste, langue) et on écarte ceux qui ne font qu'autoriser.
  */
-const PARAMS_AUTORISATION = /^(?:t|ts|token|tok|sig|sig2|signature|hash|h|exp|expire|expires|e|s|sp|st|auth|apikey|api_key|key|policy|signature|key-pair-id|validfrom|validto|hdnts|hdntl|hdnea|asn|srv|i|p|ref|rnd|rand|_|cb)$/i;
+/* Paramètres qui ne changent QUE l'autorisation, jamais le fichier. `utc` et
+ * `cdn` ont été ajoutés après mesure : EroticTube publie le même fichier deux
+ * fois avec deux jetons `?utc=…&e=…`, ce qui affichait « deux serveurs
+ * EroticTube 360p » là où il n'y a qu'un fichier de 204 867 ko. */
+const PARAMS_AUTORISATION = /^(?:t|ts|token|tok|sig|sig2|signature|hash|h|exp|expire|expires|e|s|sp|st|auth|apikey|api_key|key|policy|signature|key-pair-id|validfrom|validto|hdnts|hdntl|hdnea|asn|srv|i|p|ref|rnd|rand|_|cb|utc|cdn|md5|md5sig|secure|st|hash2)$/i;
 
 function cleMedia(url) {
   const u = analyserUrl(url);
@@ -2224,17 +2342,35 @@ function nettoyerLiens(links) {
  */
 const TAILLE_MIN_FICHIER = 900000;
 
-async function tailleFichier(url) {
-  if (typeof http === "undefined" || typeof http.getFull !== "function") return null;
+async function sonderFichier(url, entetesLien) {
+  if (typeof http === "undefined" || typeof http.getFull !== "function") return { taille: null, code: 0 };
   try {
-    const entetes = Object.assign(JSON.parse(headersFor(url)), {
-      Range: "bytes=0-0",
-      Accept: "*/*",
-    });
+    // CORRECTIF (passe BW) — `headersFor()` rend un OBJET, pas une chaîne
+    // JSON : `JSON.parse(headersFor(url))` levait donc une SyntaxError, attrapée
+    // par le `catch` du dessous. Résultat : `tailleFichier` rendait toujours
+    // `null`, aucun extrait n'était jamais écarté, et un MP4 de 36 789 octets
+    // (SendVid sur Anime-Sama) passait pour un serveur valide — l'utilisateur
+    // lisait « 0 Mo ». La sonde n'a jamais tourné jusqu'ici : on ne parse plus.
+    // CORRECTIF (passe BW/2) — le Referer de la sonde était l'URL du fichier
+    // elle-même : les CDN protégés contre le hotlinking répondaient 404 ou 403,
+    // et la sonde déclarait « lien mort » un fichier parfaitement lisible.
+    // Mesuré sur dirtyship (`cdn11.dirtyship.net`, 404 avec Referer=soi-même)
+    // et doeda (`s1.jetplayer.net`, 403) : les deux sources perdaient TOUS
+    // leurs liens. On envoie le Referer du lien, sinon celui du site.
+    const entetes = Object.assign(
+      headersFor(SITE.base + "/"),
+      entetesLien || {},
+      { Range: "bytes=0-0", Accept: "*/*" }
+    );
     const raw = await http.getFull(url, JSON.stringify(entetes));
     let res = null;
-    try { res = JSON.parse(raw); } catch (e) { return null; }
-    if (!res || typeof res !== "object") return null;
+    try { res = JSON.parse(raw); } catch (e) { return { taille: null, code: 0 }; }
+    if (!res || typeof res !== "object") return { taille: null, code: 0 };
+    const code = Number(res.code) || 0;
+    // Seul un 200 (fichier entier) ou un 206 (tranche) porte une taille.
+    // Une page d'erreur, elle, annonce « 9 octets » : mesuré sur freeporno, où
+    // un 403 « Forbidden » faisait passer trois liens valides pour des extraits.
+    if (code !== 200 && code !== 206) return { taille: null, code: code };
     const h = res.headers || {};
     const lire = function (nom) {
       for (const cle in h) {
@@ -2242,15 +2378,25 @@ async function tailleFichier(url) {
       }
       return "";
     };
+    const mime = String(lire("content-type") || "").toLowerCase();
     const plage = /\/(\d+)\s*$/.exec(String(lire("content-range") || ""));
-    if (plage) return Number(plage[1]);
+    if (plage) return { taille: Number(plage[1]), code: code, mime: mime };
+
+    // Un 206 sans `Content-Range` ne dit RIEN de la taille du fichier :
+    // `Content-Length` ne compte alors que le morceau renvoyé. Mesuré sur
+    // doeda : « 1 ko » annoncé pour un épisode entier.
+    if (code === 206) return { taille: null, code: code, mime: mime };
 
     const longueur = Number(lire("content-length"));
-    if (longueur > 0) return longueur;
-    return null;
+    if (longueur > 0) return { taille: longueur, code: code, mime: mime };
+    return { taille: null, code: code, mime: mime };
   } catch (e) {
-    return null;
+    return { taille: null, code: 0 };
   }
+}
+
+async function tailleFichier(url) {
+  return (await sonderFichier(url)).taille;
 }
 
 function estFichierDirect(url) {
@@ -2271,6 +2417,15 @@ const HOTES_EXEMPLE = /(?:^|\.)(?:zencdn\.net|test-videos\.co\.uk|sample-videos\
  * quelques mégaoctets que l'utilisateur retrouvait après un téléchargement. */
 const CHEMIN_APERCU = /(?:^|\/)(?:tmb|thumbs?|previews?|samples?|trailers?|teasers?)(?:\/|$)|(?:[._-])(?:preview|trailer|sample|teaser)[._-]/i;
 
+/* Boucles d'aperçu nommées par leur RÉSOLUTION. Mesuré sur EroticTube : la
+ * fiche publie le vrai flux (`/02/video01/…/1769668996.mp4`, 204 867 ko) et,
+ * à côté, onze extraits `/…/vp/235/p320-180.mp4` de 229 à 1 012 ko. Ils
+ * portent tous le même libellé « 360p » que le vrai flux : l'écran des serveurs
+ * affichait donc douze fois « EroticTube 360p », dont onze extraits de trois
+ * secondes. Tous les fichiers `/vp/<n>/p<largeur>-<hauteur>.mp4` observés sont
+ * des extraits ; le vrai flux, lui, n'est jamais rangé sous `/vp/`. */
+const CHEMIN_APERCU_RESOLUTION = /\/vp\/\d+\/p\d{2,4}-\d{2,4}\.(?:mp4|webm|m4v)(?:$|\?)/i;
+
 /* CDN PUBLICITAIRES. Relevé sur jizzbunker / underhentai / xmoviesforyou : la
  * page publie `ht-cdn2.adtng.com/a7/creatives/…/1209106_video.mp4`, c'est-à-dire
  * une vidéo de publicité, pas le contenu du site — 471 à 598 ko, comptée comme
@@ -2280,19 +2435,21 @@ const HOTES_PUB = /(?:^|\.)(?:adtng\.com|exoclick\.com|exosrv\.com|trafficjunky\
 async function ecarterExtraits(links) {
   const liste = Array.isArray(links) ? links : [];
 
+  // La sonde tourne désormais TOUJOURS, sur seize fichiers au plus : la borne
+  // d'avant (`liste.length > 6`) la désactivait justement sur les fiches qui
+  // empilaient quinze liens — celles où un lien mort et onze extraits se
+  // cachaient. Coût borné : huit requêtes `Range: bytes=0-0` en parallèle.
+  const MAX_SONDES = 16;
   const aTester = liste.filter(function (l) {
     return l && l.url && estFichierDirect(l.url) && (l.streamType || "") !== "HLS";
-  });
-  const trop = liste.length > 6 || aTester.length > 4;
-  const tailles = {};
-  if (!trop) {
-    await Promise.all(
-      aTester.map(async function (l) {
-        tailles[l.url] = await tailleFichier(l.url);
-      })
-    );
-  }
-  const garde = [];
+  }).slice(0, MAX_SONDES);
+  const sondes = {};
+  await Promise.all(
+    aTester.map(async function (l) {
+      sondes[l.url] = await sonderFichier(l.url, l.headers);
+    })
+  );
+  let garde = [];
   for (const l of liste) {
     const u = analyserUrl(l && l.url);
     if (u && HOTES_EXEMPLE.test(u.hostname || "")) {
@@ -2303,17 +2460,56 @@ async function ecarterExtraits(links) {
       log("vidéo publicitaire écartée (" + u.hostname + ") : " + String(l.url).slice(0, 80));
       continue;
     }
+    if (u && CHEMIN_APERCU_RESOLUTION.test(u.pathname || "")) {
+      log("extrait écarté (boucle d'aperçu par résolution) : " + String(l.url).slice(0, 90));
+      continue;
+    }
     if (u && CHEMIN_APERCU.test(u.pathname || "")) {
       log("aperçu écarté (boucle de trois secondes, pas un épisode) : " + String(l.url).slice(0, 90));
       continue;
     }
-    const t = tailles[l.url];
-    if (t != null && t > 0 && t < TAILLE_MIN_FICHIER) {
+    const sonde = sondes[l.url];
+    const t = sonde ? sonde.taille : null;
+    // Lien mort : la fiche annonçait un fichier que le serveur ne sert plus.
+    // Mesuré sur FapGoat : trois liens `get_file` sur quinze répondaient 404 et
+    // s'affichaient pourtant comme des serveurs utilisables.
+    if (sonde && (sonde.code === 404 || sonde.code === 410)) {
+      log("lien mort écarté (" + sonde.code + ") : " + String(l.url).slice(0, 90));
+      continue;
+    }
+    // Une taille minuscule ne prouve un extrait QUE si le serveur annonce de la
+    // vidéo. Freeporno publie une adresse segmentée (`…/media=hls2/multi=…`) qui
+    // répond 952 octets de manifeste : ce n'est pas un extrait, c'est le flux.
+    const mime = sonde ? String(sonde.mime || "") : "";
+    if (t != null && t > 0 && t < TAILLE_MIN_FICHIER && /^video\//.test(mime)) {
       log("extrait écarté (" + Math.round(t / 1024) + " ko, pas un épisode) : " + String(l.url).slice(0, 90));
       continue;
     }
     garde.push(l);
   }
+  // Même serveur, même qualité, aucune étiquette : dix liens muets ne sont pas
+  // dix serveurs. On garde les quatre plus gros fichiers mesurés (les vraies
+  // définitions), le reste est du remplissage ou un doublon d'URL différent.
+  const parGroupe = {};
+  for (const l of garde) {
+    const cle = (l.server || "?") + "|" + String(l.quality || "UNKNOWN");
+    (parGroupe[cle] = parGroupe[cle] || []).push(l);
+  }
+  const retenus = [];
+  for (const cle in parGroupe) {
+    const lot = parGroupe[cle];
+    const mesures = lot.filter(function (l) { return sondes[l.url] && sondes[l.url].taille; });
+    if (lot.length > 4 && mesures.length === lot.length) {
+      lot.sort(function (a, b) { return sondes[b.url].taille - sondes[a.url].taille; });
+      for (const jete of lot.slice(4)) {
+        log("doublon de serveur écarté (" + Math.round(sondes[jete.url].taille / 1048576) + " Mo) : " + String(jete.url).slice(0, 80));
+      }
+      retenus.push.apply(retenus, lot.slice(0, 4));
+    } else {
+      retenus.push.apply(retenus, lot);
+    }
+  }
+  garde = retenus;
   // HLS d'abord : un MP4 direct de quelques centaines de kilo-octets est le
   // plus souvent un aperçu, alors que le HLS porte l'épisode entier.
   garde.sort(function (a, b) {

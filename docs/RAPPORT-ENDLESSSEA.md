@@ -4704,3 +4704,128 @@ erreur de script : cleanDisplayTitle is not defined
 dépôt). Il compare maintenant l'arbre local à **`main` distant**, et non au
 parent local : deux publications partielles ont été rattrapées comme ça avant
 la release. Le tag a été supprimé et reposé une fois l'arbre complet vérifié.
+
+## BU — « Recherche des serveurs… » sans fin, et l'accueil qui se répétait
+
+Deux captures d'écran : une feuille « Télécharger — Épisode 1156 » bloquée sur
+« Recherche des serveurs… » pour **toutes** les sources, y compris vérifiées ;
+et un accueil où « Documentaires », « Films » et « Séries » montrent les **mêmes
+seize fiches**. Deux causes distinctes.
+
+### 1. La relance fermait le moteur pendant qu'il travaillait
+
+La 2.0.41 faisait `registry.invalidate(...)` dans « Relancer la recherche ».
+`invalidate` **ferme l'instance QuickJS** de l'extension. Or la feuille de
+téléchargement appelle cette relance dès son ouverture
+(`LaunchedEffect { if (links.isEmpty()) onReload() }`), donc pendant que
+l'extraction initiale s'exécute encore dans ce moteur : fermeture et évaluation
+s'attendent mutuellement, la relance n'arrive jamais, l'écran ne bouge plus.
+
+| Correctif | Mesure / effet |
+|---|---|
+| `ExtensionRegistry.resetHealth(pkg)` | remet le disjoncteur à zéro **sans fermer** l'instance |
+| `DetailsViewModel.reloadLinks` | passe par `resetHealth` |
+| `DetailsUiState.silenceLiens` + `armeFiletLiens` | 45 s sans rien ⇒ le témoin s'éteint et **la raison s'affiche** |
+| `linksErrorByEpisode` | la raison reste attachée à l'épisode |
+
+Conséquence : soit les liens arrivent, soit l'écran dit pourquoi. Plus de témoin
+éternel, quelle que soit la cause (moteur occupé, socket muette, pont bloqué).
+
+### 2. Les rangées d'accueil doublées
+
+Les sites répondent souvent **la même page** pour `/films`, `/series` et
+`/documentaires`. Le moteur essaie ces rubriques pour toutes les sources ; quand
+elles n'existent pas, il retombait sur le catalogue d'accueil, et l'accueil
+affichait donc trois fois la même rangée sous trois titres.
+
+- `HomeViewModel.rowsFor` calcule une signature (identifiants triés) par rangée
+  et n'ajoute pas une rangée dont le contenu est déjà celui d'une autre rangée
+  de la même source.
+- Balayage de contrôle (`work/milly/tools/doublons_categories.js`) : **13 sources
+  sur 130** rendaient la même page pour deux rubriques différentes. Après
+  dédoublonnage applicatif, l'accueil n'en montre plus qu'une par contenu.
+- Les rubriques inventées sont conservées : `animegg` et quelques autres n'ont
+  pas d'autre porte d'entrée (vérifié : les supprimer les vidait complètement).
+
+### Mesures
+
+| Contrôle | Résultat |
+|---|---|
+| Android CI / instrumented / Release sur `b943b0f` (v2.0.43) | **succès** × 3 |
+| APK | `endless-sea-2.0.43.apk` — 15,6 Mo |
+| Harnais, 6 sources après correctifs moteur | 5 vérifiées / 6 (`animegg` à part) |
+
+### Reste ouvert
+
+- `animegg` ne rend plus aucune carte côté site : à reprendre source par source.
+- `streamtape.com` rend encore du HTML sur ses liens directs.
+
+## BV — Les filtres propres à chaque site : actrices, studios (2026-12-29)
+
+Demande : « les sites ont chacun leur structure, si tu peux en ajouter un peu.
+Par exemple beeg : des filtres à 2, ou les actrices ou studio. De même pour les
+autres sites, c'est différent partout. »
+
+### Ce qui a été construit
+
+Un mécanisme **déclaratif** dans le moteur : un site peut annoncer des
+*rubriques index* (actrices, studios, chaînes, tags). Rien n'est imposé — la
+rubrique n'existe que si le site la déclare dans sa configuration.
+
+```json
+"collections": [
+  { "key": "models", "title": "Actrices",
+    "url": "https://fr.anysex.com/models/",
+    "itemPath": "^/models/[a-z][a-z0-9_-]*/$",
+    "pageTemplate": "https://fr.anysex.com/models/{page}/" }
+]
+```
+
+Comportement :
+
+| Étape | Ce qui se passe |
+|---|---|
+| Rubrique d'accueil | `categories()` ajoute la rubrique déclarée (`collection:<clé>`) |
+| Ouverture | `getMainPage()` lit la page d'index et rend une carte par actrice / studio |
+| Carte ouverte | `collectionMedia()` fabrique une fiche dont les **épisodes sont les vidéos** de l'actrice |
+| Épisode | chemin normal : `loadLinks()` rend les liens, sans code spécial |
+
+Le moteur ne connaît aucun site en particulier : ajouter une structure =
+ajouter trois lignes de configuration.
+
+### Mesures sur les sites déclarés
+
+| Site | Rubrique | Cartes d'index | Épisodes d'une fiche | Liens |
+|---|---|---|---|---|
+| fapgoat | Actrices & studios | 48 | 11 | 15 |
+| anysex | Actrices | 45 | 8 | 4 |
+| anysex | Studios | 28 | 24 | 4 |
+
+Chaîne vérifiée de bout en bout (index → fiche → `loadLinks` → HTTP) sur les
+trois rubriques.
+
+### Pourquoi pas beeg pour l'instant
+
+`beeg` est écrit à la main (API `store.externulls.com`), et son index
+d'actrices n'existe pas côté API : `/tag/child?slug=index` ne rend **qu'un seul**
+tag (« AI-Generated »), et toutes les routes `beeg.com/*` renvoient la même SPA
+de 15 682 octets. Ses « actrices » sont des tags, connus seulement par leur slug :
+il faut une liste, elle n'est pas publiée. Les tags restent utilisables quand on
+connaît le slug (`/tag/videos/<slug>` répond 200), pas pour la navigation.
+
+### Sites étudiés et écartés (mesuré, pas supposé)
+
+| Site | Constat |
+|---|---|
+| perfectgirls | `/pornstars/` et `/channels/` répondent, mais les pages d'une actrice ne contiennent aucune ancre `/video/<id>/` |
+| nudevista | `/models/` ne rend pas de slug d'actrice (liens `top`, `rating`) |
+| al4a | idem |
+| erotictube | `/pornstars/` et `/channels/` → **410** |
+
+### État de livraison
+
+Code prêt dans `work/milly/dist/` (469 scripts régénérés, `node --check` : 0
+erreur, 3 rubriques mesurées, 25 sites repassés par `essai_multi.js` sans
+régression — fapgoat 75 liens / 10 vérifiés, erotictube 37 / 6).
+**Non publié** : le jeton GitHub n'est plus en session ; la publication du canal
+demande de le fournir à nouveau.

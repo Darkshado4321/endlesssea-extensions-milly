@@ -1,7 +1,7 @@
 # Rapport d'intégration — canal Milly
 
 Bundle source : 482 extensions, index v166.
-Canaux produits : index vérifié v167 (131 entrées) et en-travaux (349 entrées).
+Canaux produits : index vérifié v167 (131 entrées) et en-travaux (350 entrées).
 
 ## Séparation marche / ne marche pas
 
@@ -46,3 +46,14 @@ node tools/live_probe.js --dir dist --concurrency 14 --json docs/verification-li
 ```
 
 Base raw utilisée : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main`
+
+## Mesure après corrections
+
+| Verdict | Extensions |
+|---|---:|
+| OK | 130 |
+| PARTIEL | 244 |
+| BLOQUÉ | 38 |
+| CASSÉ | 68 |
+
+Détail par extension : `docs/ETAT-DES-SOURCES.md`.

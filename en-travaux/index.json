@@ -1,10 +1,10 @@
 {
   "name": "Milly — en travaux",
-  "description": "349 sources dont le flux n'est pas encore vérifié : catalogue seul, lecteur non implémenté, site en panne ou bloqué. Aucune n'est présentée comme fonctionnelle.",
+  "description": "350 sources dont le flux n'est pas encore vérifié : catalogue seul, lecteur non implémenté, site en panne ou bloqué. Aucune n'est présentée comme fonctionnelle.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json",
-  "version": 167,
+  "version": 168,
   "channel": "EXPERIMENTAL",
-  "verifiedAt": "2026-12-29",
+  "verifiedAt": "2027-01-01",
   "extensions": [
     {
       "id": "dev.endlesssea.milly.ext.123movies",
@@ -15,8 +15,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/123movies.js",
-      "sha256": "0cf2c9f06aae1515897f1d239facc4d9544f6bf9c96127cd084867ea553635b2",
-      "size": 195694,
+      "sha256": "38b72d83f1d26e1806cfdecc2c26b66e16bd1177f49b00aed64d86fb763f2418",
+      "size": 206111,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/123movies.png",
       "languages": [
         "en"
@@ -44,8 +44,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/18eu.js",
-      "sha256": "99cd7c24531397ea56603f2e55d4e8e3daaf65477f6b28dbc876ad79b71169df",
-      "size": 195416,
+      "sha256": "8c09865c2859a8db2ed24744bf783308d12406a85c310cea73de33dd65c05509",
+      "size": 205833,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/18eu.png",
       "languages": [
         "en"
@@ -73,8 +73,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/1movies.js",
-      "sha256": "e8543bc819b3cdabc88931c8473cd2e59d4b4b1400f219542137610746867e8f",
-      "size": 195570,
+      "sha256": "90c039eaf7531c196a2286509e8b90aa56a41fc7f4f3017012254cda38e3bfb0",
+      "size": 205987,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/1movies.png",
       "languages": [
         "en"
@@ -102,8 +102,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/1waves.js",
-      "sha256": "db8f588319451fce3e921dff921021a85a7229e9527756bc70988178937ece60",
-      "size": 195292,
+      "sha256": "755df646fb9b732f4ff6be1945ea510cd5b8aa0f7705fd7ca1ecdc0ff25c39b6",
+      "size": 205709,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/1waves.png",
       "languages": [
         "en"
@@ -131,8 +131,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/4tube.js",
-      "sha256": "2f03239df048c834c66170d2c315c76221ddd22fe55de650396140bb02247aca",
-      "size": 195675,
+      "sha256": "bfdec0de213f4120f3907dd51a8b6d5eecc37720dc8c14a2f3c978c936ac8788",
+      "size": 206092,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/4tube.png",
       "languages": [
         "en"
@@ -160,8 +160,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/7digital.js",
-      "sha256": "8b26952364b2e7e2b300678f29f9fd9ee19a32749c99053603f1b15902ecd1e0",
-      "size": 195225,
+      "sha256": "eb5403b29b2c65e8aafef8a60a31ad56d42b8bc0b242afdcabed490f030b1808",
+      "size": 205642,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/7digital.png",
       "languages": [
         "en"
@@ -189,8 +189,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/abc.js",
-      "sha256": "b27e2520ea65b5b61327b75bf6f53c3ee8e82d5c3941f4ac107797c20756d1e2",
-      "size": 195470,
+      "sha256": "3e8e648cf6fb4b62ba547c473a670b268253049a9bda23f9cb7683c48532a952",
+      "size": 205887,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/abc.png",
       "languages": [
         "en"
@@ -248,8 +248,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/adn.js",
-      "sha256": "d0a76e2d050c289f1d07f88c00601525ae398f23961ac3214c2d2fa09af045ea",
-      "size": 195388,
+      "sha256": "bee9715c60f5deae0acb2828415a43d69ef9fdac4c9d42658e53aa628b4ba790",
+      "size": 205805,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/adn.png",
       "languages": [
         "en"
@@ -277,8 +277,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/adulttube.js",
-      "sha256": "18951cf036afa66fef0696491b20ef8cfc4befc711b4ccc6cd0d16a288ce2348",
-      "size": 195664,
+      "sha256": "d42ccff02eebb34248e27fd400033ac859b784bd381ef5b951df8f9cb37ac288",
+      "size": 206081,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/adulttube.png",
       "languages": [
         "en"
@@ -306,8 +306,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/aflamk1.js",
-      "sha256": "89009335bc9c70d4795f5650d74f8c8f6e832ed1063382a0a9a70324ad66163b",
-      "size": 195144,
+      "sha256": "aa6ea14765ef24a8bd69883dd583014990522662f969c8938018b64dc51a94b3",
+      "size": 205561,
       "iconUrl": "https://www.google.com/s2/favicons?domain=ar.aflamk1.net&sz=128",
       "languages": [
         "en"
@@ -335,8 +335,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/aki.js",
-      "sha256": "7a2481e8371f9eea969686d4a49d1e344aeaad1b95d0c68bb2b4367aa2dedf8a",
-      "size": 195665,
+      "sha256": "67f1f9d72f7cbaec6a3742ed995e9fe8f02346a67092f8c00bd80c1f3f4161bf",
+      "size": 206082,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/aki.png",
       "languages": [
         "en"
@@ -364,8 +364,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/allclassicporn.js",
-      "sha256": "4cbfb2e2ea91fd36b0e50949f86b4ef210f8e657c116644d2c25a94a33f4dcc0",
-      "size": 195721,
+      "sha256": "35c2a4c9c49f31c96619165e5cf56e6310bcef82b2a5b1c34b444fdf1faed7fc",
+      "size": 206138,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/allclassicporn.png",
       "languages": [
         "en"
@@ -393,8 +393,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/allmovieland.js",
-      "sha256": "d125e7b0241fe6a11de2f61291dbdc308b03bee7bcc384f589f678b6e21f88cc",
-      "size": 195462,
+      "sha256": "48ae648656af22c9a449485e65e9c2b4553ce46959a4c3bfc5ca2cf3fc4abd2f",
+      "size": 205879,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/allmovieland.png",
       "languages": [
         "en"
@@ -422,8 +422,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/allpornstream.js",
-      "sha256": "315a803d73a208f68e5aeb4b8aee5b3b0ad95ebd54462cc128145a1cda4a82f7",
-      "size": 195561,
+      "sha256": "ec7ecb4e094db722a37689b5ce9ec2c3c2dae0877f55fe589bd11178917afae2",
+      "size": 205978,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/allpornstream.png",
       "languages": [
         "en"
@@ -451,8 +451,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anichi.js",
-      "sha256": "6cec542e382971e9915e642af4d8ea3432cd6a4d5513e4eb241c685c9fc8a279",
-      "size": 195677,
+      "sha256": "2525c4a71fee1ff29f3674f68dbc31c679cd04c282871e03d3e18131c38755bb",
+      "size": 206094,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anichi.png",
       "languages": [
         "en"
@@ -480,8 +480,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anikage.js",
-      "sha256": "c662500b015acaea0db74abe63c014a3e5c815dc9fe33a90f8a03995a0dcd2b5",
-      "size": 195320,
+      "sha256": "217380599f91306ee1bca142129c96895aea705780eed65b84b3cd23fbba12c7",
+      "size": 205737,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anikage.png",
       "languages": [
         "en"
@@ -509,8 +509,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anikoto.js",
-      "sha256": "73f270af8e43c6bc8bf288ff82836178c13b62ce6145f821655a75646cd9fb84",
-      "size": 195212,
+      "sha256": "82b3648b34c7042302bbdbed1315fb57f24d14e6cbf497b17564192ec4d6bc4b",
+      "size": 205629,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anikoto.png",
       "languages": [
         "en"
@@ -538,8 +538,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anilight.js",
-      "sha256": "9affbbff672cd830e39b69c37eba805fdcb97139c27084e5e5481420653f272e",
-      "size": 195188,
+      "sha256": "3f24628f488605309ce24c02eb3428d0613bd7455726b9adc516fb5237567fd1",
+      "size": 205605,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anilight.png",
       "languages": [
         "en"
@@ -567,8 +567,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeav1.js",
-      "sha256": "53beecfc68855db7d7ab85ec6638af26508217616eb07416c21fe4b97b66b58f",
-      "size": 195189,
+      "sha256": "d7e474bdeea580c73810229f5c0df1a48deb11d4187a61dbe3de651de9382ecf",
+      "size": 205606,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeav1.png",
       "languages": [
         "en"
@@ -596,8 +596,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animebinge.js",
-      "sha256": "2cbc5725206bc41e57e7bcb2d363315394906d9253c617632ac6bc0f1953f0d4",
-      "size": 195244,
+      "sha256": "b814a3d8d9afdd45308e71ca44632bc680ec9f6c7d4308091765f1588a053263",
+      "size": 205661,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animebinge.png",
       "languages": [
         "en"
@@ -625,8 +625,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animecloud.js",
-      "sha256": "86fcda33f1fdb1235d7da07aa2f8882d16cb31d5565a91d08649443b21d916f2",
-      "size": 195332,
+      "sha256": "48a4bb3cd51d96c002df8786c56c867657f6da1a6d5229593dbc5259a19e0e48",
+      "size": 205749,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animecloud.png",
       "languages": [
         "en"
@@ -654,8 +654,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animedekho.js",
-      "sha256": "f599e0a6fb37ec4ba52527fc1ec987f0ee9821fe26a3e557c67654f185c30f31",
-      "size": 195197,
+      "sha256": "e62ab84f6e5fd00122ca36b080ef167705de63c243e4e6e935373642b25d7fc6",
+      "size": 205614,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animedekho.png",
       "languages": [
         "en"
@@ -683,8 +683,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animedubhindi.js",
-      "sha256": "070690a3574eb73478d430f115e0ad313a71278e19b5f20433998ae460603bb5",
-      "size": 195202,
+      "sha256": "4758af0b7d13351c206f129c5425a8fb8866698744d51eaf4e42676868ef40e7",
+      "size": 205619,
       "iconUrl": "https://www.google.com/s2/favicons?domain=animedubhindi.by&sz=128",
       "languages": [
         "en"
@@ -712,8 +712,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeflv.js",
-      "sha256": "9a47bef4baef5c43a0defe39590f3821af3c2aa35a6d59dfa992e778ef71ac97",
-      "size": 195878,
+      "sha256": "198b37874eddb148cf7976f95d44f7c5ea91e148baedb53022d3b1dea0b7563d",
+      "size": 206295,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeflv.png",
       "languages": [
         "en"
@@ -741,8 +741,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animefox.js",
-      "sha256": "54506f64822f857aa12e9951e7bfadc2377affd38442aec461865611c0770735",
-      "size": 195620,
+      "sha256": "0cc06fa4addd4c911b45cf28bab871d6615d7d1a8115ccde22e7df50433fbd2f",
+      "size": 206037,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animefox.png",
       "languages": [
         "en"
@@ -770,8 +770,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animefreak.js",
-      "sha256": "220048ea58b2cccd52f73dc53299abc51270aed5cb69f8e97155b5b0bacccce8",
-      "size": 195241,
+      "sha256": "e140fad8f32c9da3774d2c7dadacdf19588b3a0f980c0e3363f61cf07231faa3",
+      "size": 205658,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animefreak.png",
       "languages": [
         "en"
@@ -799,8 +799,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeheaven.js",
-      "sha256": "1a9f0bae01cd2785959d3ae04c1115398be497bfe3cff355ca1a762ec81b72aa",
-      "size": 195334,
+      "sha256": "78222f9fca4db339c24bba1351d45a2b22c7b3cfcad0687f340ac84e4d12d43b",
+      "size": 205751,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeheaven.png",
       "languages": [
         "en"
@@ -828,8 +828,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeidhentai.js",
-      "sha256": "294eacf1d14f934ada9f0272c1c313671e3c3660f9f464c69eb04e781d6ea5a5",
-      "size": 195673,
+      "sha256": "10b22de8ee9ae746b284e8ad27aa15e7cc01e8eb226e53a488fccd8a41086eee",
+      "size": 206090,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeidhentai.png",
       "languages": [
         "en"
@@ -857,8 +857,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animejoy.js",
-      "sha256": "8c205c7f4587ca712a278ff969365670d97664722a39b0a1d4d63eecfc49f836",
-      "size": 195708,
+      "sha256": "ec7ee61569f56f40d21f10334c185127dfe1791a66ab6eb9a5169afa46d11f65",
+      "size": 206125,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animejoy.png",
       "languages": [
         "en"
@@ -886,8 +886,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animekai.js",
-      "sha256": "9999dbb520d5e8ce3bed3e880f515b9c412ea02b0203681047f30c55237f6b3d",
-      "size": 195683,
+      "sha256": "99a07bc0856731ac5b718f1f8d88468cfd390be92d010af42042d1550f9a5916",
+      "size": 206100,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animekai.png",
       "languages": [
         "en"
@@ -915,8 +915,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animekhor.js",
-      "sha256": "ff0cf1d5b03d4fffe23850acfde2358e8c91351f37afd2f3cb0712384c381084",
-      "size": 195364,
+      "sha256": "64758f8f0df6406395773e513ae5462c1024fe7235e63d93ea5faa8dd5568fb2",
+      "size": 205781,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animekhor.png",
       "languages": [
         "en"
@@ -944,8 +944,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeko.js",
-      "sha256": "edd3eb3920d957612052e2dcfcbd9d4f1383c66f5f82e002e77f7c5b6f80269e",
-      "size": 195690,
+      "sha256": "f28e2a00ba7447bc8f3a0cf14613453b8bc9a17c56ce16712430eef67402dfb3",
+      "size": 206107,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeko.png",
       "languages": [
         "en"
@@ -973,8 +973,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animelab.js",
-      "sha256": "1c7bb8a819256bf5f1eddb7b28133deff2194835930664d7755adcd4523fc759",
-      "size": 195205,
+      "sha256": "6b9c76c2ab9e73395251197a2a43e38f8cb7f644d3d4679149cf17af251b12a6",
+      "size": 205622,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animelab.png",
       "languages": [
         "en"
@@ -1002,8 +1002,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animenosub.js",
-      "sha256": "b29598c444f611aa42c9324162fde0d109808616f8eb35f26234a862150286e3",
-      "size": 195671,
+      "sha256": "862bc27cfc5ea0d9db0c53c27d74527a9d5cd380292600e323d7e7564f10fc67",
+      "size": 206088,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animenosub.png",
       "languages": [
         "en"
@@ -1031,8 +1031,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animenova.js",
-      "sha256": "af6b31922f805d542c624dd246c948c0d8f0e22b1f86e4a3ec1457ff434577fe",
-      "size": 195717,
+      "sha256": "6b6977889599f7e24ee009c6d6949b44ee54d90574bd5c04ea593894539e6b13",
+      "size": 206134,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animenova.png",
       "languages": [
         "en"
@@ -1060,8 +1060,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeonsen.js",
-      "sha256": "45b94022f7dd7f5864b86001da93c0edfcb1a95077fb11c49d3e050554396ef5",
-      "size": 195300,
+      "sha256": "fca3103b39725c668f42ec7c521e61c87a2ff446d3ca4efe3b73affed50eb68b",
+      "size": 205717,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeonsen.png",
       "languages": [
         "en"
@@ -1089,8 +1089,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animepahe.js",
-      "sha256": "f209ccac8e375990e2a8fd58cefc422f3767326833c2f97318917a9f27817531",
-      "size": 195276,
+      "sha256": "4d6cd68b07eb6403a3cc885f180841876384e4bac580ae4c860b90e50e7179a6",
+      "size": 205693,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animepahe.png",
       "languages": [
         "en"
@@ -1118,8 +1118,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeplay.js",
-      "sha256": "51649f47422252f8b63bb46b99e4b76157a33084bc5b17e48f99be39077797a1",
-      "size": 195703,
+      "sha256": "aa2f1069c249a531e95105398b3d8d328e32abf22035cff7db7143ebcd17d70d",
+      "size": 206120,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeplay.png",
       "languages": [
         "en"
@@ -1147,8 +1147,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animesalt.js",
-      "sha256": "7c6ca36fd5df4839236d7c6d6e1842089b0316c7483cb1c3b22975c8264323d4",
-      "size": 195805,
+      "sha256": "0bff492eb38da9404653ae7192735266679af1bd63e8c058e467d857cc589628",
+      "size": 206222,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animesalt.png",
       "languages": [
         "en"
@@ -1176,8 +1176,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animestars.js",
-      "sha256": "0c2469f3af5809c365ceec4c4fcc0f1837365f272b85ece0d379a05a5c263a10",
-      "size": 195752,
+      "sha256": "61782db2a1183b3bac539cf43e27cac2bb3b9dc7e6cd8313228a5458ca51d245",
+      "size": 206169,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animestars.png",
       "languages": [
         "en"
@@ -1205,8 +1205,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animesuge.js",
-      "sha256": "ca071523e3c43a0bee419e3da3849200995beca7c8ec4cb75699b66be5230856",
-      "size": 195664,
+      "sha256": "9e7dd653fc61ffe748d142d8348aa283ed064e99fdc29e2976a09bbe83e8b567",
+      "size": 206081,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animesuge.png",
       "languages": [
         "en"
@@ -1234,8 +1234,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animesultra.js",
-      "sha256": "f443d3a3200f94df084dd55ce11346da2ee9ab2036be792aee707e8e1f623cbf",
-      "size": 195905,
+      "sha256": "b1e868fef042f3e90a75c0451a7f8733bc4f9deb22be25d0033979aca434c4eb",
+      "size": 206322,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animesultra.png",
       "languages": [
         "en"
@@ -1263,8 +1263,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animevost.js",
-      "sha256": "1f761d6b8da683fb61619bd90811975c4eafb31b69774ceeec4f30adc5482f89",
-      "size": 195721,
+      "sha256": "d09218ca59c81616285f6b897689bc787e2f36d1254992b53e189b21ec8a7dc1",
+      "size": 206138,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animevost.png",
       "languages": [
         "fr"
@@ -1292,8 +1292,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animewave.js",
-      "sha256": "40b04414849f24c8f73cca2e9a28d1bad4f2234b7fc1f20b4761be7a12c6290f",
-      "size": 195195,
+      "sha256": "d578384cefe114ae06982b82fe6ddac8da0117d90dc4cf03e275b7e42dee9c5c",
+      "size": 205612,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animewave.png",
       "languages": [
         "en"
@@ -1321,8 +1321,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animeworld.js",
-      "sha256": "d7e87cf7754f2226da41306b3714ad27d641cec7cfca7eab92ea78c30516cfb0",
-      "size": 195755,
+      "sha256": "e33a37dcd0211a1d22e932cf924da267dcc1ac5dac035e500e2cae1d2c96e1c3",
+      "size": 206172,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeworld.png",
       "languages": [
         "en"
@@ -1350,8 +1350,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/animexin.js",
-      "sha256": "05fa3cf87b5c32f3656237e691c3e99726c88c5c69db1d4f31ba3ad916d30d34",
-      "size": 195207,
+      "sha256": "7a8b0e9effa9c16eac97da96ff2158a9522ce3b76ba69bd5cab94574042b8280",
+      "size": 205624,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animexin.png",
       "languages": [
         "en"
@@ -1371,6 +1371,36 @@
       "sourceUrl": "https://app.animexin.ch"
     },
     {
+      "id": "dev.endlesssea.ext.animoflix",
+      "name": "AnimoFlix",
+      "version": 17,
+      "versionName": "2.2.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
+      "sha256": "7408b234abef0815b637559111b9c434a746cab72067b94fa3ba906edcfe7f0b",
+      "size": 34526,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "ANIME",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Animes en VF et VOSTFR depuis AnimoFlix",
+        "en": "Anime in French and subtitled from AnimoFlix"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://animoflix.to"
+    },
+    {
       "id": "dev.endlesssea.milly.ext.anipm",
       "name": "AniPm",
       "version": 1,
@@ -1379,8 +1409,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anipm.js",
-      "sha256": "390485821d1b8dee67196eba93dd6e132757be27032858e1aa3480c60c5e9b7d",
-      "size": 195174,
+      "sha256": "65a22356ae3a2208fa67ccacbcde954ee3b3839c0c60ecf018b3211515e3c108",
+      "size": 205591,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anipm.png",
       "languages": [
         "en"
@@ -1408,8 +1438,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anirex.js",
-      "sha256": "091fa88d8c58424e4cc9be9238eaa722b7b0c581e3a0d0709b8695bf34a0dc67",
-      "size": 195195,
+      "sha256": "bd6a95723e823e342e50039edae36e95a12d3daf450cc184dfad71a39e431545",
+      "size": 205612,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anirex.png",
       "languages": [
         "en"
@@ -1437,8 +1467,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anisnatch.js",
-      "sha256": "2c042b9bf4fe1d787e4db1f2b3e6491d88251ee9634ec09b17ee83776cfa1b30",
-      "size": 195354,
+      "sha256": "8b23df36527331bf6330ad72c4bb16cb239a924a12045663685b211e286802d5",
+      "size": 205771,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anisnatch.png",
       "languages": [
         "en"
@@ -1466,8 +1496,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anistream.js",
-      "sha256": "95af408b87588b931ec3a14e604f81a7e13a4dcd482aee9f55eb15dad8a41a47",
-      "size": 195349,
+      "sha256": "f3aca577d8d4d99b1a2b01308d2c8b9c6ab28cb0dde4018d7759a688a047a079",
+      "size": 205766,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anistream.png",
       "languages": [
         "en"
@@ -1495,8 +1525,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/aniwatch.js",
-      "sha256": "f8773f16608093766305079e7ebb4912ca3a76e9a793fd73a8d8a9d44eec1aee",
-      "size": 195688,
+      "sha256": "9dc2abe3bf7d14b57fcb82946c34cbf1475a9780ae8dc82ed6a4ca72dce82935",
+      "size": 206105,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/aniwatch.png",
       "languages": [
         "en"
@@ -1524,8 +1554,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/aniwaves.js",
-      "sha256": "9a8ff138a945e3597370afbfe14647c9fb40d7b8e0e4fda73707e926396a54f8",
-      "size": 195455,
+      "sha256": "ccfbc9c65edc20c6c239102f84144b27a2015b2fd76d0a704f91077eec3aa471",
+      "size": 205872,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/aniwaves.png",
       "languages": [
         "en"
@@ -1553,8 +1583,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/aniworld.js",
-      "sha256": "9b448d38d10a09a2239da1539d150d225902e13ba2a6b0118ebe612b8967589f",
-      "size": 195222,
+      "sha256": "197a61b2fdf891c19f21fe5673dddb9fcdf6643f50e6d83e14199918e15c1c50",
+      "size": 205639,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/aniworld.png",
       "languages": [
         "en"
@@ -1582,8 +1612,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/anysex.js",
-      "sha256": "7daeb394c6d299b188985c3d7673a63d8a03eb2a36d582a0fd47e568afb7fe3e",
-      "size": 195126,
+      "sha256": "4b77f98517362e5abee1b9bfd453278cfb69f77462a4eef270d4f1924c2a8e57",
+      "size": 206011,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/anysex.png",
       "languages": [
         "en"
@@ -1611,8 +1641,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/asianpinay.js",
-      "sha256": "c0e5b388a28328c786cf6ed781acdf37a5f38c9942f5127cde3c8e56dfb29558",
-      "size": 195796,
+      "sha256": "cd66170981616f1dcf97b835206b69be7e4a464b987d90993465b55652993f4c",
+      "size": 206213,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/asianpinay.png",
       "languages": [
         "en"
@@ -1640,8 +1670,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/asurascans.js",
-      "sha256": "09086f6143610b51fd9bac1ec55545253c7084407c888cfb0be36fbcc78d7dcb",
-      "size": 195580,
+      "sha256": "f8c2e00dcb6cbd5e2c14bdc44e8b7deb3ed17bb8c4de88eb66661fdaf3c3ac50",
+      "size": 205997,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/asurascans.png",
       "languages": [
         "en"
@@ -1669,8 +1699,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/audius.js",
-      "sha256": "745e76d534ae89f58e41682d59a8891e212cf41229656dbc831e7ad10b4e0f1f",
-      "size": 195201,
+      "sha256": "746d85197b8edc9f0a8c00d93b82b64cb6049bb7058f0d23d75a05ff947aca11",
+      "size": 205618,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/audius.png",
       "languages": [
         "en"
@@ -1698,8 +1728,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/azmovies.js",
-      "sha256": "c7c921c4c7e91b31cb01013eb93843b51c4bf3a429d94469a0be98bb550fe7ce",
-      "size": 195731,
+      "sha256": "bb38645a4d126c6de1ddbd22b025ac64f1bb74df0032053d42f6395a74b750b4",
+      "size": 206148,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/azmovies.png",
       "languages": [
         "en"
@@ -1727,8 +1757,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/bandcamp.js",
-      "sha256": "3b0946c2e4d3f849fe1d1dea812d210200a609423172fdf6e4712dd48860bbfb",
-      "size": 195216,
+      "sha256": "a9b2e06dc4401f23016520c3c5337375211cf526266b8fc317afc630358e75a4",
+      "size": 205633,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/bandcamp.png",
       "languages": [
         "en"
@@ -1756,8 +1786,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/banglaplex.js",
-      "sha256": "9c63b051631a33f4f28b7a4651f909e6e69764fb407693d1eb1c6a9166ebc8d4",
-      "size": 195698,
+      "sha256": "35eb43874395979a7e1e87189831a4ffcd8129ea7ae222d98b01a54395873b76",
+      "size": 206115,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/banglaplex.png",
       "languages": [
         "en"
@@ -1785,8 +1815,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/bapphim.js",
-      "sha256": "923666962da67fb2fc74abbc97804d2326f6f2f97ae51c06d316c338650b650b",
-      "size": 195177,
+      "sha256": "23d2a2c92554210c0846143d9475983de9819673e5fc2828562b6c47e347b358",
+      "size": 205594,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/bapphim.png",
       "languages": [
         "en"
@@ -1814,8 +1844,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/bflix.js",
-      "sha256": "74b457866216b60ae899ec5c50ab1f66aabc483835ecb1a3e014010bb01c8e78",
-      "size": 195644,
+      "sha256": "00078caec76d623f79350346ded71a6db40eb21ee9f864c691b72fcd1ce9b608",
+      "size": 206061,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/bflix.png",
       "languages": [
         "en"
@@ -1843,8 +1873,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/bigporn.js",
-      "sha256": "10321750d2378a9dac671715e1d07c8b9fcb7475695a1a2eb0b794c8b12c82ca",
-      "size": 195661,
+      "sha256": "fafa507e0efc037e0b818481acbb4ed97e7febdd6d568c3b92729a8d8ccda7c1",
+      "size": 206078,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/bigporn.png",
       "languages": [
         "en"
@@ -1872,8 +1902,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/brazzers.js",
-      "sha256": "dcd40c8e88d58cb2e03e66a6e4faef8a9578aa485be0d201b997ff0a70ada3e8",
-      "size": 195176,
+      "sha256": "07b52b13104a42960867cc0afa326eab0e1b910625aee45f9aa5950846eb4882",
+      "size": 205593,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/brazzers.png",
       "languages": [
         "en"
@@ -1901,8 +1931,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/brazzpw.js",
-      "sha256": "a4cb186a6652ffa0f974c113c26b646f39e412efd27dfd4db71cd03f59f147ec",
-      "size": 195199,
+      "sha256": "f489411bf1174d91f35f1f1eaf8a3e86b4a05d5db4dbc2a590bcba4d5ff6ab57",
+      "size": 205616,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/brazzpw.png",
       "languages": [
         "en"
@@ -1930,8 +1960,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/brokestraightboys.js",
-      "sha256": "0943406b5e2f4525442f6c224e502f04409eac58b1925ec4e23aecd758eb1099",
-      "size": 195537,
+      "sha256": "94798c767234587accd7710a42a95e84e207faac0c045185c835f1710b56025e",
+      "size": 205954,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/brokestraightboys.png",
       "languages": [
         "en"
@@ -1959,8 +1989,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/camwhoresbay.js",
-      "sha256": "4d0228f8e3da55e9201bb8abd057562a135d98c31f763657e467cbbed380893a",
-      "size": 195197,
+      "sha256": "962911ec95856fce9d525ca08de50e94af0b3026748882187a1a6bb9025162d6",
+      "size": 205614,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/camwhoresbay.png",
       "languages": [
         "en"
@@ -1988,8 +2018,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/chikianimation.js",
-      "sha256": "41e16a32bc71748687dfd9129a9bccec39eff43ab886a3fa4c30085ddf8daec4",
-      "size": 195298,
+      "sha256": "57feaf47f99d4cd9c64bd588a9a74d82cdcd20e5107ec5afce109d5c3898e1dd",
+      "size": 205715,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/chikianimation.png",
       "languages": [
         "en"
@@ -2017,8 +2047,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cineb.js",
-      "sha256": "e5684deab43b45610090d2d8256a77b381d279fd31d34167e29851cd49ab6b3f",
-      "size": 195384,
+      "sha256": "19d69fc49d74ef2bfbb63f1a61ff998fe80484a0e7be4f8f4d99eb0794bec37a",
+      "size": 205801,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cineb.png",
       "languages": [
         "en"
@@ -2046,8 +2076,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cineby.js",
-      "sha256": "0d0210902dcfc362162a6866f7a0c7b87c4e36549ee4db2df14143dd7dbb97cc",
-      "size": 195173,
+      "sha256": "626db0be3b50927ca29819807ef7772c6047fba7748e42c8d0cc1654a8f7ae51",
+      "size": 205590,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cineby.png",
       "languages": [
         "en"
@@ -2075,8 +2105,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cinefreak.js",
-      "sha256": "8d88e3c3ef3f1cc4c7ac87a074db9a7a03d20cd419aee5b38b425575fc77b927",
-      "size": 195754,
+      "sha256": "a4fe14ca6efc69e50c9de0589d261bc83abf8b46298a4c1852a09d17125be443",
+      "size": 206171,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cinefreak.png",
       "languages": [
         "en"
@@ -2104,8 +2134,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cinemaflix.js",
-      "sha256": "e32370dac005ec1a142588dea1466cdb9810053bf73701789bd4598822b529fd",
-      "size": 195796,
+      "sha256": "c9b309101fb4cee6bc349f0613bfc41e30223550336bf7ab2a5d7d12f91c3516",
+      "size": 206213,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cinemaflix.png",
       "languages": [
         "fr"
@@ -2133,8 +2163,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cinematerial.js",
-      "sha256": "8b3ed9eb0a726239c183085b58cf9f69620e91b5ce2e09d738876b4f109d7178",
-      "size": 195399,
+      "sha256": "e8d3e0ffb3929fb1a09cbf8591e23dbd2fd81a93f4a9fda140cd52d506f7ccd5",
+      "size": 205816,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cinematerial.png",
       "languages": [
         "en"
@@ -2162,8 +2192,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cinestream.js",
-      "sha256": "e49f4525b8c088dea4f79b54a010268f1d06561fbf7ed225bb6c0aa99c78ffde",
-      "size": 195342,
+      "sha256": "9cc957cab5532de0d5a2f2fa08a4142703d42603ea420824cc2ad4f75b649181",
+      "size": 205759,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cinestream.png",
       "languages": [
         "en"
@@ -2221,8 +2251,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cinezone.js",
-      "sha256": "9d163aa3282413a25ed7dd84e3a68eb999191385c0a9290554d45ba357a50e1c",
-      "size": 195308,
+      "sha256": "d2db5d20a4dd9fcf1f48075b782f61c8323407a8f3aa0eaa31309797e13c3801",
+      "size": 205725,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cinezone.png",
       "languages": [
         "en"
@@ -2250,8 +2280,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/comizy.js",
-      "sha256": "d2e8ab4934d2a37e7fdc41df4d6c2df7d03393548e089337dff10d5ac431a989",
-      "size": 195190,
+      "sha256": "c40feb3763c8b7f8e7f4a9fa8d56d2862ce9874f9b62d0b3bb99f94eedc56afe",
+      "size": 205607,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/comizy.png",
       "languages": [
         "en"
@@ -2279,8 +2309,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/cosxplay.js",
-      "sha256": "e8eb1129e9f3cc2f55e52bf3adfd6188e4098cda524a1c70f87dfe3b04d65c1b",
-      "size": 195190,
+      "sha256": "8686de1d716ab75b7f82228e55f79d9dfddd71ffbdd41c9f42c89d8a65d25745",
+      "size": 205607,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/cosxplay.png",
       "languages": [
         "en"
@@ -2308,8 +2338,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/daddylive.js",
-      "sha256": "003fd4af24445b6bad164aff80f9e679bc61e7cf97141e5ececdc80e893482df",
-      "size": 195326,
+      "sha256": "d74362f8709c6122766d5e2d9877260a576ca230b15ae42caefe65cb879dc76f",
+      "size": 205743,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/daddylive.png",
       "languages": [
         "en"
@@ -2337,8 +2367,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/daftsex.js",
-      "sha256": "f5a90a3a77491d238b1bf96ae0682767ce984c797bdd602478409f806040b5f5",
-      "size": 195126,
+      "sha256": "1bf0e02b8d4e290649fe71e8b5fb9fd68afbc0625e1d428449b15b0cfe177b88",
+      "size": 205543,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/daftsex.png",
       "languages": [
         "en"
@@ -2366,8 +2396,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/desicinemas.js",
-      "sha256": "072c59d52e57cf5bfc7c3ad5d1496be3ec867512bf3bd96bdebcda297069479b",
-      "size": 195219,
+      "sha256": "c1103eca9c923cca77d0a37c652f1c9078d674414c152f6e36d5afb90dbb8572",
+      "size": 205636,
       "iconUrl": "https://www.google.com/s2/favicons?domain=freeviewnow.homes&sz=128",
       "languages": [
         "fr"
@@ -2395,8 +2425,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/discogs.js",
-      "sha256": "79f2f35ea2abee8b0e9096f74740c36e7bec03711cdb1a9b5d5476786c62d6bd",
-      "size": 195239,
+      "sha256": "d9d7215ebe04171bc1c45f19e45d1792563ed7b8631e79c1b12731184f64026b",
+      "size": 205656,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/discogs.png",
       "languages": [
         "en"
@@ -2424,8 +2454,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/divicast.js",
-      "sha256": "8058181b2297359103f209a941da07d8ddff5028575f8a184440ae731b818998",
-      "size": 195213,
+      "sha256": "f076fa9de0fe3990ec9af0532e8440d67b03245ba21e6b563155aa9d1f5b88b0",
+      "size": 205630,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/divicast.png",
       "languages": [
         "en"
@@ -2453,8 +2483,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/documentaryarea.js",
-      "sha256": "c94a405420980b19c3e9f41b96b6161d6e5221fb62e8480482f79ec1b75721a4",
-      "size": 195677,
+      "sha256": "47e3c8b410c24d832f657671ea7de949f7700b82f8e01d94837f8ce495def51e",
+      "size": 206094,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/documentaryarea.png",
       "languages": [
         "en"
@@ -2482,8 +2512,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/documentaryheaven.js",
-      "sha256": "142a9a997edf6f36b7b1a80adf951f03bf72fe3d0c9f58e281a7c3e7d0299df8",
-      "size": 195675,
+      "sha256": "b8d2b089afd9fd713ab481f8597c3b888f51e52260bf6704870f6812f77cef8e",
+      "size": 206092,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/documentaryheaven.png",
       "languages": [
         "en"
@@ -2511,8 +2541,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/documentarynet.js",
-      "sha256": "f9ad3bda75179780fbd64f2d5e3a312eb22ce0b4dabe4638d0fe2640c0d73907",
-      "size": 195717,
+      "sha256": "5b437005832f5caf3e88ca553d8c8b02c3f3bae0577fab71d86f93f41c6cc720",
+      "size": 206134,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/documentarynet.png",
       "languages": [
         "en"
@@ -2540,8 +2570,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/documentarystorm.js",
-      "sha256": "1f2400338711548a965b5a64648b53935df26d5a00b64c3c203720fac00e6dd3",
-      "size": 195290,
+      "sha256": "36cd9bfe96c2e564a1f478b0c9baf9a427aab23843ce16945f0a3df7da86aeeb",
+      "size": 205707,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/documentarystorm.png",
       "languages": [
         "en"
@@ -2569,8 +2599,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/documentarytube.js",
-      "sha256": "6b3f2811111d5c8200d6ade7d8cef62c6c46a7930b352e478356548645d23bc0",
-      "size": 195295,
+      "sha256": "eee940c418a8763ea14c662d9b193c33090d1150fdf68f903632e1cda6003d1c",
+      "size": 205712,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/documentarytube.png",
       "languages": [
         "en"
@@ -2598,8 +2628,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/documentaryworld.js",
-      "sha256": "37371383854a335ede4d5292d48d073aa0ef31542f394d39b9bc048f7c73fb3d",
-      "size": 195430,
+      "sha256": "96cbbc445c53d1fd5e3f1a16cdbc6a6cc98f900c24718f84b928733ccc0735a0",
+      "size": 205847,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/documentaryworld.png",
       "languages": [
         "en"
@@ -2627,8 +2657,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/domgrav.js",
-      "sha256": "10c899acf68d824ccad2feb456cab9f222c3277f0aabe0868eb8b2948413dd7d",
-      "size": 195159,
+      "sha256": "d5d9623ff31e9f6c815e66e1c6dfa1fc7737b0bda401232f59aab7809c845502",
+      "size": 205576,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/domgrav.png",
       "languages": [
         "en"
@@ -2656,8 +2686,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/donghuastream.js",
-      "sha256": "c8f02dcdec8ef0eb5bc791629c952fe1bae0e98fed08dcc21215f97b5538b90f",
-      "size": 195790,
+      "sha256": "7e213d8f7486e5856abae6d1c890e9a1511a2ebd68f74c1dff95eeb518cc7ccf",
+      "size": 206207,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/donghuastream.png",
       "languages": [
         "en"
@@ -2685,8 +2715,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/dorcel.js",
-      "sha256": "9ab664f42e1404ea3ebe40efbf51cfdca8702812abb828804f9410674809aee9",
-      "size": 195286,
+      "sha256": "c6279489ee40ad8a2d3b4d31f3942b00a025dbc8ac7d8222c3f4525bee221727",
+      "size": 205703,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/dorcel.png",
       "languages": [
         "en"
@@ -2714,8 +2744,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/dramacool.js",
-      "sha256": "0060cf6c88af0541a06f52872aad129ab0ed939f9e513c5a8782ac59f6a758b8",
-      "size": 195810,
+      "sha256": "be92f64ae3299023b64b7a788b4f9b80f26f314469012d0c117897a70220bdf8",
+      "size": 206227,
       "iconUrl": "https://www.google.com/s2/favicons?domain=dramacool.net.kg&sz=128",
       "languages": [
         "en"
@@ -2743,8 +2773,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/drtuber.js",
-      "sha256": "92e7572a374236f20aa9183ce36da194f386dec42d76e79cccedcc27036dfb32",
-      "size": 195146,
+      "sha256": "6e5114328dbc37b57f08606f44cebd689740385832e751e5a1bfbd192f8fce7f",
+      "size": 205563,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/drtuber.png",
       "languages": [
         "en"
@@ -2772,8 +2802,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/dudefilms.js",
-      "sha256": "b7aa40242131cf1f9629daf1cacc322e713822b2245a56f2bb468311f3b1126f",
-      "size": 195249,
+      "sha256": "401bc76893a017120f35648adf9765b005052ce6c1b7b6bcb981ecca2c300b3e",
+      "size": 205666,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/dudefilms.png",
       "languages": [
         "en"
@@ -2801,8 +2831,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/dulo.js",
-      "sha256": "9c9c27767d9e9e2d895e278e7d093d29fd845ec566c973115cf959cdb3a50c96",
-      "size": 195236,
+      "sha256": "bdb991110ea6654150c67b58df42c392eba6d60ec7e9708b03c7abba6f8711f3",
+      "size": 205653,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/dulo.png",
       "languages": [
         "en"
@@ -2830,8 +2860,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/ehentai.js",
-      "sha256": "a5c07cb26d9df4d6e886fd3eb87e0f0582f56821668ea909deb773ef7dec644e",
-      "size": 195619,
+      "sha256": "bc410e4799ab750fdd4a53b1740a93984daabe0bf148d53a1ac6757f2209c159",
+      "size": 206036,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/ehentai.png",
       "languages": [
         "en"
@@ -2859,8 +2889,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/efilm.js",
-      "sha256": "40e884edd54203faa560acea8f1b25537d2fa656cbfdef8dfd925c866aa67cba",
-      "size": 195186,
+      "sha256": "8f38f0f436b483697d510582a68009077b586748bf3f7e3bd18d9ccae66eb906",
+      "size": 205603,
       "iconUrl": "https://www.google.com/s2/favicons?domain=andalucia.efilm.info&sz=128",
       "languages": [
         "en"
@@ -2888,8 +2918,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/empirestreaming.js",
-      "sha256": "ff1101204c72fa82dfa44e24ed920f951c304798d098f6e8cac009820820c2a7",
-      "size": 195311,
+      "sha256": "2878e36c7e86ce3aaf3245a717e8829a8c212d9cf876f9e1e0bfc151852d3ebe",
+      "size": 205728,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/empirestreaming.png",
       "languages": [
         "fr"
@@ -2917,8 +2947,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/evilangel.js",
-      "sha256": "c845a84f59230b8062151d154ae640f39cd71c56c88c1718b43c9fe403859532",
-      "size": 195238,
+      "sha256": "54dbb155fc94e38a301373556bf15d358155f9aa25a282df81258aa0aadd9bad",
+      "size": 205655,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/evilangel.png",
       "languages": [
         "en"
@@ -2946,8 +2976,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/familyporn.js",
-      "sha256": "402b5b2d553f8bf65689731ff824fd6512840225025e78b1c8c3d4a7244780a9",
-      "size": 195688,
+      "sha256": "f02fb475a4ab70c8e3cc182c165c5754c4c7a3c89dacb2271e03dfb343a1c1a4",
+      "size": 206105,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/familyporn.png",
       "languages": [
         "en"
@@ -2975,8 +3005,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fapality.js",
-      "sha256": "2ebf9abb1aef312fa96e422254756228800592197652a976b62116c0c5b438f3",
-      "size": 195177,
+      "sha256": "0cd82e79abea7a8caf94f7fc77eca290c72ac50ad64c39f4e3fa941bc27f1f19",
+      "size": 205594,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fapality.png",
       "languages": [
         "en"
@@ -3004,8 +3034,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fapix.js",
-      "sha256": "e7ec9e99352d507d50b6b88ddf62d1f653ddcd554183675054a7332268939f41",
-      "size": 195146,
+      "sha256": "294c2b25ec6bdc5e2258fb1e799ce601c76129d058920d834a9d2485761f92cb",
+      "size": 205563,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fapix.png",
       "languages": [
         "en"
@@ -3033,8 +3063,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/filmsforaction.js",
-      "sha256": "fa5f740a40c78b2cc71a9df63deb29bdd5a1c497c8af2a3a177593adc9c7a90c",
-      "size": 195899,
+      "sha256": "e7b9b9e90f0b4b5aa9ab670dea578b3380e5ab5d26a23e8cd0fd01cff5999a38",
+      "size": 206316,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/filmsforaction.png",
       "languages": [
         "en"
@@ -3062,8 +3092,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/filmstreaming.js",
-      "sha256": "cbda26de1390b4a2d3224173af99d5443d1f3972f1f3b5db9d17eb3d3739c927",
-      "size": 195280,
+      "sha256": "a922080d19b2d487357a34b2e4f9b49991c71087c9ef8c27c178ae878887790e",
+      "size": 205697,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/filmstreaming.png",
       "languages": [
         "fr"
@@ -3091,8 +3121,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fivemovierulz.js",
-      "sha256": "1507fb5aa03e24448feaa312472e4baf2ab0ebf053fa367c7c6e7576afb9a377",
-      "size": 195237,
+      "sha256": "3df1fe845662d8425b206f3d79c73a15ab7f8830b9cbd2a33f765d09e8f17752",
+      "size": 205654,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fivemovierulz.png",
       "languages": [
         "en"
@@ -3120,8 +3150,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/flamecomics.js",
-      "sha256": "faaa5a73e2411ccd058fab95d5917c91a7cbf58813c163d6706b31e7af2f1c3d",
-      "size": 195593,
+      "sha256": "66a8e2c9c81e84b4950d7a552870be6cb85b6c9c90dda20f2d26b061eabb7ebd",
+      "size": 206010,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/flamecomics.png",
       "languages": [
         "en"
@@ -3149,8 +3179,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/flemmix.js",
-      "sha256": "6f6f93fa49eff4cbce1720410826365813632fa809bece5c1d037bd2a63bd60d",
-      "size": 195250,
+      "sha256": "fa487280cbc71fe9ac3b856f6b987a3e2ba9480eb14a7879d8e8ff521ab21f33",
+      "size": 205667,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/flemmix.png",
       "languages": [
         "en"
@@ -3178,8 +3208,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/flixtor.js",
-      "sha256": "fa70a9cd06c4680a6144fc73220ad83f7849fcd44e87fab8d392a5e030567b0d",
-      "size": 195212,
+      "sha256": "e825ae3c43f01ec436e8bd0f88bf13089f19fadec959cb1a2d5f6317454a1de1",
+      "size": 205629,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/flixtor.png",
       "languages": [
         "en"
@@ -3207,8 +3237,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fmovies.js",
-      "sha256": "bf17979ec8b9431c248a3d57378870f0a0f9f80dfea8ca35651ce03ae717ca4c",
-      "size": 195207,
+      "sha256": "199a8050c9ad9193c6e2548980eb63021fac3d75e25944398c92004d7685bf50",
+      "size": 205624,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fmovies.png",
       "languages": [
         "en"
@@ -3236,8 +3266,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fmovies24.js",
-      "sha256": "a31e5bcf092cbf861f4220e463b2081d5add3a1f10d24f51c9687864d9899be3",
-      "size": 195233,
+      "sha256": "df796fc9863b96afdfbf382ae701a5cc3c4c12b67bd5c99bc6a7a8ef6f6d5b9f",
+      "size": 205650,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fmovies24.png",
       "languages": [
         "en"
@@ -3265,8 +3295,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fmteam.js",
-      "sha256": "7f89f02eab948f8d3e2a21702e0b51f997fbdfdc1a5aa6553430c0bce0f6d1ce",
-      "size": 195178,
+      "sha256": "1240c7378e563a155ec58d3e103f596332e73cac1624a3c7582611cac04cfd9e",
+      "size": 205595,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fmteam.png",
       "languages": [
         "fr"
@@ -3294,8 +3324,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fourkhdhub.js",
-      "sha256": "007a38ff9001c322e0e833e1b82cf69da992562f4507a964dc837e1d080ae71a",
-      "size": 195770,
+      "sha256": "ac3087bc2196fd55477d19e72df24e2f11760941e3a0018999108ca6edaae0e4",
+      "size": 206187,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fourkhdhub.png",
       "languages": [
         "en"
@@ -3323,8 +3353,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/freemusicarchive.js",
-      "sha256": "ed696cd0ad85aed9c096e8db10e0e497e9a2b9cc77201a085f2094ffed9ae731",
-      "size": 195329,
+      "sha256": "57fb54f4e80d794485f721b25e92fe50b8f1170040c11702fb962cbe5d5edae4",
+      "size": 205746,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/freemusicarchive.png",
       "languages": [
         "en"
@@ -3352,8 +3382,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/freedocumentaryvault.js",
-      "sha256": "12ffc0291c16b9fe8941fa3c42d8c39367d96f35663d1cf72bb5d991565c18e4",
-      "size": 195462,
+      "sha256": "78aa77e45751518f8f1d026839ad9bf22cab7d5e10a988babcf00786c683f215",
+      "size": 205879,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/freedocumentaryvault.png",
       "languages": [
         "en"
@@ -3381,8 +3411,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/freepornsex.js",
-      "sha256": "970e2c6d198348e4461d2bf7ea2fcd93b2bd6f9f2e4b16b181cf4b8d3d8a5ee0",
-      "size": 195169,
+      "sha256": "78ddeb458a4b689762a49730af1600e0f41cd3d32c3c1a99316ee53698a613ea",
+      "size": 205586,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/freepornsex.png",
       "languages": [
         "en"
@@ -3410,8 +3440,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/freepornvideos.js",
-      "sha256": "c500ef3e48c4e2ae62515a9adc2247e42362c52f2f2b484c0d2f4af17b82a6e5",
-      "size": 195373,
+      "sha256": "80d9e151984a81ec724114cca33b1dda8eb115027a42c351240dee669f9664d5",
+      "size": 205790,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/freepornvideos.png",
       "languages": [
         "en"
@@ -3439,8 +3469,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/freetube18.js",
-      "sha256": "fec1fe722fd294f7800a3454fe033d3dcfcdb5f9a900fb3986a23a8ebaa7bf5f",
-      "size": 195517,
+      "sha256": "e33b0e3a15fd0c2d2aaf01e3cf037e260ed06b31ede1c4728868a52763e0c02f",
+      "size": 205934,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/freetube18.png",
       "languages": [
         "en"
@@ -3468,8 +3498,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fsonline.js",
-      "sha256": "2e126ca2549cd71f0462b7a6fc70de75bd0bd701d79c21446ac9f9b363bdb964",
-      "size": 195208,
+      "sha256": "3e4e6d79eda0b4409fab3de10edfa555e6186887f89bf458a4808b0bfd78f071",
+      "size": 205625,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fsonline.png",
       "languages": [
         "en"
@@ -3497,8 +3527,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/fullhdfilmizlesene.js",
-      "sha256": "aa46f73d8fb09eedee8e3c3bc3ba2af975d37a89b42261eac1ab3dfca173354b",
-      "size": 195725,
+      "sha256": "cd9662387d1782792648a28fe464d0e3310a5258458bd6fb9a370e97d3f9f8ef",
+      "size": 206142,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/fullhdfilmizlesene.png",
       "languages": [
         "en"
@@ -3526,8 +3556,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/gdriveplayer.js",
-      "sha256": "e19c3a7b5de1f0e939e7e7e173ec6b1f599da7faec442228044d0dd2e7ff2b39",
-      "size": 195241,
+      "sha256": "38086a69d37a191e8d196d7ce3d90b44d4da3c81f8dd5db5551ffb69379a9c9d",
+      "size": 205658,
       "iconUrl": "https://www.google.com/s2/favicons?domain=database.gdriveplayer.io&sz=128",
       "languages": [
         "en"
@@ -3555,8 +3585,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/gomovies.js",
-      "sha256": "c293df71054040bb5896e4d31ec4fa5f12b3763e1df21a5820f8aaf45d7956a1",
-      "size": 195219,
+      "sha256": "edd55440d42074b4d70ae9949e41e12f242f63a9d7da3ffcb2da69fe6e07b9f3",
+      "size": 205636,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/gomovies.png",
       "languages": [
         "en"
@@ -3584,8 +3614,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/goojara.js",
-      "sha256": "3ffde9e6e60c88d163ce92992eb9181e62ccd14cc35d792b66d97ec521250240",
-      "size": 195667,
+      "sha256": "db88ceee11c3716ddf465f16a5bfd406e736b0f6f5b9ce39627a50f8f9951f86",
+      "size": 206084,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/goojara.png",
       "languages": [
         "en"
@@ -3613,8 +3643,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/gotaku.js",
-      "sha256": "32d451476c15720ac9183acaa7981d3ac250c7180479b59d11989c54caa41a24",
-      "size": 195166,
+      "sha256": "e7fb995a17e5861ce02f80dfe72dfccc74b79ce88fe00916335f88e9f3892041",
+      "size": 205583,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/gotaku.png",
       "languages": [
         "en"
@@ -3642,8 +3672,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/gowatch.js",
-      "sha256": "b519d7979e7bce37ac064b33a02b0767884e7cd83790ab71f3350c6cb55d8b5c",
-      "size": 195220,
+      "sha256": "c62e0166a75136ac08e48edce612e7496a1d7166cd84ba45d12e6f5ee9ea480d",
+      "size": 205637,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/gowatch.png",
       "languages": [
         "en"
@@ -3671,8 +3701,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hahomoe.js",
-      "sha256": "8dff035ce05792fde8ea76cb36c64d1d255795c4ed6ef9bf4fe0a4ee07fb77ef",
-      "size": 195277,
+      "sha256": "52490e1f22a6db2bc756c5559d970ce8a7a49673dc015e6cab7304cf673458ef",
+      "size": 205694,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hahomoe.png",
       "languages": [
         "en"
@@ -3700,8 +3730,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hanimetv.js",
-      "sha256": "1e8e4c009c3ecbaf0e062b68d8da7737286603de515bff3a422f5a5158467807",
-      "size": 195736,
+      "sha256": "5033cce86b0dde4bb0058da9afc314c10245f6d5a3fe5e95018fee9c65c7b5dd",
+      "size": 206153,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hanimetv.png",
       "languages": [
         "en"
@@ -3729,8 +3759,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/happy2hub.js",
-      "sha256": "98d42a522cb30fe4cf42c3d613fd0b2299dacf96a21c00c0c271a7a13a526834",
-      "size": 195240,
+      "sha256": "6a658310c316c13015a831713f734fd957b9c4feae27c7f75e12bca8e325ce86",
+      "size": 205657,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/happy2hub.png",
       "languages": [
         "en"
@@ -3758,8 +3788,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hclips.js",
-      "sha256": "b9eaa089d0541a6028727d4f0479a5799e784d7112d606ba64be0915e6321e56",
-      "size": 195177,
+      "sha256": "70c08b4e5e3339d8eed4bb90fc0e9b6f4d793d07ba5b1a2842a3165357991f93",
+      "size": 205594,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hclips.png",
       "languages": [
         "en"
@@ -3787,8 +3817,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hd21.js",
-      "sha256": "0e048fa11626073cc4079923edbc69185139ab64259a7f4befb9bdd453ae7aa8",
-      "size": 195179,
+      "sha256": "dd5ff1bb3de1e31346c714b8012b5b19d1ae8225a1ee238810fd06c4a5262900",
+      "size": 205596,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hd21.png",
       "languages": [
         "en"
@@ -3816,8 +3846,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hdabla.js",
-      "sha256": "72de05a29d09ea1c231b4c6c64b818fe30b5718d0ae6b41e3dcb68d61cbfc438",
-      "size": 195215,
+      "sha256": "93a53458e9d2d2a0b0736ed6c5d42984df9e4a0fbc58c4d43bc5df34d2cfd200",
+      "size": 205632,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hdabla.png",
       "languages": [
         "en"
@@ -3845,8 +3875,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hdhub4u.js",
-      "sha256": "7540dac28f8315beef3d67837bc6f26799f3bcfd14b1d2ec337dad103c838de5",
-      "size": 195199,
+      "sha256": "3fbb3ca976fdc8e2bd0da650e961e7224305223930e3075da426ab726c891822",
+      "size": 205616,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hdhub4u.png",
       "languages": [
         "en"
@@ -3874,8 +3904,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hdmovie2.js",
-      "sha256": "b7f89e2b9d14f4f9de134e21432c3bf225269e7d53e2a51f877ec72ef3cac219",
-      "size": 195201,
+      "sha256": "42fe9bd44248344ae1c282fc1cbb03114c2f75bd351f7cce4358c2cc77938e14",
+      "size": 205618,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hdmovie2.png",
       "languages": [
         "en"
@@ -3903,8 +3933,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hdsstreaming.js",
-      "sha256": "64897ac6b964f37ebd4b745b8d062455818ea0603bc7a7ad9b758c9e8f009ab3",
-      "size": 195203,
+      "sha256": "206c0bc4407c72779a764707a5c867001c42e0ded7e254c40509ca1572a17344",
+      "size": 205620,
       "iconUrl": "https://www.google.com/s2/favicons?domain=on4.hds.quest&sz=128",
       "languages": [
         "fr"
@@ -3932,8 +3962,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hdtoday.js",
-      "sha256": "0df4205da32ed46d6900517c58756193128e2d932de68549a36203b37b9ae9e3",
-      "size": 195196,
+      "sha256": "1be33a73893d824cb0c13c31e6a45c6c8ff014fbd7c81d28c318bbbe15b4d15a",
+      "size": 205613,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hdtoday.png",
       "languages": [
         "en"
@@ -3961,8 +3991,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaibear.js",
-      "sha256": "6e9f73163052fe015d29d73e2c8ac616048d15b01886df8bcde0f8d56b80135c",
-      "size": 195672,
+      "sha256": "126a4832100b23324e516ccde5d3f397fac6b6007eed364ec7d33fda111f9fcb",
+      "size": 206089,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaibear.png",
       "languages": [
         "en"
@@ -3990,8 +4020,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaibee.js",
-      "sha256": "dcff73093b7848f782c79b1802400e2c6c73014ea9d8a278f6fa74f06bfb0f2e",
-      "size": 195739,
+      "sha256": "5d295c87492be192f02eacda183fef28158535cc972f616f69c847a9b9536da2",
+      "size": 206156,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaibee.png",
       "languages": [
         "en"
@@ -4019,8 +4049,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaicloud.js",
-      "sha256": "d6b5517b6b5383547124476312f53c901c3934028ced17b12b0966bdf70685c5",
-      "size": 195831,
+      "sha256": "3359737af58be502dd93f8284785beb06f73e701a78b18d16f76ca32843849bc",
+      "size": 206248,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaicloud.png",
       "languages": [
         "en"
@@ -4048,8 +4078,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaidude.js",
-      "sha256": "5866c62af1ef4568397ae77cba4570bda7c4428dcb1bdf49e568d60da20048ff",
-      "size": 195663,
+      "sha256": "dde7bdcb1b23d9393b5e0f39f1b2f8db71aec103269bc3a6ce0914079efc4a29",
+      "size": 206080,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaidude.png",
       "languages": [
         "en"
@@ -4077,8 +4107,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaihaven.js",
-      "sha256": "f2af6c00b7eabd29b248739c07f874d5671c8ef20edec7677d5b6701f773019f",
-      "size": 195670,
+      "sha256": "4ac507eb7c35549b656fed958ae0911988c98ebb3f0f088065f9136aceb26a75",
+      "size": 206087,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaihaven.png",
       "languages": [
         "en"
@@ -4106,8 +4136,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaihub.js",
-      "sha256": "134b480f9c72531748e5c79a741caa2f726edcce7be913f3902519303b0996e2",
-      "size": 195645,
+      "sha256": "b46f7bbe53a9d0128d15bec0449f901ea579f9821152a27e0359bb27754a58c5",
+      "size": 206062,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaihub.png",
       "languages": [
         "en"
@@ -4135,8 +4165,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaiking.js",
-      "sha256": "0136981b5f70d0b20e1b6f3193c13a6604b4f827513d9f5dce8a792b6090c3fe",
-      "size": 195645,
+      "sha256": "2d1d998e04c1e4dd76ea42c48740e8efa4c9f3df08654cc255dbf01980d0ad74",
+      "size": 206062,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaiking.png",
       "languages": [
         "en"
@@ -4164,8 +4194,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaimama.js",
-      "sha256": "e00dfe4ab730a85626a7ff60f38be031a2eed30a95af92bfa7e199c31765ab6f",
-      "size": 195744,
+      "sha256": "1e57a2307db133af33515d8da0c152efdf0eb1d2e0cfca6eb249de45ce7ef2c2",
+      "size": 206161,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaimama.png",
       "languages": [
         "en"
@@ -4193,8 +4223,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaimouse.js",
-      "sha256": "6d207289d036e6f918f576b6c5fda724fbe2f47aaea906d4ff44f1d536889e27",
-      "size": 195212,
+      "sha256": "7f5fc07aa2d29985f6655119e6834c6a0452bc5a29dba04292b1331dcd46bab4",
+      "size": 205629,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaimouse.png",
       "languages": [
         "en"
@@ -4222,8 +4252,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentainest.js",
-      "sha256": "cc2be7611ba71717542e992306d52fa81512235a2c868151365f3adac2986efe",
-      "size": 195192,
+      "sha256": "ae311a5ddff6147104120b7e768a3132e8b6e3d975eadeb74cc80136d58475de",
+      "size": 205609,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentainest.png",
       "languages": [
         "en"
@@ -4251,8 +4281,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentainexus.js",
-      "sha256": "d26669f36e322f2b88a8b291b0dbe4a8ac29e4dbcd5e8f62948f78ac38450843",
-      "size": 195146,
+      "sha256": "7f79f0fddc4797a6c02afb52b0405f87f6f7549c3748fbe3fbfffec561489784",
+      "size": 205563,
       "iconUrl": "https://www.google.com/s2/favicons?domain=hentainexus.com&sz=128",
       "languages": [
         "en"
@@ -4280,8 +4310,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaiocean.js",
-      "sha256": "ea229c7564d352e487e54e08f92d4e688edfd6d72b22bdabd63098e29150d1b2",
-      "size": 195532,
+      "sha256": "bec48a34f0d8a2ec26b4ef027ca2ca414ccfa3e355040bb87fdc583a65d5a99a",
+      "size": 205949,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaiocean.png",
       "languages": [
         "en"
@@ -4309,8 +4339,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentairead.js",
-      "sha256": "23d96109640e14143e520873f85ded13386dacfc4ff1231cba5079fdf2664c18",
-      "size": 195178,
+      "sha256": "550cfdcb658f849f46480a970dcdf3a9187581fbd5d6b2614888084eda884e72",
+      "size": 205595,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentairead.png",
       "languages": [
         "en"
@@ -4338,8 +4368,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaisun.js",
-      "sha256": "1941e61c780f71d240281d362d7d7ac4df8ccf5b7595423862c374b3d7d0a2a6",
-      "size": 195710,
+      "sha256": "bb9cba99159077765d293c223413c22cb58df36d27c07948304b1b7e8105f547",
+      "size": 206127,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaisun.png",
       "languages": [
         "en"
@@ -4367,8 +4397,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaitube.js",
-      "sha256": "b27f486554497b3c8a67091a0c7928b9c185325c278b5519da6bfb7ba4b2c86d",
-      "size": 195740,
+      "sha256": "27fddad07cbf4b2904e0477c170407c087f694d2f2dadcb35ed3e216ffd08bb6",
+      "size": 206157,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaitube.png",
       "languages": [
         "en"
@@ -4396,8 +4426,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaitv.js",
-      "sha256": "91cfab03b7db83e31b54a41f5b36a7d87b6cf8afec9320947b28d7ed9778f6b3",
-      "size": 195676,
+      "sha256": "9e1f2112324d8707d862526ce5f9e82b826153cd139e787225c364f12aba6409",
+      "size": 206093,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hentaitv.png",
       "languages": [
         "en"
@@ -4425,8 +4455,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hentaiwave.js",
-      "sha256": "fd33bc084bf671c95fad4d9a8b4f9928d7de113fd35eaacbce022221889bb7a1",
-      "size": 195146,
+      "sha256": "dd52f695135b2703e439258881d0c58314ae583ada9d70cf55b5162ad7eca9fb",
+      "size": 205563,
       "iconUrl": "https://www.google.com/s2/favicons?domain=hentaiwave.top&sz=128",
       "languages": [
         "en"
@@ -4454,8 +4484,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hindmoviez.js",
-      "sha256": "984574e95e711b5ead6d4fe9267d3f21f3d9c261a70eefea6a50f28c0dd70396",
-      "size": 195256,
+      "sha256": "d0afbfcb830d432390337c198b3c68978d33ba54a8d0c0e12a786c1a8fb77ee2",
+      "size": 205673,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hindmoviez.png",
       "languages": [
         "en"
@@ -4483,8 +4513,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hitomi.js",
-      "sha256": "66219037d75e8626954b93da05c7e73876ccb8bbd7e614e72a74abcb34fac19b",
-      "size": 195189,
+      "sha256": "3a3eb28dbaee6f12d86bdf21552524d53fbfc5e4707324f390c83a5c5bf7d7e4",
+      "size": 205606,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hitomi.png",
       "languages": [
         "en"
@@ -4512,8 +4542,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/horny69.js",
-      "sha256": "0f44e5a34261edb19fcf4f336cddea36ccbebde9a0d437c9a93430bbe00efa76",
-      "size": 195746,
+      "sha256": "d28277bb263d3be2f7e15d94dedfbf80da8c0edc090436bea826e1c61797cc84",
+      "size": 206163,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/horny69.png",
       "languages": [
         "en"
@@ -4541,8 +4571,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hotmovs.js",
-      "sha256": "83c253c55befdb7665130a7cc3af7ac0d45f8e110e849eb4157b2444e816f498",
-      "size": 195192,
+      "sha256": "eac6a1476378bef686a49c53535783549414fb893a956339cb7229ada536f1b3",
+      "size": 205609,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hotmovs.png",
       "languages": [
         "en"
@@ -4570,8 +4600,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hqcollect.js",
-      "sha256": "14b04f869c1392ab8a000a402a18378e0f6c2fa58b29584d0c4a2b8f9302f18d",
-      "size": 195193,
+      "sha256": "7eb8d102b0d02c96afa766db3189840e001c34c05f0d28884c643ae9cfcf0037",
+      "size": 205610,
       "iconUrl": "https://www.google.com/s2/favicons?domain=hqcollect.com&sz=128",
       "languages": [
         "en"
@@ -4599,8 +4629,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hqporner.js",
-      "sha256": "437c6d5e8dcfa27cdf4c7be9d9472d64fd9eb235e90e7f850364aab77c6f689c",
-      "size": 195157,
+      "sha256": "35c82116eb080e32b1533d2371b086e11c74d7237ecd5dd97262211ca0e9e4e1",
+      "size": 205574,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hqporner.png",
       "languages": [
         "en"
@@ -4628,8 +4658,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hstream.js",
-      "sha256": "57e95cb33c38110cdbaf24eed9c7a23e1e40ed79774237bd07f152fc81e8a903",
-      "size": 195845,
+      "sha256": "3fbbaeb2038567e4a36d50e89c1c73aebf03775491f62e9b2a0ed5dd87bec1b6",
+      "size": 206262,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hstream.png",
       "languages": [
         "en"
@@ -4657,8 +4687,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hurawatch.js",
-      "sha256": "df95f8f21543f4ce977cdae3e0a0b43cd8445cbed88a7bbef6a896f5970c9243",
-      "size": 195210,
+      "sha256": "546bc15d5af7d943f661ed90841540da919d6fa67ed7cdb270a629761dda1051",
+      "size": 205627,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hurawatch.png",
       "languages": [
         "en"
@@ -4686,8 +4716,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/hustler.js",
-      "sha256": "24223713ebea99949329da95b0b9b15c4f2c55877e0790b285cbaa9564433a11",
-      "size": 195812,
+      "sha256": "554155b6338a877ba4b326c1ce5718d82145b63c70127bfff15988ef4aefa2fa",
+      "size": 206229,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/hustler.png",
       "languages": [
         "en"
@@ -4715,8 +4745,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/iceporn.js",
-      "sha256": "4ba466bc911c0bfa2b559623fd6e297d802d73bf757866a933a40ef9914a937b",
-      "size": 195151,
+      "sha256": "27ac5b3865de6413e84d13d90f1e0fed868c7ac02df768157e59c9afa05fe79e",
+      "size": 205568,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/iceporn.png",
       "languages": [
         "en"
@@ -4744,8 +4774,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/idlix.js",
-      "sha256": "b7780e5b247115b4f0212d937a20808a14bbbd53a8425602eba46ada8ac68250",
-      "size": 195147,
+      "sha256": "2a3b97730999b485149921e14052b807ff0f1999900a4865126076bbbdc8b736",
+      "size": 205564,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/idlix.png",
       "languages": [
         "en"
@@ -4773,8 +4803,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/ivi.js",
-      "sha256": "5ac13330e0554b3411451fc7f0d5344548a3562f071c28294b7107577b09f6c1",
-      "size": 195259,
+      "sha256": "bfa569ad7b505fed3e1a000c44c3b3484d4eaecc26bfb9f76052b4b69c4e1580",
+      "size": 205676,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/ivi.png",
       "languages": [
         "en"
@@ -4802,8 +4832,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/ixiporn.js",
-      "sha256": "9c6ab36c8e138791f0e3882ab414095caa4b2cdbe9d3fe537779d2dd188b007e",
-      "size": 195732,
+      "sha256": "9cac162550dbe7cfcd814149ee2925b7748df08b706b30b373243f0f8e714613",
+      "size": 206149,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/ixiporn.png",
       "languages": [
         "en"
@@ -4831,8 +4861,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/jamendo.js",
-      "sha256": "b7fa0de8339480c15b404bd72736c13e36be883e85d361b2ab243cc9c0166053",
-      "size": 195194,
+      "sha256": "8098faada08d84468502a5594148e62c70d6cd7a00ddde4f1b1d464ebf591058",
+      "size": 205611,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/jamendo.png",
       "languages": [
         "en"
@@ -4860,8 +4890,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/javguru.js",
-      "sha256": "b32f3eaaf348fd1370dadf9deb60ae291a827374ccddfb8583ac29204484f064",
-      "size": 195604,
+      "sha256": "6aa32fc5f0f8605b37d63bb9798b2c07018967eea469791b1d5dd69742bbb921",
+      "size": 206021,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/javguru.png",
       "languages": [
         "en"
@@ -4889,8 +4919,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/javhd.js",
-      "sha256": "f7a9189ebfdffa2bece3887b5d5d984e529582f7ef5f372ec27491b23a95362f",
-      "size": 195146,
+      "sha256": "6eb0077ca7d0e6b7efc8610b61f5346f47d1f2afaa9a0ad22b72048534bd1d03",
+      "size": 205563,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/javhd.png",
       "languages": [
         "en"
@@ -4918,8 +4948,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/javmost.js",
-      "sha256": "a18db3e3b54b0cd0bb10b742d6a34ea41f2f1462d5e846461575ea26fa4570dd",
-      "size": 195666,
+      "sha256": "bcb4c72b6ca12c1bba9a77a2586fd0412554c38e1d61e007f4008c7b552b66e2",
+      "size": 206083,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/javmost.png",
       "languages": [
         "en"
@@ -4947,8 +4977,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/javsb.js",
-      "sha256": "ae551058ee4eefea4275128d232075500cba30ed0fb81e8648b335f5a3535665",
-      "size": 195118,
+      "sha256": "0d0b171fc694c3999eace8851df46c726fc0de8f9e77e4014c308cc3a0945fd1",
+      "size": 205535,
       "iconUrl": "https://www.google.com/s2/favicons?domain=javsb.siavav.com&sz=128",
       "languages": [
         "en"
@@ -4976,8 +5006,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/javseen.js",
-      "sha256": "2eb95ab9fcc4898db2b480d43f9f18bd38f575b300fc7bc649bb1e80440dfea2",
-      "size": 195630,
+      "sha256": "af6ece0392a350db5e158fe74c3d9426fb4d85988753af0cb43c60b0ca298451",
+      "size": 206047,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/javseen.png",
       "languages": [
         "en"
@@ -5005,8 +5035,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/jizzbunker.js",
-      "sha256": "e3bbb4672aa90a551dd5fd2d7e8a88b41127c474211d32f1c887af08f1027107",
-      "size": 195253,
+      "sha256": "ab31fbea2a0dd0884cbaad4fa00f447d74db3f6d521c3c7413ce4d9af982479d",
+      "size": 205670,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/jizzbunker.png",
       "languages": [
         "en"
@@ -5034,8 +5064,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/julesjordan.js",
-      "sha256": "e902c1810ab2557f98e41edabd7b73ddc9faec70b89955271216e1650f5fb38a",
-      "size": 195279,
+      "sha256": "16cc4007946196b7d3d7d74fc41ba0ff008ddf3abb64f040c06d372945229f22",
+      "size": 205696,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/julesjordan.png",
       "languages": [
         "en"
@@ -5063,8 +5093,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/justwatch.js",
-      "sha256": "2cd92890a569e42e5b0b432c93f2f36816ba38e12fa7f56aff27b10f2fdf22d7",
-      "size": 195635,
+      "sha256": "02e63b386c2fd37689c0f13a8fdc19dc3d6655d980429644c9e0710e404924a8",
+      "size": 206052,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/justwatch.png",
       "languages": [
         "en"
@@ -5092,8 +5122,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kalite18.js",
-      "sha256": "18b5b09f132f9be8bbefc12125a176cfdec93df7a8821f8fcaf2d46e6b4c4876",
-      "size": 195760,
+      "sha256": "3cf49087edd566b65e826a049d6c045190ec6950eaecae312bbe1a86dcb8b32c",
+      "size": 206177,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kalite18.png",
       "languages": [
         "en"
@@ -5121,8 +5151,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kanopy.js",
-      "sha256": "9f7b8904f6f3279f08dca262f85554d6ea84bf7ecb81245b0673ce1a36e15f6f",
-      "size": 195189,
+      "sha256": "48ebc880de6193919c9b10fc48a2223a8ce25a80b822f6d4163a0d516bf5832d",
+      "size": 205606,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kanopy.png",
       "languages": [
         "en"
@@ -5150,8 +5180,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kickassanime.js",
-      "sha256": "226e13f8cfde336345474026e813496f436b3b3069472dfcba933cd324a034eb",
-      "size": 195210,
+      "sha256": "3859e35ca108ade877c9c60cfc089aee234ce69cf0db3d562460c348bccd2eff",
+      "size": 205627,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kickassanime.png",
       "languages": [
         "en"
@@ -5179,8 +5209,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kissanime.js",
-      "sha256": "5ff6dcf2d9c5121832eac4a07c28305fed26b30804140e45bc74d8225048b47f",
-      "size": 195300,
+      "sha256": "656c51805a2ec13ac87156824c86c0942bb90418c598a32908c731538f38648e",
+      "size": 205717,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kissanime.png",
       "languages": [
         "en"
@@ -5208,8 +5238,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kissasian.js",
-      "sha256": "4503953d7cf5cd8c1adf1370b3fbb2311e59825cb2eaab0ac6ec6009eea1d639",
-      "size": 195791,
+      "sha256": "58e9b46faf1d6d129d794c5c228b3b55cb698e5c0c03fb149b6635821489f595",
+      "size": 206208,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kissasian.png",
       "languages": [
         "en"
@@ -5237,8 +5267,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kisskh.js",
-      "sha256": "b0098ea2f88f4b485f79b57ec442ea849b56c06bfc6e6efb0a1511df82ef27b7",
-      "size": 195173,
+      "sha256": "b6f64c7d3048b8a86356c8944d642d7bf48972c1fd1c39cafb991356dc69da12",
+      "size": 205590,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kisskh.png",
       "languages": [
         "en"
@@ -5266,8 +5296,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/kitsu.js",
-      "sha256": "90c14b015c991c5a7f4bf633707e7e023b1527d7ced6ac713c0762d3e32bfa4c",
-      "size": 195162,
+      "sha256": "fb56709214b433a74209b4dfd5dfcea650f7a30206a85b50d6befe34c60f1fab",
+      "size": 205579,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/kitsu.png",
       "languages": [
         "en"
@@ -5295,8 +5325,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/koreaye.js",
-      "sha256": "a48e5d073de45b45c69b6c592ef1aa4fa163af1375ec878d1fa53484f2192e3b",
-      "size": 195672,
+      "sha256": "097c52def29df23f32c3ee14037c35606e8964a2579e0e50de420721d9f20d85",
+      "size": 206089,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/koreaye.png",
       "languages": [
         "en"
@@ -5324,8 +5354,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/krx18.js",
-      "sha256": "283f7fb05413e269982af86db9ec043bf28fe66d00c0b87509408351f27f0809",
-      "size": 195534,
+      "sha256": "309c3aa36e5a77453a8c51de19310accda02c93960c2dc7a08775081de1c065f",
+      "size": 205951,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/krx18.png",
       "languages": [
         "en"
@@ -5353,8 +5383,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/lastfm.js",
-      "sha256": "02a8d913085cf62fabe8d0803d95316fa15f0d574b0ae390c4e81c16666dbb0f",
-      "size": 195187,
+      "sha256": "4485d3e60c92d82aa26d0637243cc264bf6bb32572ea5748509b60b014efc6a8",
+      "size": 205604,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/lastfm.png",
       "languages": [
         "en"
@@ -5382,8 +5412,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/latanime.js",
-      "sha256": "7292f3548c6f1d5551b033c005daf32ef8846d44870045d3664f9de98ce95cc2",
-      "size": 195826,
+      "sha256": "efeff533b650eb91483653181e3e92600203c1020aed278f81d79ad5c1d8b43b",
+      "size": 206243,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/latanime.png",
       "languages": [
         "en"
@@ -5411,8 +5441,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/latestpornvideo.js",
-      "sha256": "af8ef2a6bf9cc547e17ba04c969119e3a2404513e699745ed8ea7051f362a7de",
-      "size": 195502,
+      "sha256": "dd63ad65b114ece6886501a3e72a7f0a5ebc535e821dd570149f4b5abe66532d",
+      "size": 205919,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/latestpornvideo.png",
       "languages": [
         "en"
@@ -5440,8 +5470,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/layarkaca.js",
-      "sha256": "c882b5f08c1e5eb04e807f0931e514b69ab254a37f31b95693637bcb10a59a0b",
-      "size": 195167,
+      "sha256": "ba991fdafedc80735ea865fec28ff6bfe9076ab84da71a72a0e296710de4cecd",
+      "size": 205584,
       "iconUrl": "https://www.google.com/s2/favicons?domain=tv2.layarkaca21.dad&sz=128",
       "languages": [
         "en"
@@ -5469,8 +5499,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/lelmanga.js",
-      "sha256": "ef0fe26d92555a524ce2b373a828c5f6bec599f731e233072a2801eb9051316a",
-      "size": 195223,
+      "sha256": "0e719e7f499c100e98c46591d3fc94c55e6c843b9f91fb23ea7438595d948eca",
+      "size": 205640,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/lelmanga.png",
       "languages": [
         "en"
@@ -5498,8 +5528,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/livetv.js",
-      "sha256": "290eab03e12eda153a5228ad6e4005bc120fc44e0345a7c8f2ff7ae75ef95b61",
-      "size": 195322,
+      "sha256": "8d7af78d397249f46ab68ade39273c03dbb599b2be5396bd5d133b7c472150be",
+      "size": 205739,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/livetv.png",
       "languages": [
         "en"
@@ -5527,8 +5557,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/lookmovie.js",
-      "sha256": "eb2f65a16c223eb2bbb44fb97b90987d9ac71c3ac37c1c74c5abb7a88b70bf4c",
-      "size": 195207,
+      "sha256": "8242b0bc94fdc25052b33f9f457eee430126e6789b48f9a9c8e6002d33ec9d22",
+      "size": 205624,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/lookmovie.png",
       "languages": [
         "en"
@@ -5556,8 +5586,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/m6plus.js",
-      "sha256": "83851c786ea92072940abdd46c91cd272ac1fd10197d301b0e067d9d489fada6",
-      "size": 195688,
+      "sha256": "69732e27ece3b218aa13fc5564f442ae36643c5f223dea72a55a4ee4e2f63f25",
+      "size": 206105,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/m6plus.png",
       "languages": [
         "fr"
@@ -5585,8 +5615,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/ma-playlist-tv.js",
-      "sha256": "c426282ccc1204aa75ecf7a265b2a900ff9b87c87fe2379be3e1040e65836fc7",
-      "size": 195331,
+      "sha256": "9f627762c8a36cbafaf454395ce14ffc1a1958774b78bfa555c3d5cd33155bc8",
+      "size": 205748,
       "iconUrl": "https://www.google.com/s2/favicons?domain=n6603.x.nplay.info:2082&sz=128",
       "languages": [
         "en"
@@ -5614,8 +5644,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangabat.js",
-      "sha256": "d7d5da7a48d8e52176b7d76af7f4a0b824022be8747c5afbfe25d2fddf4097e8",
-      "size": 195591,
+      "sha256": "3278091ee625a9f0c5bd47a3c8e13e749bebc3bec960bc1bb79284fb4e9f3b29",
+      "size": 206008,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangabat.png",
       "languages": [
         "en"
@@ -5643,8 +5673,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangabox.js",
-      "sha256": "0862f4de88b680ac8159000ee60aabf5379a222827acfd1b8172ba20ab6ed232",
-      "size": 195228,
+      "sha256": "8f7189abbdfd0aad1613fe4b9db9484b8290e0a87b81c4e3297077d1643ab2e5",
+      "size": 205645,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangabox.png",
       "languages": [
         "en"
@@ -5672,8 +5702,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangadex.js",
-      "sha256": "7dc6e39b463abd9136c644e8e8da669eab88104c56a5b40b037b3a1a70e7e6f0",
-      "size": 195219,
+      "sha256": "ddc38f549bc5d0a46cbb4831b012684f196a0fbc5b24e541bf7c1941af6a4a99",
+      "size": 205636,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangadex.png",
       "languages": [
         "en"
@@ -5701,8 +5731,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangafire.js",
-      "sha256": "912e03d7beb42bb5cc615f6371fb889f1251af20445f8774667199da82db7fb6",
-      "size": 195226,
+      "sha256": "f9f801d8c7211f145d66a3cf409d2529176b4376f092d503a30f572c36babbdf",
+      "size": 205643,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangafire.png",
       "languages": [
         "en"
@@ -5730,8 +5760,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangafox.js",
-      "sha256": "7fa3119c5c09fcc7484f0753baa7ba1dfb3485e5ffd3176ef2ab77d2fad91bb6",
-      "size": 195204,
+      "sha256": "70c1f021e89115057b86354dbe8fedf0f500cfd40558fca6199826322ff71b27",
+      "size": 205621,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangafox.png",
       "languages": [
         "en"
@@ -5759,8 +5789,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangago.js",
-      "sha256": "4a5e9f2a30c417bc4d4231bf364c08182eee1623492fe8c06416fcedcaf8b2de",
-      "size": 195785,
+      "sha256": "a8025471bdba769a8edd870f7fc960b46baf1416743228a83b0883f4af77cdfb",
+      "size": 206202,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangago.png",
       "languages": [
         "en"
@@ -5788,8 +5818,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangagoat.js",
-      "sha256": "897551ef907b1d17b2517a011f937fa51289fb2a23feb0545d44e02c68856074",
-      "size": 195254,
+      "sha256": "50ac86db2ee3e3e04eae7cd8b3aacbe1ec0813f1c3b5c533f9fc859dc08a0d10",
+      "size": 205671,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangagoat.png",
       "languages": [
         "en"
@@ -5817,8 +5847,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangahere.js",
-      "sha256": "6d54f1231e6ca78764c80770d79bc22c32907e6729b06824018d5e4d75242915",
-      "size": 195700,
+      "sha256": "a49bfd5afd153fd528de6d2ec2e4fd80cc1b22d55cc776bdfaf0d642499d6dd7",
+      "size": 206117,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangahere.png",
       "languages": [
         "en"
@@ -5846,8 +5876,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangahill.js",
-      "sha256": "5cbd37c272dfc09cebfb8cc6b9badc8a8eab4b74ebb401b9601c3fb50b60e726",
-      "size": 195253,
+      "sha256": "e7e2cd8925e4b70fa5eaeb7ed1b00aa41f274ffb4b6e5d707b0e93fbe88fe397",
+      "size": 205670,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangahill.png",
       "languages": [
         "en"
@@ -5875,8 +5905,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangakalot.js",
-      "sha256": "c3ab142253036bcb5c0ad24d40b6e6387ada5be9872c30f16dc76fe0f0a35102",
-      "size": 195728,
+      "sha256": "16796c5998ff7fe39479124de14293ea0536a7265f32af95ee862bb931d8b8c1",
+      "size": 206145,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangakalot.png",
       "languages": [
         "en"
@@ -5904,8 +5934,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangakawaii.js",
-      "sha256": "0de165dd45824c7fe6b82f9d74311840a10f6649c5f24acc988f642644552b88",
-      "size": 195262,
+      "sha256": "6d197a39643ff35e3b56039d6a4c222cec0b39703033b9c8256ec46a1fe218e9",
+      "size": 205679,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangakawaii.png",
       "languages": [
         "fr"
@@ -5933,8 +5963,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangaowl.js",
-      "sha256": "c6f0981c14ec62cbae2d74ed57b43fd832cd598314d2fc83b26dce661373f2bc",
-      "size": 195701,
+      "sha256": "d87e642319288b337caf87bf02c29415135b56c6c4d4f429aaa0547ca6cfe345",
+      "size": 206118,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangaowl.png",
       "languages": [
         "en"
@@ -5962,8 +5992,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangapark.js",
-      "sha256": "40a127a7b085a13cc39bcecdb9a975a55c3c93e74fff8165fcf704304a2f0df4",
-      "size": 195697,
+      "sha256": "ead457b45d879310cb73c8a5f91a78beb7c9718c6588aed5eb8beb7869118b25",
+      "size": 206114,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangapark.png",
       "languages": [
         "en"
@@ -5991,8 +6021,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangaplus.js",
-      "sha256": "68af4047886ccfd42f434c0af748c43b1ac75825698b014553877255560ea751",
-      "size": 195263,
+      "sha256": "f4393cebd86bb8cb6d390033241e9dfbdd9173e24f89e2189c1ff867568db574",
+      "size": 205680,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangaplus.png",
       "languages": [
         "en"
@@ -6020,8 +6050,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangastream.js",
-      "sha256": "0428f6884fe904d8e37bf07ad291d19cbd29ae40507276ef9a409066a0577083",
-      "size": 195254,
+      "sha256": "cba2ce675e5f1059f9aeefc82c3b1edf10795709df5f9b7616a2ea3eb9405e40",
+      "size": 205671,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangastream.png",
       "languages": [
         "en"
@@ -6049,8 +6079,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangatop.js",
-      "sha256": "5d21f97f14ef8d7a8a685783cf3969d2f36b9b196583de9ff0dedd402870ece6",
-      "size": 195731,
+      "sha256": "230efc6e267a90dae33436edecf936b697461f8a4aa41c8c15731f3572165010",
+      "size": 206148,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangatop.png",
       "languages": [
         "en"
@@ -6078,8 +6108,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mangatown.js",
-      "sha256": "94a764a1b3f52fb210be330e9dab69754237f63bea41951f3fbfec700caa68f7",
-      "size": 195734,
+      "sha256": "64d1116a460fa6d97f79f0158295a480036138cd73f560519b3992425bb9219d",
+      "size": 206151,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mangatown.png",
       "languages": [
         "en"
@@ -6107,8 +6137,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/maxporn.js",
-      "sha256": "ca241913c599e691ab28abf451c174eb4cf695d240e32083241613af74e454dc",
-      "size": 195653,
+      "sha256": "ddbd4fd2f6410315b5cfcfe4a4580ead96ec916d41f013c0f83a0ba36a3e031b",
+      "size": 206070,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/maxporn.png",
       "languages": [
         "en"
@@ -6136,8 +6166,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/megakino.js",
-      "sha256": "db6e3dbaa68538ca1f610d67c7ddf904d47fe01f7fd900f597c47e4434afba26",
-      "size": 195604,
+      "sha256": "4c60efae25119ea684511fa7ee15cedbb09b277d1e48da840688b408851a0181",
+      "size": 206021,
       "iconUrl": "https://www.google.com/s2/favicons?domain=www.megakino.global&sz=128",
       "languages": [
         "en"
@@ -6165,8 +6195,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/mmsvibex.js",
-      "sha256": "9c6c66620c65f2389b52f69cc4a839b8b6f6bedd0eb9844ffe7a760ab271f291",
-      "size": 195734,
+      "sha256": "026de51f7409fef1d5b4fa7c353a04db5a4f38a2d532de864b94cbd4c702b063",
+      "size": 206151,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/mmsvibex.png",
       "languages": [
         "en"
@@ -6194,8 +6224,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/moiflix.js",
-      "sha256": "a69ec7c5eb12a48c283e003d759cc6a5ca3e03457a45d4a18659142bdd3252bd",
-      "size": 195187,
+      "sha256": "93a5a34ae9086cfec4cd5b26480244120f3979326c5d44af1e68998cfe84a10e",
+      "size": 205604,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/moiflix.png",
       "languages": [
         "en"
@@ -6223,8 +6253,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/molotov.js",
-      "sha256": "06955e38d0ef9035101dc5f4b83e0d0688f6542284e0ee4a29dc506921af624d",
-      "size": 195813,
+      "sha256": "c1f1c9d4535ef583528260800a59d2d681721dbe29367f1799a059bb35b90d44",
+      "size": 206230,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/molotov.png",
       "languages": [
         "fr"
@@ -6252,8 +6282,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/motchill.js",
-      "sha256": "1d8247f4a4f064b0a6f020b845f0a94a9d5a01247f510e8d499bb7d630aff835",
-      "size": 195206,
+      "sha256": "aa90019b36e9de5f320818de2938a518b1b97b194aeae632955c8baf0ce30fa8",
+      "size": 205623,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/motchill.png",
       "languages": [
         "en"
@@ -6281,8 +6311,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/movies123.js",
-      "sha256": "8a75325847c183a77914b23026baa59d01d3e10f58dc0033297b6f4f320d1b8a",
-      "size": 195242,
+      "sha256": "4519e1fe9eff6f389daeb70b1a1159376803eaa8d226e5ef2a95f21f354c141c",
+      "size": 205659,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/movies123.png",
       "languages": [
         "en"
@@ -6310,8 +6340,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/movies2watch.js",
-      "sha256": "74af421e6213356ff16064d7810171364779563b0a864f8fff6667fe1ec8bde4",
-      "size": 195379,
+      "sha256": "e6096fd51c7973f99e99d103326f2701fb197bd265408be37dd2a26b4cf35abe",
+      "size": 205796,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/movies2watch.png",
       "languages": [
         "en"
@@ -6339,8 +6369,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/moviesdrive.js",
-      "sha256": "00a4ca00efbcfb1ee6e08d55639c68376eba1b89f2edf3f47b86701cff454c62",
-      "size": 195242,
+      "sha256": "d656ac60c65275b4411bc2889772430eb4e865f0509fdc46c1ec81f51092e4c7",
+      "size": 205659,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/moviesdrive.png",
       "languages": [
         "en"
@@ -6368,8 +6398,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/moviesjoy.js",
-      "sha256": "82e57a7d79b22f2b725e52b6543a7be2b4577d57ebb6c73d8ecbaf53c56e8cb7",
-      "size": 195695,
+      "sha256": "c15c279a4d3a4015c15d3d0558fc58b59afbe5b25b76ac44788739d6ee2a0c7f",
+      "size": 206112,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/moviesjoy.png",
       "languages": [
         "en"
@@ -6397,8 +6427,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/movieweb.js",
-      "sha256": "e7587bd61b34d6cac90fd224b837dc9b1cbcc6519d584a09d39f1b365ea7cf8c",
-      "size": 195198,
+      "sha256": "82be2737dd3c3a5438f9ed69926e552c39b505432494c86f8c8d4d29facd19f2",
+      "size": 205615,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/movieweb.png",
       "languages": [
         "en"
@@ -6426,8 +6456,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/movix.js",
-      "sha256": "39b6951677ec04e2626f25de176185238718dbb3f2846acf4a6164e0e0978a0d",
-      "size": 195507,
+      "sha256": "616e14465764a24f5ca340a804c7adf3fbf7fdd957d144b400097e45b8a87647",
+      "size": 205924,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/movix.png",
       "languages": [
         "fr"
@@ -6456,8 +6486,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/muiflix.js",
-      "sha256": "c4754b8f937b73cd97d20e0bc107f79c6df9ea5e854bb9843656d159b5955751",
-      "size": 195151,
+      "sha256": "731c147896146c5d70d8b1bade802779779adcc78e140f083d6e3379412004d6",
+      "size": 205568,
       "iconUrl": "https://www.google.com/s2/favicons?domain=muiflix.org&sz=128",
       "languages": [
         "en"
@@ -6485,8 +6515,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/multimovies.js",
-      "sha256": "a825c1a89db8ecb5ebba89572bae9ddc1f554065e2001a63c951213c65361b71",
-      "size": 195802,
+      "sha256": "f8c923c298da7211aece028212be264ed211ca836c3240aab298ea4af70366df",
+      "size": 206219,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/multimovies.png",
       "languages": [
         "en"
@@ -6514,8 +6544,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/musicbrainz.js",
-      "sha256": "ab78f1193d03687880ce5eedb5ea1b1f676a0c0b7865f5558adb85da774ddcb1",
-      "size": 195682,
+      "sha256": "360c602befaacfcca0969fdc6b29ade714488c2fe24ee338580a0396087c079e",
+      "size": 206099,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/musicbrainz.png",
       "languages": [
         "en"
@@ -6543,8 +6573,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/myanimelist.js",
-      "sha256": "d36ad5478c7fde4ddb19fbaefafb07068434a39cf4b7d2bff2f131326624fd65",
-      "size": 195682,
+      "sha256": "cb63d2dab5196f69239b4f6148bbcb9d42a82fbb7754c1fd940de42f5ac33137",
+      "size": 206099,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/myanimelist.png",
       "languages": [
         "en"
@@ -6572,8 +6602,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/myasiantv.js",
-      "sha256": "0f4d78ea3c3ac27b3d388d1192756411a6053c6882ec8838e007c27b0cfc7161",
-      "size": 195727,
+      "sha256": "9e2f974d9d896a925bcb48604c504f11791d7b9876e2f66b06ebfd22ae8d5e0d",
+      "size": 206144,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/myasiantv.png",
       "languages": [
         "en"
@@ -6601,8 +6631,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/myflixer.js",
-      "sha256": "fe3e041dd0a189e4f8a5599f640282d19e000e968e28ceba6c651c93799fca46",
-      "size": 195202,
+      "sha256": "1a1431bc1e79f6020d3505b16195156d0bc8adbf03c54f6651be9ce018498fd9",
+      "size": 205619,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/myflixer.png",
       "languages": [
         "en"
@@ -6630,8 +6660,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/myflixerz.js",
-      "sha256": "f1fc62ca6f1cfd2dbec8b64dccc280d5205ff604cf9fb01d5e08d6b8bd3f5b86",
-      "size": 195212,
+      "sha256": "c5f07f41816834f150a5e039eed9d58ed763affc902da6246ccbbcceecc16641",
+      "size": 205629,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/myflixerz.png",
       "languages": [
         "en"
@@ -6659,8 +6689,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/naughtyamerica.js",
-      "sha256": "84b06da8a9d67cfce7211bbe1d8fa8df2e6f46c7ad03267b6ace37a28a08cd81",
-      "size": 195299,
+      "sha256": "2565c74a9b69136a2c7d68739c75e9ad18e3caef76cae1c55f4bd99397a19a88",
+      "size": 205716,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/naughtyamerica.png",
       "languages": [
         "en"
@@ -6688,8 +6718,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/netfapx.js",
-      "sha256": "3b27821ffb7c0ab255b1b9e25c37ffa06ffb696fae1dbfbf2ed7e9836ddca171",
-      "size": 195216,
+      "sha256": "406471a7fd116b98688a1d585c563a48602f1d06996f4c939f907f470498e531",
+      "size": 205633,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/netfapx.png",
       "languages": [
         "en"
@@ -6717,8 +6747,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/netporn.js",
-      "sha256": "c5699572f73ae9e9bb98d71f015c1f50aebd5b923314c996a0926666e502c6b3",
-      "size": 195653,
+      "sha256": "6293603a4e110a29c0c64a285e8d6ed23eb4d94b39ade695a07da70d541a1089",
+      "size": 206070,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/netporn.png",
       "languages": [
         "en"
@@ -6746,8 +6776,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/nhentai.js",
-      "sha256": "83df64d3a83ee30ea851eae954143db86d967934115fbc6c952d68b2849d1f3f",
-      "size": 195152,
+      "sha256": "9f0da9bd3623670e11f6b24be4f246a555ec842e6c07b47f997ceac72e228fe0",
+      "size": 205569,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/nhentai.png",
       "languages": [
         "en"
@@ -6775,8 +6805,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/nkiri.js",
-      "sha256": "67034d99f60aa2ea429dc1567abac96e44a8e15f4371f47f5aa333e2f1b62b4f",
-      "size": 195551,
+      "sha256": "a2d569b39a32333733a0243518bf1b7c3baa432f7b2e3c0897a2f8b353cce84d",
+      "size": 205968,
       "iconUrl": "https://www.google.com/s2/favicons?domain=thenkiri.com&sz=128",
       "languages": [
         "en"
@@ -6804,8 +6834,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/nubilefilms.js",
-      "sha256": "655f74b52a3898def6e55f73afa8bdd4ef39b2ae6a49a2a9ecdb9d19f690255a",
-      "size": 195239,
+      "sha256": "7f6973db94b86ba8cc8f993a4dea074a792a96140ac1894734acbd94002790fa",
+      "size": 205656,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/nubilefilms.png",
       "languages": [
         "en"
@@ -6833,8 +6863,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/nudevista.js",
-      "sha256": "3ff50dd3b1495a4f2c31db2dd6533a37d9c8529a35a56d3d4b6a7b1af31328c2",
-      "size": 195198,
+      "sha256": "22181b903095bd2a8d4f9f608f8f3418a1257536fe4f51064342f00301e4441a",
+      "size": 205615,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/nudevista.png",
       "languages": [
         "en"
@@ -6862,8 +6892,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/nyaa.js",
-      "sha256": "28fe071c057506409f86cac8ec431f24e9776e1076d1508997485bd55e9841b6",
-      "size": 195154,
+      "sha256": "d60f9693c32254a6343513151af6ba9bd8dd38efbce7d569403f4ccdf01ae1b8",
+      "size": 205571,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/nyaa.png",
       "languages": [
         "en"
@@ -6891,8 +6921,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/obejrzyjto.js",
-      "sha256": "6e702ba89f2906a558090a7de65878788691dbbe08d2be35317524a1b69d36b1",
-      "size": 195199,
+      "sha256": "5524de5d919fbb80d0bc828039345c0a57683992578283b44d41e0c564f608ee",
+      "size": 205616,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/obejrzyjto.png",
       "languages": [
         "en"
@@ -6920,8 +6950,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/okru.js",
-      "sha256": "d778b985337fc230796b6e1d8c092c18ca4af85eed0b61339391e63befddfbff",
-      "size": 195156,
+      "sha256": "da4e75bd2264b716438ad80d229c708dc5f975b749f22fcea98d18cb401d5c4c",
+      "size": 205573,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/okru.png",
       "languages": [
         "en"
@@ -6949,8 +6979,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/onepace.js",
-      "sha256": "5ecd6e61396e071f3e42da3fabd489592e3009498c273197cef5915744a953c9",
-      "size": 195175,
+      "sha256": "ffeb255328f2ce0b587d8a776c2f73fad8ffdbff1228f08cae873a013f785da1",
+      "size": 205592,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/onepace.png",
       "languages": [
         "en"
@@ -6978,8 +7008,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/oneplay.js",
-      "sha256": "044a16b721bea546b3683b6f29c99e46fabe1e02b73bb7a3f2b2df177100cc68",
-      "size": 195210,
+      "sha256": "7855a061d881a9f8260dca0021e1d6fd2a5cf5bf85dbf521bc01a38d867931c5",
+      "size": 205627,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/oneplay.png",
       "languages": [
         "en"
@@ -7007,8 +7037,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/onlyjerk.js",
-      "sha256": "bd16ea6fa4ed884811922397b60c6d3d6e6fda67a0f33cca48abf047b9d113de",
-      "size": 195654,
+      "sha256": "65b5df0f62a821a8dbaccb222b965f674ccf1adb63f713f9ff4c40fc4c49107e",
+      "size": 206071,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/onlyjerk.png",
       "languages": [
         "en"
@@ -7036,8 +7066,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/onlyporn.js",
-      "sha256": "6bb11b655a55751fd62282330b0e24e7797677862bfc735b0273039f7bcb3bd8",
-      "size": 195423,
+      "sha256": "2984cf9f4f0119e55a436584566b7e1e60ae713dd1e7158b9236297d91b221cd",
+      "size": 205840,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/onlyporn.png",
       "languages": [
         "en"
@@ -7065,8 +7095,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/onscreens.js",
-      "sha256": "e5753c9b834265f2f6cc67c121278c18a646bcd35b3b3de1f4cd2dabe3004c2b",
-      "size": 195216,
+      "sha256": "2309170f3316209044646ec24f0c67fb8f2f87fbd7e04806231b401f67a52d12",
+      "size": 205633,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/onscreens.png",
       "languages": [
         "en"
@@ -7094,8 +7124,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/oploverz.js",
-      "sha256": "097b2c3c841282da9e77e059515ad6517146872ed318e6cbde25708db130caa3",
-      "size": 195791,
+      "sha256": "c1731063a52d4a0a3cde78d14aeeb4c49ca37cb81cbb43e3234d4e9f625673b5",
+      "size": 206208,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/oploverz.png",
       "languages": [
         "en"
@@ -7123,8 +7153,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/oppaistream.js",
-      "sha256": "59700816540561e2731e8d8f5958eed338a1bd142547a2be5c5ced77e2a1d84e",
-      "size": 195517,
+      "sha256": "5858df7c089662a478c44eec96cc8f8ded2db8770ef5f6ea30de65a39b191799",
+      "size": 205934,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/oppaistream.png",
       "languages": [
         "en"
@@ -7152,8 +7182,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/otakutsu.js",
-      "sha256": "ab9319cdd34a1385f44539328f5e62bfeadf7e8bd3e0cd0092813e20d6684b90",
-      "size": 195580,
+      "sha256": "b5fd33bd10ff6f60c19635bf69e362e573ceb132c3b1001adcc1767cc811ebe4",
+      "size": 205997,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/otakutsu.png",
       "languages": [
         "en"
@@ -7181,8 +7211,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/papadustream.js",
-      "sha256": "32829d2f278aa26061843e93f201aecaee3435092de868b0a771420d16be944c",
-      "size": 195864,
+      "sha256": "efa78c9c2fe6dfae820035bf6daecdc80ae513c839918a7dbd33dbea874dd198",
+      "size": 206281,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/papadustream.png",
       "languages": [
         "fr"
@@ -7210,8 +7240,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/paradisehill.js",
-      "sha256": "84fec0337d726adfe921b882f23080ddaa1047ac683ffe916b7151f2b5914388",
-      "size": 195279,
+      "sha256": "a6b22f09e07cb7e68fbe922eedda7a504b3aa18dd9e3bc29fe6138b350a54223",
+      "size": 205696,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/paradisehill.png",
       "languages": [
         "en"
@@ -7239,8 +7269,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pelisplus.js",
-      "sha256": "9ef066f791fa7abc268973998f8d5506eae1f9ee214f40ea7583a9aac109a6eb",
-      "size": 195222,
+      "sha256": "9e9399711eab320f33d9c77e44a10fa61b0dd9f65cf23f7848c4097b0ef00d0c",
+      "size": 205639,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pelisplus.png",
       "languages": [
         "en"
@@ -7268,8 +7298,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pencurimovie.js",
-      "sha256": "7259870bbfb411b39a6d33743119878553bb579b8820157a6286747e103977f0",
-      "size": 195755,
+      "sha256": "cbc6d81ce41480924d2662c509c89657deef2f0dab851b96f14bdceb094effa7",
+      "size": 206172,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pencurimovie.png",
       "languages": [
         "en"
@@ -7297,8 +7327,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/penthouse.js",
-      "sha256": "6f4c0dbe522750d096a878fa32dd72c041decbd515902666e7e807415010cd88",
-      "size": 195673,
+      "sha256": "2057c2ab070617a5a0d5de1675bcb58e5fbc25cbf69adc4209fb829692fc8cb1",
+      "size": 206090,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/penthouse.png",
       "languages": [
         "en"
@@ -7326,8 +7356,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/perfectgirls.js",
-      "sha256": "39c6847574939157051aa947e01e0039ad546d0df8247b44d8f8132c41b938fc",
-      "size": 195412,
+      "sha256": "f5ac2adbe3e55cd8adb565bc03d4b827be953c6afffb9776ada0eba543d22ba4",
+      "size": 205829,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/perfectgirls.png",
       "languages": [
         "en"
@@ -7355,8 +7385,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/perfectgonzo.js",
-      "sha256": "2b92237c6392200d70d032dd0a3639f4d5dac3ece8a49673caa9bfa3f5e371c0",
-      "size": 195661,
+      "sha256": "1975a996e4abfdf0f819e6046b67211197a36101715bb04b528ffd56f9c286b4",
+      "size": 206078,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/perfectgonzo.png",
       "languages": [
         "en"
@@ -7384,8 +7414,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/perverzija.js",
-      "sha256": "59b014c7fd66c816fbf27c0cab5fd1aa71e993765f8397517683b22ed145cef6",
-      "size": 195203,
+      "sha256": "694e8d6e1cdc4c6c0d7af51b030fd5fc1228ce85e4da2fb89849741f8712c772",
+      "size": 205620,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/perverzija.png",
       "languages": [
         "en"
@@ -7413,8 +7443,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/phimmoi.js",
-      "sha256": "04c1dfba2d1c7abc93d260c6bfc0134d9b7eec222344e85a86236a1c99ab30d1",
-      "size": 195186,
+      "sha256": "cc9eb368a6ab577e12ae017049a6d5150b04e5eb8862304a465d7acb6141bfcd",
+      "size": 205603,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/phimmoi.png",
       "languages": [
         "en"
@@ -7442,8 +7472,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pimpbunny.js",
-      "sha256": "87eb4992cb2c47d1502734a94fe0defd61ba5c9d266cf326f7b29a5a7cfc6c81",
-      "size": 195714,
+      "sha256": "e52c3e9f19ed9ab478edb1f3ea91af5d9616bc153490011dfa69aaeab127840e",
+      "size": 206131,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pimpbunny.png",
       "languages": [
         "en"
@@ -7471,8 +7501,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pinkueiga.js",
-      "sha256": "d2785bc599e54331f967f74b92b5f0144cbf068c85252070ab8ec69df89f8d2d",
-      "size": 195593,
+      "sha256": "807cc3d411f3f6d790ab0aac70acf8313c43b5a9646bd9dac6b83f7815e40526",
+      "size": 206010,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pinkueiga.png",
       "languages": [
         "en"
@@ -7500,8 +7530,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/piratexplay.js",
-      "sha256": "6f96d5cdc9890778e8263426f008eb91be68ef5e574a2150f8c6d40c94f4d380",
-      "size": 195225,
+      "sha256": "05f4f85eea88faa9e5b90ecd28435723d28ad58074ffbc3f1a8dae35e94a013a",
+      "size": 205642,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/piratexplay.png",
       "languages": [
         "en"
@@ -7529,8 +7559,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/playboy.js",
-      "sha256": "a5a2e4f461bba8663e19764d48383255a9818d9a04b00a4a3cc5bc019331017f",
-      "size": 195197,
+      "sha256": "7a14fa99ed7fcc3d07b91ab546240de431e958f6dd8bae374e3c289061b041e4",
+      "size": 205614,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/playboy.png",
       "languages": [
         "en"
@@ -7558,8 +7588,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/playvids.js",
-      "sha256": "733095f48522fd228127452611807e5ac01d34692763b9e10895764bf57df0b4",
-      "size": 195653,
+      "sha256": "0f41861586f0fd3a6cb2d6c6f80482cb692bcf6f3315721a6d51aec42e8e47e9",
+      "size": 206070,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/playvids.png",
       "languages": [
         "en"
@@ -7587,8 +7617,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/plex.js",
-      "sha256": "c433e83b8d1809166a5334034cfec64e278109e115095b446d1af504a7968bd9",
-      "size": 195645,
+      "sha256": "04f1b1e904e2843670c69ea8237290939a220ea82fb27b1632c5d28618353611",
+      "size": 206062,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/plex.png",
       "languages": [
         "en"
@@ -7616,8 +7646,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/plutotv.js",
-      "sha256": "7b6825eba71fd8f22aef76f8fffa3ea5e1ed5304b940479e773ab2de88157326",
-      "size": 195196,
+      "sha256": "259233e20f534604f08ed34e9f30f5b1c2cddab26b7a1e9340abf0ea2e6515d9",
+      "size": 205613,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/plutotv.png",
       "languages": [
         "en"
@@ -7645,8 +7675,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porn36.js",
-      "sha256": "e29428291cc2bb117591b0536d0c14d4e4c14a81742d6db672856c90ebba6053",
-      "size": 195332,
+      "sha256": "c6e3b6c8498fce9327970cad22c2ac568221f75984fc142eb65165d06a865d50",
+      "size": 205749,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porn36.png",
       "languages": [
         "en"
@@ -7674,8 +7704,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porneec.js",
-      "sha256": "3b57b70ec3f5847bfb15033e12a92f858c67de1c9b63a6e481cbc0316257f36b",
-      "size": 195176,
+      "sha256": "109c24339a8d7bc130ed6d27da8f525078887c7a3c1d56415750dde82d84e3a2",
+      "size": 205593,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porneec.png",
       "languages": [
         "en"
@@ -7703,8 +7733,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porngo.js",
-      "sha256": "90c7cc94c0ddfb0f936719915f71eb7c5eb89ac3052bcbfbf7196001cc10a969",
-      "size": 195661,
+      "sha256": "9f6b0fd3d5a186a5acae4b89273f4de3507cd43cbcf5849fccf73dbad69559d7",
+      "size": 206078,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porngo.png",
       "languages": [
         "en"
@@ -7732,8 +7762,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porngrey.js",
-      "sha256": "7649571127d69b7d754e2e452d1fc0776eb231621d716c4d3c49f566d3d5a586",
-      "size": 195659,
+      "sha256": "753c681df53b61ba83fe0eb9a2c22a7a628455dbcfdb3a74e3fda8753e055c1d",
+      "size": 206076,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porngrey.png",
       "languages": [
         "en"
@@ -7761,8 +7791,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornhat.js",
-      "sha256": "929f4793ae6daf8173f287748827505dbea22096fd18f38d9455443c4080ece8",
-      "size": 195359,
+      "sha256": "2bec80068d71bb69bbfa3b55140a64fa30d96a1386670388ab6425aa40fce4fa",
+      "size": 205776,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornhat.png",
       "languages": [
         "en"
@@ -7790,8 +7820,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornhd3x.js",
-      "sha256": "563cf5b458cfe937e6a6604d3b3e440a45fb5a2b25b65865110cab892786c317",
-      "size": 195634,
+      "sha256": "d967a2e32b07e19cba751c58614a380bbf6155370fc166d63c92cbe3b25980a8",
+      "size": 206051,
       "iconUrl": "https://www.google.com/s2/favicons?domain=www.pornhd3x.tv&sz=128",
       "languages": [
         "en"
@@ -7819,8 +7849,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornhoarder.js",
-      "sha256": "f4287ee7566bcd0f6a495193180cac696c3d1b84ac7f3b1aa87ae3c05042ba21",
-      "size": 195221,
+      "sha256": "a48ffc56ba5430d9c0c4cf8aa7e1c31a547c385639c19992b417f1c3be93ba33",
+      "size": 205638,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornhoarder.png",
       "languages": [
         "en"
@@ -7848,8 +7878,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornhub.js",
-      "sha256": "daabc59229132b27021d4a6b4487ad9603b07c6f6138a61a00f4cbbae7439dca",
-      "size": 195684,
+      "sha256": "d4de0b96c7e40676081d32488fafb30dc0e06beb9866166e668935f6dcb600e7",
+      "size": 206101,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornhub.png",
       "languages": [
         "en"
@@ -7877,8 +7907,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornken.js",
-      "sha256": "fcafbeff11c6630d67fef3908693017552141cee40045d2b0b88e11900f76412",
-      "size": 195191,
+      "sha256": "c7cfa1a051619426e310f56e66d2b2d3f24a47c9916406b4602901adb488185b",
+      "size": 205608,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornken.png",
       "languages": [
         "en"
@@ -7906,8 +7936,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornl.js",
-      "sha256": "3f3b3e21500df30e05711f2605c477ac99e07bbe32e62c0b2574183709087e20",
-      "size": 195153,
+      "sha256": "3faa023011fc7e16b90283e48a72940c51c8660555a36158225dd6cab3093210",
+      "size": 205570,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornl.png",
       "languages": [
         "en"
@@ -7935,8 +7965,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornoking.js",
-      "sha256": "7463a9ed192a0cc5c0dfdb2ffdadb8a77d9c6d1a796cbca7352a74b9655bf12c",
-      "size": 195629,
+      "sha256": "68f5c13cdac0809c9ebb57cd502d2e8f44daff70a1e55426dcf0e365fc44570f",
+      "size": 206046,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornoking.png",
       "languages": [
         "en"
@@ -7964,8 +7994,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornokino.js",
-      "sha256": "1a4707db7215e1545a62767bc5a3bb21460b5d53568167fbb34e12796abcd5f3",
-      "size": 195659,
+      "sha256": "4924057db6e3e1c509355a6e1c5721a98fc87c0737704699daffd66249cd2f32",
+      "size": 206076,
       "iconUrl": "https://www.google.com/s2/favicons?domain=sex.pornokino.xyz&sz=128",
       "languages": [
         "en"
@@ -7993,8 +8023,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornoland.js",
-      "sha256": "86a796d094f514198ed74af590684a21955b86aaad9f02504a3f454418f76c20",
-      "size": 195200,
+      "sha256": "115305d24dc28483a566d4c94a4a2abe0a2caa92bcbd1f99e44e21c3ed35052e",
+      "size": 205617,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornoland.png",
       "languages": [
         "en"
@@ -8022,8 +8052,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornotube.js",
-      "sha256": "2aef85b764b0197f90084a282f77e945a8fcef0756a6e858562f328582ab9f87",
-      "size": 195267,
+      "sha256": "f206d3d53bc56ec5325d5e322e6707a4b8fcd68ec014debc286c780bfdd1a667",
+      "size": 205684,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornotube.png",
       "languages": [
         "en"
@@ -8051,8 +8081,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/pornslash.js",
-      "sha256": "20b630c6a9aaf3c3b4d1c45f339e8d9eacc26ab7672052260c2bc874ec2e3009",
-      "size": 195325,
+      "sha256": "4393d18027d87b7dc2491c5bffdd6bb5e5a3ffe263c638c1c95ca085f3b33d03",
+      "size": 205742,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/pornslash.png",
       "languages": [
         "en"
@@ -8080,8 +8110,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porntop.js",
-      "sha256": "b916fe45c882c29875c4420af0af4b3573b956387a904c7ac00d3bd7b087ac0b",
-      "size": 195397,
+      "sha256": "56d5622a315ad162817a8d335d2b2e617b25b81fed75c23c893b9beca6ae850d",
+      "size": 205814,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porntop.png",
       "languages": [
         "en"
@@ -8109,8 +8139,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porntrex.js",
-      "sha256": "9e0bbce05f11cf28e5d5bc91117f495500627718f8cf8c8ea79ee80e3ca9821f",
-      "size": 195515,
+      "sha256": "fe2d28c0c641f65716e66839e82e71c0efe4530d9e00940b3375dcaaa320ea8f",
+      "size": 205932,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porntrex.png",
       "languages": [
         "en"
@@ -8138,8 +8168,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/porntube.js",
-      "sha256": "62bcf028576341370b300f7d1790370e675692ef4037b5596a0e683cd76a1236",
-      "size": 195542,
+      "sha256": "6bfda611fe7b623d827c03fd40f330e87566c4685e3f248d3b9ebd55e232357c",
+      "size": 205959,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/porntube.png",
       "languages": [
         "en"
@@ -8167,8 +8197,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/primewire.js",
-      "sha256": "3edcebc04f6e83eb58ac7d777ca86a6617db5d90b31ea09d07a58c1247f439d0",
-      "size": 195451,
+      "sha256": "403e10f9a802d39a6a5428bda7d1abe81a1e707cc1763750a6c88360c3c0d471",
+      "size": 205868,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/primewire.png",
       "languages": [
         "en"
@@ -8196,8 +8226,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/private.js",
-      "sha256": "72ac9ce1c801ad2ef4f46076e759b9c44333c8cf50618e0c996d8f005875c747",
-      "size": 195630,
+      "sha256": "2245130c0ff573191012857778833700a132199353a218e7c794f98487722388",
+      "size": 206047,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/private.png",
       "languages": [
         "en"
@@ -8225,8 +8255,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/purstream.js",
-      "sha256": "c4ddaf450738d68c1deaa4061f935cab33fca3c3973ecfb81cff3c08f3207cbd",
-      "size": 195250,
+      "sha256": "4af7f038a23239c98b2d3a3f9a97efa7556f341c10295895e5d3671b47def1ec",
+      "size": 205667,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/purstream.png",
       "languages": [
         "en"
@@ -8254,8 +8284,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/putlockers.js",
-      "sha256": "7bd44261860df9afa10c9405491e8e4fa04bb8a10ab034de49a8b5fcb4df26f9",
-      "size": 195776,
+      "sha256": "76fc5d05dfb7a93aa9b66f3597430e16653fa7c47b1ae9818ecaab3b2546e15a",
+      "size": 206193,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/putlockers.png",
       "languages": [
         "en"
@@ -8283,8 +8313,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/qobuz.js",
-      "sha256": "3ba13a332c4619b3fa6137252d04b6cfebf73f42cce251ff255f45fa8c25886d",
-      "size": 195221,
+      "sha256": "c988b37556d0b4eed916baff0dd36d975b6897be491290c422890f111f17460a",
+      "size": 205638,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/qobuz.png",
       "languages": [
         "en"
@@ -8312,8 +8342,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/rakutentv.js",
-      "sha256": "68fdc3051174cf02453ec713dc4480f670faddddde9eddef9b3c4ca5da71368d",
-      "size": 195241,
+      "sha256": "e2bb8efe75558001f3fe964e9d2c3db1e2795a560fffa21b820aeb0ed64a05a2",
+      "size": 205658,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/rakutentv.png",
       "languages": [
         "en"
@@ -8341,8 +8371,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/reanime.js",
-      "sha256": "aa381334521bae04af1bacc5b63f6cf3986c48967bfd9b1b6db111dbd910742e",
-      "size": 195179,
+      "sha256": "ccb89949f8dc3782182e9879774d9d22e8fd224e063b5b97d1bb847a09fd2dc4",
+      "size": 205596,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/reanime.png",
       "languages": [
         "en"
@@ -8370,8 +8400,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/redtube.js",
-      "sha256": "f6a4543e407f6c0ad0f7d73d657969b877cfdbab6b233b8e6313ccadcd7a04ce",
-      "size": 195647,
+      "sha256": "736401b6428c821d226c0fe2caca2c2473ff9214020cba1e9eb724cd1d2d1379",
+      "size": 206064,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/redtube.png",
       "languages": [
         "en"
@@ -8399,8 +8429,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/retrocrush.js",
-      "sha256": "dedbe1308fefe6fa500dfc92ec8a80129990f2060faefb4bb4fb3aae43ec09e3",
-      "size": 195225,
+      "sha256": "87f22b625d6d6d3ecd9ecb2da2dae734d9efaea966d604b534103cd3ef61b87f",
+      "size": 205642,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/retrocrush.png",
       "languages": [
         "en"
@@ -8428,8 +8458,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/rezka.js",
-      "sha256": "b438b468ba251be6d25e35c9bdcdaa2b269305e8f64350aec671b7165241c0ec",
-      "size": 195687,
+      "sha256": "2971e997a04a84b2978ffe96df410d173be42a59c42a9895d5500eab6d30f136",
+      "size": 206104,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/rezka.png",
       "languages": [
         "en"
@@ -8457,8 +8487,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/rophim.js",
-      "sha256": "a19bb9b6c606cebae9dc41f9a012d3a12b9f64e8a1392d0eb0fb2170af7b82d7",
-      "size": 195173,
+      "sha256": "d9ee30a0d84ad4d7b7420255dc3a906a4c59a4257bb276ed8b04ead53c45870a",
+      "size": 205590,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/rophim.png",
       "languages": [
         "en"
@@ -8486,8 +8516,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/roshytv.js",
-      "sha256": "4ee61ea3d71fd54d05d81eb4994bb0136018186d078acfd6cdf87c680c838e0b",
-      "size": 195710,
+      "sha256": "bd9e9d4a13b9b9953a2ca857d3f89edf3a9b943c286dd4d851c3b1626f22650a",
+      "size": 206127,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/roshytv.png",
       "languages": [
         "en"
@@ -8515,8 +8545,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/rouvideo.js",
-      "sha256": "bfd60a408e910da2f4bd33126385c3ab9839c8d51083b3f9e624e4f60728bc4d",
-      "size": 195219,
+      "sha256": "c81d75a4e4e878c95bd92179316465f962bb2f3f60295805240e57e8f414c3ab",
+      "size": 205636,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/rouvideo.png",
       "languages": [
         "en"
@@ -8544,8 +8574,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/rusporn.js",
-      "sha256": "3469ec65b23680a2c61e417d240c3f65afacf290c0776efac8a1408f661b8943",
-      "size": 195178,
+      "sha256": "4cd5464bb8933bcaa928c94190f505a9f1a709cedf428ecf7483ad4427ba5685",
+      "size": 205595,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/rusporn.png",
       "languages": [
         "en"
@@ -8573,8 +8603,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sadisflix.js",
-      "sha256": "acdc07c0dc0e85fe4b94da89cb51e5bae2267a4a7f1dcb60ffd54d8808081573",
-      "size": 195198,
+      "sha256": "c2e65d4322c47bab6673bb319bfb1d4fd82ecec84cd5500dd845c3af65f682d9",
+      "size": 205615,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sadisflix.png",
       "languages": [
         "en"
@@ -8602,8 +8632,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/scanmanga.js",
-      "sha256": "cc36917bfcf8a9055b0b063024558d29bf3eea5141110ef62d27bd6c67264074",
-      "size": 195275,
+      "sha256": "f0723bc647c60fdb9b9f749866a5058e1d53c27e73ca046f86d98513f78ccb35",
+      "size": 205692,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/scanmanga.png",
       "languages": [
         "en"
@@ -8631,8 +8661,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/scanvf.js",
-      "sha256": "27dae4d76197995b3a2e364dd1d63ef028a0cc8a6f076554891894e40f1f2a2e",
-      "size": 195211,
+      "sha256": "78891027d903d3cfd0f60144245bad4b8a620a25da7548ee5925b3211d6feaae",
+      "size": 205628,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/scanvf.png",
       "languages": [
         "fr"
@@ -8660,8 +8690,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/senpaistream.js",
-      "sha256": "61aa49ac56feb3cdeda86d2b3a418ed13649a0515b3590a1f770a67eb7f3d0ce",
-      "size": 195398,
+      "sha256": "9892f278666dea49f9145e5fbe1bddb11505981094fbbf3cdd42c06648458757",
+      "size": 205815,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/senpaistream.png",
       "languages": [
         "en"
@@ -8689,8 +8719,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/seriestreaming.js",
-      "sha256": "46a31332712dfc865f04d6f81d2de475d1be694efcc9447543abb38d23e69d6c",
-      "size": 195272,
+      "sha256": "9b2b56c6981509b95e2678ad6f26ccfb4125de93b6805d422e04e5ccebe1fd21",
+      "size": 205689,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/seriestreaming.png",
       "languages": [
         "fr"
@@ -8718,8 +8748,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sex3.js",
-      "sha256": "09741a567b068ef758cf3b2374ead70c0138eb3b71660c926c244456ac0e0730",
-      "size": 195532,
+      "sha256": "a2c12bf9a50c0c9866301c8f0877e0c19ecde5b092e406c15228a668cc5333fd",
+      "size": 205949,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sex3.png",
       "languages": [
         "en"
@@ -8747,8 +8777,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sexfilm.js",
-      "sha256": "8766633daffbc805b41672ec87dd6ee904b03828c511ed4abff10e186148f696",
-      "size": 195822,
+      "sha256": "96e53ceaa34d18f5a923d0300563f1d95529174d24dcdea7e2c7db447a5767a3",
+      "size": 206239,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sexfilm.png",
       "languages": [
         "en"
@@ -8776,8 +8806,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sexking.js",
-      "sha256": "c2dbf1ee0eeb29503addc185292d42d11a25c6fdc534686b045e5e8d75a3b5eb",
-      "size": 195149,
+      "sha256": "ac4b9ff069bc328914e3eb30039dab5aa012cb330c45609072353e8c0c771618",
+      "size": 205566,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sexking.png",
       "languages": [
         "en"
@@ -8805,8 +8835,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sextb.js",
-      "sha256": "956e36a13931462b6bcec657bec5ca5e6e7e08e3994b95235cbe696aa8c0c0b6",
-      "size": 195638,
+      "sha256": "fc5f8c35bcfc796438f3dbe880264273468f2e72988a3fd72b840d93d3858b6d",
+      "size": 206055,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sextb.png",
       "languages": [
         "en"
@@ -8834,8 +8864,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sextv.js",
-      "sha256": "99e5eeff2b291d93701cb9c204d149af1da3c8ff2fc02ad60abd7eb18490e874",
-      "size": 195646,
+      "sha256": "bc4c075655f931dddea4333e9ea760c56494914b9ec07116d01189bffff021a1",
+      "size": 206063,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sextv.png",
       "languages": [
         "en"
@@ -8863,8 +8893,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/shesfreaky.js",
-      "sha256": "e8a9bc1a667d680eba4f5619fe97737b5e56f4a497d1ce0207d13083e8c09c9a",
-      "size": 195726,
+      "sha256": "743e70efc1564eacd7d79455bba6c1afeea52402c91404cb44440bd18910435b",
+      "size": 206143,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/shesfreaky.png",
       "languages": [
         "en"
@@ -8892,8 +8922,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/soundcloud.js",
-      "sha256": "4824bdbb9a9b350b285bb92b2c6051d026790b2de3fd1ff2da09b2ea27dd59d6",
-      "size": 195207,
+      "sha256": "f4e8a44c96cc2cb21776e99aea26ac7a90d998fec5d3a0a210e7d2ee72a35504",
+      "size": 205624,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/soundcloud.png",
       "languages": [
         "en"
@@ -8921,8 +8951,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/spankbang.js",
-      "sha256": "c5b00797ac3a107cfe7f447c24ddda57d7962547245a50ba33efe0be66709a03",
-      "size": 195406,
+      "sha256": "75c46a6a4beb12b756a71bef75981096b4592158eb221843963431952fae2d74",
+      "size": 205823,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/spankbang.png",
       "languages": [
         "en"
@@ -8950,8 +8980,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/spicevids.js",
-      "sha256": "9b89fb0ae816a8281bccf450c801e4097b5b81cbb79e4c3d110b29c7e5188f60",
-      "size": 195201,
+      "sha256": "ac17777acd6563294d925404a990852f27552b31635058e9726aeef0235ec8fb",
+      "size": 205618,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/spicevids.png",
       "languages": [
         "en"
@@ -8979,8 +9009,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sportstream.js",
-      "sha256": "15f4e37d14340eec5af08d0711613132b612571358475c67f50ebafe26806758",
-      "size": 195354,
+      "sha256": "c97d296674d3f7d30207e56bad3d7383e98a43d6a804b49232abc4a2c6cc40ce",
+      "size": 205771,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sportstream.png",
       "languages": [
         "en"
@@ -9008,8 +9038,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/spotify.js",
-      "sha256": "0cc7938708c05947c161041ea1b9bd952465990a02c9bad1fd323549202f2a9c",
-      "size": 195475,
+      "sha256": "bfc794fd146554899aa11ca59e746c215a8b42650a928a23084ff881e1ca4ef4",
+      "size": 205892,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/spotify.png",
       "languages": [
         "en"
@@ -9037,8 +9067,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/subsplease.js",
-      "sha256": "1b61e9825e3e1f0ddd2b5a04f1308f8d5ccb784c3d74b727251b13c672c8b3df",
-      "size": 195201,
+      "sha256": "9c9a735bed4d2d0feace48b07fdb07f699e37844c5e79d13f0b4b12847dd2417",
+      "size": 205618,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/subsplease.png",
       "languages": [
         "en"
@@ -9066,8 +9096,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/supjav.js",
-      "sha256": "d26d9d9afbda6b171b202cd78c75d07bf40ef1685814cefb8a97a48e64771e3b",
-      "size": 195166,
+      "sha256": "f7275c441761f2e14480e79fec7c7ed69fca5355b5c4274755a31705ad5f4177",
+      "size": 205583,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/supjav.png",
       "languages": [
         "en"
@@ -9095,8 +9125,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/sxyprn.js",
-      "sha256": "b1c05029cde5434263895ef5de26daacda8cde96b1a3584f2a69103ce0fa5d45",
-      "size": 195397,
+      "sha256": "30503059910c47e44aaa62d0f145bb92c4f7cc382c626d359e67a4c07b1aee88",
+      "size": 205814,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/sxyprn.png",
       "languages": [
         "en"
@@ -9124,8 +9154,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/theflixer.js",
-      "sha256": "1f840ab5442f253e71ca20f462a718a09f85c48517fc7cee622bd8af8a6bc375",
-      "size": 195206,
+      "sha256": "8e7bae8cae3eeb8e81f82d4d07b38d68f58d5cf869f49d1f0cfe442944b84bdd",
+      "size": 205623,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/theflixer.png",
       "languages": [
         "en"
@@ -9153,8 +9183,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/thepornbang.js",
-      "sha256": "5a2268e1d64d73395d6b9090956832d9730e291d4755b03d3389bcb8cc2586a3",
-      "size": 195687,
+      "sha256": "5cb1aebdb280290b6df001977702dae1dfd12088785207fd5f8e50629ca5bce8",
+      "size": 206104,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/thepornbang.png",
       "languages": [
         "en"
@@ -9182,8 +9212,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/tidal.js",
-      "sha256": "e44df3d9ab09f3caa1f46b0961b26f4944e80a8bdb28a075f92ba5b9dee39a56",
-      "size": 195169,
+      "sha256": "fe91f00e501f41ae76877a177d2a103276334526e9a14510dd49d1fbd31e85ae",
+      "size": 205586,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/tidal.png",
       "languages": [
         "en"
@@ -9211,8 +9241,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/tirexo.js",
-      "sha256": "6aaadd11df9a3d1cc48b50be6f9090cae760d8379090a88d5fcd3f79b96dc271",
-      "size": 195184,
+      "sha256": "4fa67fee7a6b08ea27a2f72cdd611cb02915f4101c26c2d9d5f171f7be6d8eda",
+      "size": 205601,
       "iconUrl": "https://www.google.com/s2/favicons?domain=www.tirexo.dance&sz=128",
       "languages": [
         "en"
@@ -9240,8 +9270,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/toonstream.js",
-      "sha256": "e14cd8f8be57495ba611e2df03efa1dfbbfc34f1f2c6d6000399fbca52308654",
-      "size": 195313,
+      "sha256": "41c2682af91451e79df817346a4728205c9ff6bafd74bcda97a8c1b7ef64fb13",
+      "size": 205730,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/toonstream.png",
       "languages": [
         "en"
@@ -9269,8 +9299,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/topcartoons.js",
-      "sha256": "94bc8e68ceadefca2cb46c33a4fb918a53f90253a5f4798bc16e3ef8df2bca38",
-      "size": 195834,
+      "sha256": "3592f7c55208e559adbd0d0b1a4e35b4a07d4d40f4e530e9bcae2b241f06ffba",
+      "size": 206251,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/topcartoons.png",
       "languages": [
         "en"
@@ -9298,8 +9328,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/topdocumentaryfilms.js",
-      "sha256": "ef236ceaee17423caa79ae98a6fa93d95af5c436703d37b4dbda5fdf0e4eac09",
-      "size": 195576,
+      "sha256": "2217e4ad476629d600c0e4c701ae0f35f43216b0a88b60391cde55031f3ea75b",
+      "size": 205993,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/topdocumentaryfilms.png",
       "languages": [
         "en"
@@ -9327,8 +9357,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/topstreamfilm.js",
-      "sha256": "c3d08e76eed1db7fe8c8bd16908961d4084b78b4850dc69704628ff57b71a085",
-      "size": 195269,
+      "sha256": "8af33ebab2ac741a2af5a0573fde00f905f53a295024ac1f709205bbca772dc0",
+      "size": 205686,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/topstreamfilm.png",
       "languages": [
         "en"
@@ -9356,8 +9386,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/totalsportek.js",
-      "sha256": "4d43537be30f4da9271b0820087391a9503a8fe6c791451660c2f62752cdb587",
-      "size": 195233,
+      "sha256": "35cf91d672a48e9d6623f7f40cf794c84c618b34088fe41f1ec34533704f75d0",
+      "size": 205650,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/totalsportek.png",
       "languages": [
         "en"
@@ -9385,8 +9415,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/tubegalore.js",
-      "sha256": "6a84546472819a39c11f457ea549d50582164138f8ac36f6d4aa14a8924d7a02",
-      "size": 195735,
+      "sha256": "3e0b7a6fe2cf70fcd1e10427091c9b96304e96679d158507a0bec1970416edbe",
+      "size": 206152,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/tubegalore.png",
       "languages": [
         "en"
@@ -9414,8 +9444,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/tubepornclassic.js",
-      "sha256": "cf4c1a30c4f04e3209ca661fe510f828b7890a69eea249163dbdb3a0563210d2",
-      "size": 195475,
+      "sha256": "c4a73ec2bc70110249ed73216bfebacce36229284c705dc2c985bff086eb5fea",
+      "size": 205892,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/tubepornclassic.png",
       "languages": [
         "en"
@@ -9443,8 +9473,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/tv5mondeplus.js",
-      "sha256": "2ae1fdfe5c8cf13e445ed1787f67cf931073a679867b227685166a72ffa5c479",
-      "size": 195364,
+      "sha256": "8be94f889edd168308050389ce4ba8fdb8a2fabf697e8c277ce49e6cf15d6b89",
+      "size": 205781,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/tv5mondeplus.png",
       "languages": [
         "en"
@@ -9472,8 +9502,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/twistys.js",
-      "sha256": "29c4ac2271561c2697a02599f112ea862a199d1d88184e36cd92d0ed2b3576ec",
-      "size": 195176,
+      "sha256": "d352265873022dff4f08e46ed6d68e9fdf608c831a0397ec8a312b5ff1596a92",
+      "size": 205593,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/twistys.png",
       "languages": [
         "en"
@@ -9501,8 +9531,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/txxx.js",
-      "sha256": "c9fe0cf5e913381e7ddad551d60a42a38e4ce0f742459adf32e3c7da2273bcc7",
-      "size": 195131,
+      "sha256": "6c02dce0a413aff47be5f31f39716af5eac63a6de227fef8dc219941a679fba5",
+      "size": 205548,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/txxx.png",
       "languages": [
         "en"
@@ -9530,8 +9560,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/uncutmaza.js",
-      "sha256": "b60389226c1ede8f254b23e81be45e82c8d1475cca9c7f3eb1397d794569ccb2",
-      "size": 195135,
+      "sha256": "d5f6b5c81b1cdf30ab8d85647375d11424f69e36f7869714933ca61f9fead9e3",
+      "size": 205552,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/uncutmaza.png",
       "languages": [
         "en"
@@ -9559,8 +9589,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/underhentai.js",
-      "sha256": "cf1a3e4c6181e2212868e3a79fce4fe7e92d343dcc0907e8c7f1b3a84a8044bc",
-      "size": 195641,
+      "sha256": "0d495dec819abe758e7b8a3a25f91fd859a7e728221cdef5d52e4e5fa69309b0",
+      "size": 206058,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/underhentai.png",
       "languages": [
         "en"
@@ -9588,8 +9618,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/vegamovies.js",
-      "sha256": "b92d47599699ed27c6a55729eaf3d70541b2f0161c01309c4c16121b1ed21df3",
-      "size": 195722,
+      "sha256": "c9f9284be262a43c9037290c4c6535f281f225a53ace9a7183491d8e97cf0c78",
+      "size": 206139,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/vegamovies.png",
       "languages": [
         "en"
@@ -9617,8 +9647,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/voirfilm.js",
-      "sha256": "f54f4d2157d6b27c61c0fbaafc2c1bc4799d28b54ac06658e7bc29fbe7ed6eba",
-      "size": 195182,
+      "sha256": "96a4a8a5277cbb297a086c47c97e4bf93a38450e3e4f0bb8eb424fa1d1e93a81",
+      "size": 205599,
       "iconUrl": "https://www.google.com/s2/favicons?domain=voirserie.site&sz=128",
       "languages": [
         "fr"
@@ -9646,8 +9676,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/watchhentai.js",
-      "sha256": "231cdfeeb9eb519a4b40c14290fe068078c4664a1de49a14a388d215151aa2d8",
-      "size": 195360,
+      "sha256": "b3a15f661aba676b17c6d42d2d966dc48930e6d83e40878e55e395b2a89293cb",
+      "size": 205777,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/watchhentai.png",
       "languages": [
         "en"
@@ -9675,8 +9705,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/weebcentral.js",
-      "sha256": "1aa336d2797bf12adedbb72ecfe2387a42a18b6588bce4fd4ffb96db548fd30c",
-      "size": 195259,
+      "sha256": "2f50dec8ce476c6dfa38a196361126be200c36e116af6ac78f0830d7572e6857",
+      "size": 205676,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/weebcentral.png",
       "languages": [
         "en"
@@ -9704,8 +9734,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/whoreshub.js",
-      "sha256": "dfe3d96d1789c53d8dd480e52f163665894562c2aa88cf8c77b4c49e8a692a51",
-      "size": 195585,
+      "sha256": "5c9f53ce513524468e408cea92fac3a84d8f108b20b0d6c73bd69680c28511a7",
+      "size": 206002,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/whoreshub.png",
       "languages": [
         "en"
@@ -9733,8 +9763,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/wicked.js",
-      "sha256": "5923f26c42d2257efe41777f82435786b8ea9c499612e2d923556fbec1883852",
-      "size": 195158,
+      "sha256": "474dea9c8f1c42910b1923873c4b6f90788b654ef7050f7d1405b70a809b03eb",
+      "size": 205575,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/wicked.png",
       "languages": [
         "en"
@@ -9762,8 +9792,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/wiflix.js",
-      "sha256": "30438b7eac4c1dc80d81ec857bd65a37e0849d414da6c0dccf3fa2848fa2414f",
-      "size": 195700,
+      "sha256": "9041588cb8ee265e066754fd104cd7f6d5d79a6b36df9385211ffa7177ecbf02",
+      "size": 206117,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/wiflix.png",
       "languages": [
         "fr"
@@ -9791,8 +9821,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/wookafr.js",
-      "sha256": "6400da663ce34fcc4e57a8b5c50c2311f780fc3b9a08b6884b12a768189aaba6",
-      "size": 195439,
+      "sha256": "0147ded99ab7e13ab1cb95f6a7cfceca63b72ffe20828b80d7423518b9b90644",
+      "size": 205856,
       "iconUrl": "https://www.google.com/s2/favicons?domain=wookafr.channel&sz=128",
       "languages": [
         "en"
@@ -9851,8 +9881,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/xfantazy.js",
-      "sha256": "a0d84db8a9db476dae234c5c22404a513c3880771be610e468e609b05da0cd22",
-      "size": 195154,
+      "sha256": "1c55a9c90d6f124fd295743a3a11da7b6048a64b0c4c7b3c86cf271e58b5ceaa",
+      "size": 205571,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/xfantazy.png",
       "languages": [
         "en"
@@ -9880,8 +9910,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/xmaza.js",
-      "sha256": "09c2190e01ca0247e3cc3844b9a91c7808f795c13d92a9139ccf348c41077e9e",
-      "size": 195057,
+      "sha256": "2f0e4e655db97b1f27d129b298c9f3509d493cb6bd09f46f8623c3f2fd22280c",
+      "size": 205474,
       "iconUrl": "https://www.google.com/s2/favicons?domain=xmaza.vc&sz=128",
       "languages": [
         "en"
@@ -9909,8 +9939,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/xrares.js",
-      "sha256": "7c4610439ca50fc9cf7327b53e5b169a955366eebb8831e81b5f1855182a4111",
-      "size": 195261,
+      "sha256": "a50dc0d8ab0ab1b492145d152ba4a6c2adf45ddb00f56c8bf0f30fa89e9c0501",
+      "size": 205678,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/xrares.png",
       "languages": [
         "en"
@@ -9938,8 +9968,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/yesmovies.js",
-      "sha256": "04006fba4ea7df0bd4566354ca4d9cc1a716a0d24fc5853225da2d8021a208ce",
-      "size": 195357,
+      "sha256": "3673b2a54325b236f606436c076ef80e01ce2f5a720098341262aafe1c72cbcc",
+      "size": 205774,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/yesmovies.png",
       "languages": [
         "en"
@@ -9967,8 +9997,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/ymaal.js",
-      "sha256": "b5bb46ad810562a388832360d18d4697ef4297e0da15dd32b5a8522110f00282",
-      "size": 195434,
+      "sha256": "7e08a015e0207dfc4dd97e4ef5131e42b1be9f40951e12ac2f41ca6fcb7b9ce4",
+      "size": 205851,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/ymaal.png",
       "languages": [
         "en"
@@ -9996,8 +10026,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/youperv.js",
-      "sha256": "a0153ba52feaffa6572649b7b992813f21037f415f83523fa24dbed920864bbd",
-      "size": 195875,
+      "sha256": "92bf957c6cad25e0a084b0d050a697ce4c2a9ffb01d781d6ebfd54c3861feb5d",
+      "size": 206292,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/youperv.png",
       "languages": [
         "en"
@@ -10025,8 +10055,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/youporn.js",
-      "sha256": "934e869356a2d1cd2ec8c4b17f41caa608abc10e03b9cdc5e919004e6878a722",
-      "size": 195704,
+      "sha256": "58cdd5fe2dcd7ae768d2826c22fa9be778a4ec90fc8d14a8ca0f9babde0e4869",
+      "size": 206121,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/youporn.png",
       "languages": [
         "en"
@@ -10054,8 +10084,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/yporn.js",
-      "sha256": "13fe5c78f5dd048830bee75f1e26c35b5a6573f60b6367c602ff58a11c0af835",
-      "size": 195126,
+      "sha256": "e9f1462ea2d877720af13e5f0e3507ccf3f338a84939fce41752a0585c5e1b92",
+      "size": 205543,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/yporn.png",
       "languages": [
         "en"
@@ -10083,8 +10113,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/yts.js",
-      "sha256": "7edfb321eace542b3c4ecdf3bb2214d0d43761a7e0f34fe4fb6f252616ab041b",
-      "size": 195294,
+      "sha256": "c2e23a7152a07e1d13776733bba2b7b59d122f868899df2bd8bfc0be19a4ef4a",
+      "size": 205711,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/yts.png",
       "languages": [
         "en"
@@ -10112,8 +10142,8 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/dist/zonetelechargement.js",
-      "sha256": "31ccbf9af3ba833b148edb6a412f62cda11a86689a341b27309265c3da3a0f34",
-      "size": 195506,
+      "sha256": "eadb7d8bfbd0c008b18bc8f55346bf1f10c6e85eeb9bf7b15c417283ded20162",
+      "size": 205923,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/zonetelechargement.png",
       "languages": [
         "en"
