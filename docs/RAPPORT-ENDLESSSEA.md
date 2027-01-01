@@ -4513,3 +4513,17 @@ dont la tête est chiffrée sans le même déchiffrement — mais c'est une limi
 dire, pas à laisser découvrir.
 
 Byse reste muré (signature ECDSA P-256 + captcha) : rien n'a changé de ce côté.
+
+### Publication (2027-01-01)
+
+| Quoi | Où | État |
+|---|---|---|
+| application **2.0.38** (versionCode 138) | tag `v2.0.38`, commit `0494aa9`, release avec `endless-sea-2.0.38.apk` | workflows **Release / Android CI / Android instrumented : succès** |
+| pack **v20 (1.18.0)**, 45 extracteurs | dépôt officiel `7eba292` | index v268 valide |
+| canal **v166** (130 entrées, pack v20) | `endlesssea-extensions-milly`, commit `702cf41`, release `v166` | `validate_milly.py` : 0 anomalie |
+| livraisons | `livraisons/*-v166.zip` + `SHA256SUMS-v166.txt` | — |
+
+La compilation Kotlin a été confirmée par le CI (l'étape « unit tests and assemble
+debug APK » est passée), pas seulement par relecture : `work/app-2.0.36` n'a pas
+de SDK Android, et installer un compilateur Kotlin dans le bac à sable l'a mis à
+genoux (1,6 Go de RAM pour 2 Go). Le CI est donc le juge, et il a dit oui.
