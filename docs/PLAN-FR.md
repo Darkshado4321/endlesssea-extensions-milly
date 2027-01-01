@@ -44,8 +44,8 @@ minuterie cassée lui en faisaient perdre un).
 | # | Source | Cartes | Blocage constaté | Effort |
 |---:|---|---:|---|---|
 | 1 | **ADKami** | 200 | l'épisode ne publie qu'une redirection Crunchyroll : le site n'héberge plus de lecteur | fermé côté site |
-| 2 | **CinemaFlix** | 56 | fiche sans lecteur dans le HTML, rendu inclus | à investiguer |
-| 3 | **Papadustream** | 40 | fiche sans lecteur dans le HTML | à investiguer |
+| 2 | **CinemaFlix** | 56 | **site de téléchargement, pas de streaming** : aucune fiche ne porte de lecteur (seulement des liens de téléchargement derrière un compte à rebours) | fermé |
+| 3 | **Papadustream** | 40 | lecteurs présents (`player-doodstream`, `player-filemoon`) mais derrière un **captcha d'intégration** révélé en JS | fermé |
 | 4 | **Wiflix** | 52 | **le domaine a changé de site** : `wiflix.al` est un site de séances (aucun lecteur), l'ancien Wiflix s'appelle Flemmix et ses miroirs sont des copies | adresse à retrouver |
 | 5 | **Molotov** | 43 | catalogue OK, fiche sans lecteur (compte requis) | bloqué |
 | 6 | **FilmStreaming** | 30 | fiche sans lecteur dans le HTML | à investiguer |
@@ -98,3 +98,18 @@ file après le français :
    au lieu d'un rendu par rubrique ;
 2. ou lire le catalogue par l'API quand le site en a une (Movix en a une pour ses
    fiches, pas encore pour son catalogue).
+
+## 5. Faux flux écartés (passe BI)
+
+Trois familles de liens ne doivent plus jamais compter comme un flux, et sont
+maintenant filtrées dans le moteur :
+
+- **chemins d'aperçu** des CMS (`/media/videos/tmb/…`, `/previews/`, `/samples/`,
+  `/trailers/`) — boucles de trois secondes de 130 à 260 ko (drtuber, iceporn, hd21) ;
+- **CDN publicitaires** (`adtng.com`, `exoclick`, `trafficjunky`, `juicyads`,
+  `adsterra`…) — la page publie une pub vidéo au milieu du contenu
+  (jizzbunker, underhentai, xmoviesforyou) ;
+- **vidéos d'exemple** (`vjs.zencdn.net`, `test-videos.co.uk`).
+
+S'y ajoute la règle de taille (seuil 900 ko) déjà en place. Sources remontées
+grâce à ces filtres : `eporner` et `xmoviesforyou` (vrais fichiers vérifiés).

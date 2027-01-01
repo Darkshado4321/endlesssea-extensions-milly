@@ -4046,3 +4046,46 @@ déclare bien cinq lecteurs, deux seulement sont lisibles en HTTP.
 Le canal vérifié passe de 147 à **132 entrées** (131 sources + le pack), le
 canal en travaux de 334 à **349**. La baisse de OK n'est pas une régression :
 c'est la fin d'un faux positif — ces sources ne jouaient pas.
+
+## Passe BI — canal v162 : les autres sources, et ce qu'elles cachent
+
+Suite de la règle de taille : trois familles de faux flux ont été écartées
+avant même la vérification, dans le moteur cette fois.
+
+### 1. Trois filtres ajoutés
+
+| Filtre | Ce qu'il écarte | Relevé |
+|---|---|---|
+| chemins d'aperçu | `/media/videos/tmb/…`, `/previews/`, `/samples/`, `/trailers/` | drtuber, iceporn, hd21 (même CMS, `player-v3`) : la page publie des boucles de **trois secondes** de 130 à 260 ko |
+| CDN publicitaires | `adtng.com`, `exoclick`, `trafficjunky`, `juicyads`, `adsterra`… | jizzbunker, underhentai, xmoviesforyou : `ht-cdn2.adtng.com/…/1209106_video.mp4` — une **publicité**, pas le contenu |
+| vidéos d'exemple | `vjs.zencdn.net`, `test-videos.co.uk`, `sample-videos.com` | al4a exposait le MP4 de démonstration de Video.js |
+
+### 2. Effet mesuré
+
+| Source | Avant | Après |
+|---|---|---|
+| `eporner` | PARTIEL (aperçu 627 ko) | **OK** — 5 liens, 2 vérifiés, le plus gros fichier à sa taille réelle |
+| `xmoviesforyou` | PARTIEL (aperçu 384–670 ko) | **OK** (1 flux vérifié) |
+| `jizzbunker`, `underhentai` | 3 liens de publicité | **0 lien** : plus de faux contenu |
+| `adulttube`, `onlyjerk`, `redtube`, `youporn` | OK | **PARTIEL** — elles n'exposaient qu'un aperçu |
+| `twistys` | PARTIEL | **CASSÉ** (catalogue vide au re-test) |
+
+Contrôle de non-régression sur 24 sources déjà OK : **20 le restent**, avec leur
+fichier de taille réelle. Les 4 pertes sont les mêmes faux positifs d'aperçu.
+
+### 3. Les deux plus gros catalogues français : réponse négative, mais nette
+
+- **CinemaFlix** (56 cartes) : c'est un site de **téléchargement**, pas de
+  streaming. La fiche d'un film ne contient aucun lecteur — seulement des liens
+  de téléchargement derrière un compte à rebours. Ce n'est pas réparable côté
+  extension : il n'y a rien à lire.
+- **Papadustream** (40 cartes) : les lecteurs existent (`player-doodstream`,
+  `player-filemoon`, `media-servers`), mais ils sont derrière un **captcha
+  d'intégration** (`embed-captcha`) que la page révèle en JavaScript. À classer
+  avec les lecteurs fermés, pas avec les bugs de code.
+
+### 4. Barème v162
+
+**OK 129 / PARTIEL 247 / CASSÉ 69 / BLOQUÉ 38.** Canal vérifié : **130 entrées**
+(129 sources + le pack) ; canal en travaux : **351**. Moins de OK qu'en v161
+(131) mais aucun d'entre eux ne livre plus un fichier de trois secondes.
