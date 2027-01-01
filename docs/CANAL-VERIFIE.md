@@ -1,6 +1,6 @@
 # Canal vérifié — sources dont un flux a été lu
 
-Mesure du **2027-01-01**. 131 sources. Un flux (URL de flux ou d'iframe,
+Mesure du **2027-01-01**. 129 sources. Un flux (URL de flux ou d'iframe,
 langue identifiée) a été récupéré en direct pour chacune.
 
 Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json`
@@ -8,7 +8,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Source | Langues | Types | Flux vérifiés |
 |---|---|---|---|
 | Aagmaal | EN | MOVIE | 1 |
-| AdultTube | EN | MOVIE | 1 |
 | Al4a | EN | MOVIE | 2 |
 | Anime-Sama | FR | ANIME | 2 |
 | AnimeGG | EN | ANIME | 2 |
@@ -28,6 +27,7 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | EffedUpMovies | EN | MOVIE | 1 |
 | EFukt | EN | MOVIE | 1 |
 | ePawg | EN | MOVIE | 1 |
+| EPorner | EN | MOVIE | 2 |
 | EroticMV | EN | MOVIE | 1 |
 | EroticTube | EN | MOVIE | 2 |
 | Evooli | EN | MOVIE | 1 |
@@ -75,7 +75,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | NekoSama | EN | ANIME | 2 |
 | NoodleMagazine | EN | MOVIE | 2 |
 | Notmik | EN | MOVIE | 1 |
-| Onlyjerk | EN | MOVIE | 1 |
 | Papystreaming | FR | MOVIE | 1 |
 | Pinoymoviepedia | EN | MOVIE | 1 |
 | PMVHaven | EN | MOVIE | 1 |
@@ -101,7 +100,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | RealityKings | EN | MOVIE | 2 |
 | Redgifs | EN | MOVIE | 2 |
 | RedPorn | EN | MOVIE | 1 |
-| RedTube | EN | MOVIE | 2 |
 | Rule34video | EN | MOVIE | 2 |
 | Samehadaku | EN | ANIME | 1 |
 | SexHD | EN | MOVIE | 1 |
@@ -113,7 +111,7 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Tabooporn | EN | MOVIE | 1 |
 | Thumbzilla | EN | MOVIE | 2 |
 | ToonTales | EN | ANIME | 1 |
-| TrendyPorn | EN | MOVIE | 2 |
+| TrendyPorn | EN | MOVIE | 1 |
 | Tube8 | EN | MOVIE | 2 |
 | Tubi | EN | MOVIE | 2 |
 | TurkPorno | EN | MOVIE | 1 |
@@ -126,6 +124,7 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | WatchPorn | EN | MOVIE | 2 |
 | XChina | EN | MOVIE | 1 |
 | XHamster | EN | MOVIE | 2 |
+| XMoviesForYou | EN | MOVIE | 1 |
 | XNalgas | EN | MOVIE | 1 |
 | XNXX | EN | MOVIE | 2 |
 | Xozilla | EN | MOVIE | 2 |
@@ -136,7 +135,6 @@ Adresse du canal : `https://raw.githubusercontent.com/Darkshado4321/endlesssea-e
 | Yesporn | EN | MOVIE | 2 |
 | Yespornplease | EN | MOVIE | 2 |
 | YouJizz | EN | MOVIE | 2 |
-| YouPorn | EN | MOVIE | 2 |
 | ZDKSerials | EN | SERIES | 1 |
 
 Les compteurs de flux sont ceux de la sonde (`verified`) : nombre de flux

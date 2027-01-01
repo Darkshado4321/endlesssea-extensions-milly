@@ -9,13 +9,13 @@ La publication est donc coupée en deux, sur un critère unique et vérifiable :
 
 | Canal | Adresse à coller dans l'application | Entrées |
 |---|---|---|
-| **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 131 |
-| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 350 |
+| **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 129 |
+| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 352 |
 
 Le pack d'extracteurs (`dev.endlesssea.milly.pack.extractors.milly`) est publié
 en plus, toujours dans le canal vérifié : ce n'est pas un catalogue, il n'est
 jamais sondé, mais la plupart des hébergeurs ne se résolvent que par lui.
-`index.json` compte donc **132 entrées**, `en-travaux/index.json` **350**.
+`index.json` compte donc **130 entrées**, `en-travaux/index.json` **352**.
 Les deux vivent dans le **même dépôt** et le même `dist/` : c'est la liste
 d'entrées qui change, pas les fichiers. Une source peut donc passer de l'un à
 l'autre sans que rien d'autre ne bouge, et un abonné au canal vérifié ne se
@@ -23,18 +23,18 @@ retrouve jamais avec une source en chantier dans son catalogue.
 
 ## Ce que contient chaque canal
 
-### Canal vérifié — 131 sources
+### Canal vérifié — 129 sources
 
 Un flux a été **lu** (URL de flux ou d'iframe récupérée, langue identifiée)
 lors de la dernière sonde. C'est le seul critère d'entrée. Liste complète :
 [CANAL-VERIFIE.md](CANAL-VERIFIE.md).
 
-### Canal en travaux — 350 sources
+### Canal en travaux — 352 sources
 
 | Verdict mesuré | Nombre | Signification |
 |---|---|---|
-| PARTIEL | 244 | catalogue/recherche/fiche OK, flux non obtenu |
-| CASSÉ | 68 | le site ne rend rien d'exploitable |
+| PARTIEL | 245 | catalogue/recherche/fiche OK, flux non obtenu |
+| CASSÉ | 69 | le site ne rend rien d'exploitable |
 | BLOQUÉ | 38 | fermé à la mesure : challenge anti-bot, zone géo, lecteur en JS impossible à suivre |
 
 Rien n'y est présenté comme fonctionnel : une source du canal en travaux peut

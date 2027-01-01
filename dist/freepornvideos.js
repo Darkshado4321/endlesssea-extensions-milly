@@ -2206,6 +2206,20 @@ function estFichierDirect(url) {
  * mesurable ainsi (une playlist fait 1 ko) : il n'est jamais écarté. */
 const HOTES_EXEMPLE = /(?:^|\.)(?:zencdn\.net|test-videos\.co\.uk|sample-videos\.com|w3schools\.com|commondatastorage\.googleapis\.com)$/i;
 
+/* Chemins qui ne contiennent JAMAIS un épisode : ce sont les boucles d'aperçu
+ * des CMS de sites vidéo. Relevé sur drtuber / iceporn / hd21 (même moteur,
+ * `player-v3`) : la page publie des dizaines d'adresses
+ * `/media/videos/tmb/<id>/<id>.mp4` — « tmb » pour *thumbnail* — qui pèsent
+ * 130 à 260 ko et durent trois secondes. C'est exactement le fichier de
+ * quelques mégaoctets que l'utilisateur retrouvait après un téléchargement. */
+const CHEMIN_APERCU = /(?:^|\/)(?:tmb|thumbs?|previews?|samples?|trailers?|teasers?)(?:\/|$)|(?:[._-])(?:preview|trailer|sample|teaser)[._-]/i;
+
+/* CDN PUBLICITAIRES. Relevé sur jizzbunker / underhentai / xmoviesforyou : la
+ * page publie `ht-cdn2.adtng.com/a7/creatives/…/1209106_video.mp4`, c'est-à-dire
+ * une vidéo de publicité, pas le contenu du site — 471 à 598 ko, comptée comme
+ * un flux. Aucun de ces hôtes ne sert jamais un épisode. */
+const HOTES_PUB = /(?:^|\.)(?:adtng\.com|exoclick\.com|exosrv\.com|trafficjunky\.net|trafficjunky\.com|juicyads\.com|adsterra\.com|tsyndicate\.com|adnium\.com|popads\.net|realsrv\.com|doublepimp\.com)$/i;
+
 async function ecarterExtraits(links) {
   const liste = Array.isArray(links) ? links : [];
 
@@ -2226,6 +2240,14 @@ async function ecarterExtraits(links) {
     const u = analyserUrl(l && l.url);
     if (u && HOTES_EXEMPLE.test(u.hostname || "")) {
       log("extrait écarté (vidéo d'exemple hébergée chez " + u.hostname + ") : " + String(l.url).slice(0, 80));
+      continue;
+    }
+    if (u && HOTES_PUB.test(u.hostname || "")) {
+      log("vidéo publicitaire écartée (" + u.hostname + ") : " + String(l.url).slice(0, 80));
+      continue;
+    }
+    if (u && CHEMIN_APERCU.test(u.pathname || "")) {
+      log("aperçu écarté (boucle de trois secondes, pas un épisode) : " + String(l.url).slice(0, 90));
       continue;
     }
     const t = tailles[l.url];

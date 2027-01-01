@@ -12,8 +12,8 @@ vérifié — elle n'est pas perdue pour autant, elle est dans l'autre.
 
 | Canal | Adresse | Entrées |
 |---|---|---:|
-| **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 132 |
-| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 349 |
+| **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 130 |
+| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 351 |
 
 Même dépôt, mêmes scripts : c'est la liste d'entrées qui change. Un abonné
 au canal vérifié ne voit donc jamais arriver une source en chantier, et une
@@ -34,9 +34,9 @@ collision avec le dépôt officiel, les deux peuvent cohabiter.
 
 ## État publié
 
-- index **v161**, mesure du 2027-01-01 ;
-- canal vérifié : **132 entrées** ; canal en travaux : **349 entrées** ;
-- **95** sources marquées 18+ dans le canal vérifié ;
+- index **v162**, mesure du 2027-01-01 ;
+- canal vérifié : **130 entrées** ; canal en travaux : **351 entrées** ;
+- **93** sources marquées 18+ dans le canal vérifié ;
 - tailles et empreintes SHA-256 recalculées pour chaque script ;
 - contrôle automatique en CI (`tools/validate_milly.py`, un appel par canal).
 
@@ -59,7 +59,7 @@ dans `docs/verification-live.json` et `docs/ETAT-DES-SOURCES.md`.
 
 ## Doublons avec le dépôt officiel
 
-40 sources de ce canal portent le même site qu'une extension
+39 sources de ce canal portent le même site qu'une extension
 du dépôt officiel. Les deux peuvent être installées, mais la version
 officielle est maintenue et vérifiée à la main : à préférer.
 
@@ -71,6 +71,7 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | CpasMieux | `dev.endlesssea.ext.cpasmieux` |
 | EFukt | `dev.endlesssea.ext.efukt` |
 | ePawg | `dev.endlesssea.ext.epawg` |
+| EPorner | `dev.endlesssea.ext.eporner` |
 | Frembed | `dev.endlesssea.ext.frembed` |
 | FrenchStream | `dev.endlesssea.ext.frenchstream` |
 | FullPorner | `dev.endlesssea.ext.fullporner` |
@@ -88,7 +89,6 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | PornDig | `dev.endlesssea.ext.porndig` |
 | PornOne | `dev.endlesssea.ext.pornone` |
 | Redgifs | `dev.endlesssea.ext.redgifs` |
-| RedTube | `dev.endlesssea.ext.redtube` |
 | Rule34video | `dev.endlesssea.ext.rule34video` |
 | SexU | `dev.endlesssea.ext.sexu` |
 | SexVid | `dev.endlesssea.ext.sexvid` |
@@ -104,14 +104,12 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | XVideos | `dev.endlesssea.ext.xvideos` |
 | Yesporn | `dev.endlesssea.ext.yesporn` |
 | YouJizz | `dev.endlesssea.ext.youjizz` |
-| YouPorn | `dev.endlesssea.ext.youporn` |
 
 ## Extensions
 
 | Extension | Identifiant | Version | Langues | Types | 18+ | État |
 |---|---|---|---|---|---:|---|
 | Aagmaal | `dev.endlesssea.milly.ext.aagmaal` | 0.1.0 | en | MOVIE | oui | — |
-| AdultTube | `dev.endlesssea.milly.ext.adulttube` | 0.1.0 | en | MOVIE | oui | — |
 | Al4a | `dev.endlesssea.milly.ext.al4a` | 0.1.0 | en | MOVIE | oui | — |
 | Anime-Sama | `dev.endlesssea.milly.ext.animesama` | 0.4.0 | fr | ANIME | non | — |
 | AnimeGG | `dev.endlesssea.milly.ext.animegg` | 0.1.0 | en | ANIME | non | — |
@@ -131,6 +129,7 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | EffedUpMovies | `dev.endlesssea.milly.ext.effedupmovies` | 0.1.0 | en | MOVIE | non | — |
 | EFukt | `dev.endlesssea.milly.ext.efukt` | 0.1.0 | en | MOVIE | oui | — |
 | ePawg | `dev.endlesssea.milly.ext.epawg` | 0.1.0 | en | MOVIE | oui | — |
+| EPorner | `dev.endlesssea.milly.ext.eporner` | 2.0.0 | en | MOVIE | oui | — |
 | EroticMV | `dev.endlesssea.milly.ext.eroticmv` | 0.1.0 | en | MOVIE | oui | — |
 | EroticTube | `dev.endlesssea.milly.ext.erotictube` | 0.1.0 | en | MOVIE | oui | — |
 | Evooli | `dev.endlesssea.milly.ext.evooli` | 0.1.0 | en | MOVIE | non | — |
@@ -178,7 +177,6 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | NekoSama | `dev.endlesssea.milly.ext.nekosama` | 0.1.0 | en | ANIME | non | — |
 | NoodleMagazine | `dev.endlesssea.milly.ext.noodlemagazine` | 0.1.0 | en | MOVIE | oui | — |
 | Notmik | `dev.endlesssea.milly.ext.notmik` | 0.1.0 | en | MOVIE | non | — |
-| Onlyjerk | `dev.endlesssea.milly.ext.onlyjerk` | 0.1.0 | en | MOVIE | non | — |
 | Pack Extracteurs Milly | `dev.endlesssea.milly.pack.extractors.milly` | 1.15.0 | fr | — | non | — |
 | Papystreaming | `dev.endlesssea.milly.ext.papystreaming` | 0.1.0 | fr | MOVIE | non | — |
 | Pinoymoviepedia | `dev.endlesssea.milly.ext.pinoymoviepedia` | 0.1.0 | en | MOVIE | non | — |
@@ -205,7 +203,6 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | RealityKings | `dev.endlesssea.milly.ext.realitykings` | 0.1.0 | en | MOVIE | oui | — |
 | Redgifs | `dev.endlesssea.milly.ext.redgifs` | 0.2.0 | en | MOVIE | oui | — |
 | RedPorn | `dev.endlesssea.milly.ext.redporn` | 0.1.0 | en | MOVIE | oui | — |
-| RedTube | `dev.endlesssea.milly.ext.redtube` | 0.1.0 | en | MOVIE | oui | — |
 | Rule34video | `dev.endlesssea.milly.ext.rule34video` | 0.1.0 | en | MOVIE | oui | — |
 | Samehadaku | `dev.endlesssea.milly.ext.samehadaku` | 0.1.0 | en | ANIME | non | — |
 | SexHD | `dev.endlesssea.milly.ext.sexhd` | 0.1.0 | en | MOVIE | oui | — |
@@ -230,6 +227,7 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | WatchPorn | `dev.endlesssea.milly.ext.watchporn` | 0.1.0 | en | MOVIE | oui | — |
 | XChina | `dev.endlesssea.milly.ext.xchina` | 0.2.0 | en | MOVIE | oui | — |
 | XHamster | `dev.endlesssea.milly.ext.xhamster` | 0.1.0 | en | MOVIE | oui | — |
+| XMoviesForYou | `dev.endlesssea.milly.ext.xmoviesforyou` | 0.1.0 | en | MOVIE | non | — |
 | XNalgas | `dev.endlesssea.milly.ext.xnalgas` | 0.1.0 | en | MOVIE | oui | — |
 | XNXX | `dev.endlesssea.milly.ext.xnxx` | 0.2.0 | en | MOVIE | oui | — |
 | Xozilla | `dev.endlesssea.milly.ext.xozilla` | 0.1.0 | en | MOVIE | oui | — |
@@ -240,10 +238,9 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | Yesporn | `dev.endlesssea.milly.ext.yesporn` | 0.1.0 | en | MOVIE | oui | — |
 | Yespornplease | `dev.endlesssea.milly.ext.yespornplease` | 0.1.0 | en | MOVIE | oui | — |
 | YouJizz | `dev.endlesssea.milly.ext.youjizz` | 0.1.0 | en | MOVIE | oui | — |
-| YouPorn | `dev.endlesssea.milly.ext.youporn` | 0.1.0 | en | MOVIE | oui | — |
 | ZDKSerials | `dev.endlesssea.milly.ext.zdkserials` | 0.1.0 | en | SERIES | non | — |
 
-Les 349 autres sources (flux non vérifié) sont listées
+Les 351 autres sources (flux non vérifié) sont listées
 dans `docs/CANAL-EN-TRAVAUX.md` et publiées dans le canal
 `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json`.
 
