@@ -4897,3 +4897,67 @@ kilo-octets. Une taille inconnue garde « Taille non annoncée ».
 - **Canal Milly v168** : commit `03b6045`, release `v168`, 131 sources vérifiées.
   Empreinte du script servi vérifiée (fapgoat : 205 939 o, SHA-256 identique à
   l'index).
+
+## BX — « Sendvid n'est pas un serveur ? » et « beaucoup sans serveur » (2026-12-29)
+
+Retour de l'utilisatrice après la 2.0.44 : « Sendvid n'est pas un serveur ? Je
+crois qu'il marche mais il y a juste des bugs » et « dans les extensions
+vérifiées, il y a beaucoup qui n'ont pas de serveur ou manquantes ».
+
+### 1. Elle avait raison : le filtre par la taille est supprimé
+
+La 2.0.44 écartait tout fichier mesuré sous 900 ko. C'était une déduction trop
+forte : un fichier court reste un fichier servi. SendVid sur Anime-Sama pèse
+36 789 octets (5,01 s) — un extrait de démonstration, mais **un flux qui répond**.
+Il réapparaît donc, et l'écran l'étiquette au lieu de le cacher :
+
+| Mesure | Affichage |
+|---|---|
+| fichier direct < 2 Mo pour un épisode > 2 min | « 34 Ko annoncés · extrait probable, pas l'épisode entier » |
+| taille inconnue | « Taille non annoncée » |
+| sous le mégaoctet | kilo-octets (« 34 Ko »), plus jamais « 0 Mo » |
+
+Restent écartés : les boucles d'aperçu des CMS (`/vp/<n>/p320-180.mp4`,
+`preview/`, `tmb/`, `sample/`), les hôtes publicitaires, et les liens qui
+répondent 404/410.
+
+### 2. « Beaucoup sans serveur » : mesuré puis corrigé, cause par cause
+
+Nouveau harnais `tools/diagnostic_rapide.js` (une fiche par source, une ligne TSV
+écrite au fil de l'eau : `essai_multi.js` avait été tué par le noyau à la 85ᵉ
+source sur 131, tout en mémoire).
+
+| Version | OK | sans lien | catalogue vide |
+|---|---|---|---|
+| avant | 119 | 8 | 3 |
+| **après** | **121** | 6 | 3 |
+
+Six causes distinctes, chacune vérifiée en direct :
+
+| Cause | Source témoin | Correctif |
+|---|---|---|
+| Abyssplayer : blob chiffré, aucun flux dans le HTML | banglaplex (0 → 1) | l'extension passe la page à l'application en `esabyss://abyss/…`, qu'`EsAbyss` déchiffre déjà ; le filtre d'URL rejetait en plus ce lien comme « difforme » |
+| NHPlayer : flux en base64 dans `data-id` | animeidhentai (0 → 1) | décodage `<mp4>\|<expiration>\|<signature>` |
+| Flux RSS pris pour un épisode | hentaivideo (0 → 1) | `makeEpisode` refuse `/feed`, `?feed=`, `/rss/` (WordPress expose `…/episode-1/feed` en `<link rel="alternate">`) |
+| Extension d'image lue sur la REQUÊTE | fyptt (0 → 1) | `…/fypttjwstrhls.php?fileid=…&poster=….webp` passait pour une image : test sur le chemin, dans `isNoiseUrl` **et** `embedUrlsFrom` |
+| Entités HTML dans les `iframe` | fyptt | `&#038;` → `&` avant résolution |
+| Doublons de jetons | erotictube | `utc`, `cdn`, `md5`, `secure` hors de la clé de fichier |
+
+### 3. Ce qui reste ouvert, mesure à l'appui
+
+| Source | Constat |
+|---|---|
+| bangbros, pornflip, turkporno | lecteur monté en JavaScript (`w3play.cdnly.pics` : jeton `player-session`, API non publiée) |
+| coflix, frenchstream | aucun lecteur dans le HTML ; l'application tente la page rendue avant de conclure |
+| effedupmovies | 401 + défi JS (« You will be let in shortly ») |
+| animegg, tubi | catalogue (aucune carte dans les trois premières rubriques) |
+| xmoviesforyou | la fiche ne publie qu'une redirection publicitaire (`adtng.com`) |
+
+### Livraison
+
+- **Canal Milly v169** : commit `7766016`, release `v169`, 131 sources vérifiées ;
+  empreintes des scripts servis vérifiées une à une après publication (fyptt,
+  hentaivideo, animesama, fapgoat : identiques à l'index).
+- **App 2.0.45** : commit `ce611be9`, tag `v2.0.45`, release publiée —
+  `endless-sea-2.0.45.apk` (15,6 Mo), workflows Release / Android CI /
+  instrumented **succès ×3**.

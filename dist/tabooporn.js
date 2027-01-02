@@ -415,11 +415,35 @@ function looksLikeVideoUrl(url) {
   return path.length >= 8;
 }
 
+/**
+ * Vrai pour une redirection de tracking (publicité) déguisée en fiche.
+ *
+ * Le critère est le COUPLE « segment de sortie + destination en paramètre » :
+ *   https://site/away/tab?to=<base64>        → sortie (mesuré sur pornflip)
+ *   https://site/out?url=<url>               → sortie
+ *   https://site/click/1-1/video/<slug>.html → PAS une sortie : c'est le lien
+ *                                              normal de hentaicity, qu'il ne
+ *                                              faut pas jeter.
+ */
+function estLienDeSortie(url) {
+  let u = null;
+  try { u = new URL(url); } catch (e) { return false; }
+  const chemin = u.pathname || "";
+  const parametre = /[?&](to|url|u|target|dest|destination|redirect|link|goto)=/i.test(u.search || "");
+  if (!parametre) return false;
+  return /(^|\/)(away|awaytab|out|outlink|redirect|redir|exit|exitlink|track|tracking|click|clickthru|visit|goto)(\/|$)/i
+    .test(chemin);
+}
+
 function itemFromParts(href, title, poster) {
   const url = absUrl(href);
   const cleanTitle = cleanText(title);
   if (!url || !cleanTitle || cleanTitle.length < 3) return null;
   if (!looksLikeVideoUrl(url)) return null;
+  // Liens de SORTIE publicitaires déguisés en fiches (« /away/tab?to=… »
+  // mesuré sur pornflip, « /out?url=… », « /go/… ») : la page chargée ensuite
+  // ne contient aucun lecteur, la carte était donc une impasse.
+  if (estLienDeSortie(url)) return null;
   // Titres de NAVIGATION pris pour des fiches (« Enter AnimeDekho »,
   // « Browse Anime », « Tipe anime Series, movie, OVA »…) : mesuré sur 83
   // sources, la première carte du catalogue pouvait être un lien de menu.

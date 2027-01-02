@@ -1,7 +1,7 @@
 # Endless Sea — canal Milly
 
 Portage des sources CloudStream vers le format JavaScript d'Endless Sea
-(moteur commun, une configuration par site) : **481 sources**.
+(moteur commun, une configuration par site) : **480 sources**.
 
 ## Deux canaux : ce qui marche, ce qui ne marche pas encore
 
@@ -13,7 +13,7 @@ vérifié — elle n'est pas perdue pour autant, elle est dans l'autre.
 | Canal | Adresse | Entrées |
 |---|---|---:|
 | **Milly — extensions vérifiées** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/index.json` | 131 |
-| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 350 |
+| **Milly — en travaux** | `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json` | 349 |
 
 Même dépôt, mêmes scripts : c'est la liste d'entrées qui change. Un abonné
 au canal vérifié ne voit donc jamais arriver une source en chantier, et une
@@ -34,8 +34,8 @@ collision avec le dépôt officiel, les deux peuvent cohabiter.
 
 ## État publié
 
-- index **v167**, mesure du 2027-01-01 ;
-- canal vérifié : **131 entrées** ; canal en travaux : **350 entrées** ;
+- index **v167**, mesure du 2027-01-02 ;
+- canal vérifié : **131 entrées** ; canal en travaux : **349 entrées** ;
 - **93** sources marquées 18+ dans le canal vérifié ;
 - tailles et empreintes SHA-256 recalculées pour chaque script ;
 - contrôle automatique en CI (`tools/validate_milly.py`, un appel par canal).
@@ -70,55 +70,6 @@ dans `docs/verification-live.json` et `docs/ETAT-DES-SOURCES.md`.
 
 Le détail par source (catalogues, cartes, recherche, serveurs) est dans
 `docs/ETAT-DES-SOURCES.md`.
-
-## Doublons avec le dépôt officiel
-
-40 sources de ce canal portent le même site qu'une extension
-du dépôt officiel. Les deux peuvent être installées, mais la version
-officielle est maintenue et vérifiée à la main : à préférer.
-
-| Extension du canal | Extension officielle |
-|---|---|
-| Anime-Sama | `dev.endlesssea.ext.animesama` |
-| Beeg | `dev.endlesssea.ext.beeg` |
-| Coflix | `dev.endlesssea.ext.coflix` |
-| CpasMieux | `dev.endlesssea.ext.cpasmieux` |
-| EFukt | `dev.endlesssea.ext.efukt` |
-| ePawg | `dev.endlesssea.ext.epawg` |
-| EPorner | `dev.endlesssea.ext.eporner` |
-| Frembed | `dev.endlesssea.ext.frembed` |
-| FrenchStream | `dev.endlesssea.ext.frenchstream` |
-| FullPorner | `dev.endlesssea.ext.fullporner` |
-| GFsVids | `dev.endlesssea.ext.gfsvids` |
-| HDSS | `dev.endlesssea.ext.hdss` |
-| HeavyR | `dev.endlesssea.ext.heavyr` |
-| HentaiVostFR | `dev.endlesssea.ext.hentaivostfr` |
-| HentaiWorld | `dev.endlesssea.ext.hentaiworld` |
-| Javtiful | `dev.endlesssea.ext.javtiful` |
-| Maheir | `dev.endlesssea.ext.maheir` |
-| MissAV | `dev.endlesssea.ext.missav` |
-| MovieBox | `dev.endlesssea.ext.moviebox` |
-| NoodleMagazine | `dev.endlesssea.ext.noodlemagazine` |
-| Porn.com | `dev.endlesssea.ext.porncom` |
-| Porn00 | `dev.endlesssea.ext.porn00` |
-| PornDig | `dev.endlesssea.ext.porndig` |
-| PornOne | `dev.endlesssea.ext.pornone` |
-| Redgifs | `dev.endlesssea.ext.redgifs` |
-| Rule34video | `dev.endlesssea.ext.rule34video` |
-| SexU | `dev.endlesssea.ext.sexu` |
-| SexVid | `dev.endlesssea.ext.sexvid` |
-| Thumbzilla | `dev.endlesssea.ext.thumbzilla` |
-| TrendyPorn | `dev.endlesssea.ext.trendyporn` |
-| Tube8 | `dev.endlesssea.ext.tube8` |
-| UnusualPornX | `dev.endlesssea.ext.unusualpornx` |
-| VostFree | `dev.endlesssea.ext.vostfree` |
-| XChina | `dev.endlesssea.ext.xchina` |
-| XHamster | `dev.endlesssea.ext.xhamster` |
-| XNXX | `dev.endlesssea.ext.xnxx` |
-| Xozilla | `dev.endlesssea.ext.xozilla` |
-| XVideos | `dev.endlesssea.ext.xvideos` |
-| Yesporn | `dev.endlesssea.ext.yesporn` |
-| YouJizz | `dev.endlesssea.ext.youjizz` |
 
 ## Extensions
 
@@ -256,7 +207,7 @@ officielle est maintenue et vérifiée à la main : à préférer.
 | YouJizz | `dev.endlesssea.milly.ext.youjizz` | 0.1.0 | en | MOVIE | oui | OK |
 | ZDKSerials | `dev.endlesssea.milly.ext.zdkserials` | 0.1.0 | en | SERIES | non | OK |
 
-Les 350 autres sources (flux non vérifié) sont listées
+Les 349 autres sources (flux non vérifié) sont listées
 dans `docs/CANAL-EN-TRAVAUX.md` et publiées dans le canal
 `https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/en-travaux/index.json`.
 
