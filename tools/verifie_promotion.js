@@ -23,6 +23,7 @@ const opt = (n, d) => {
 };
 const DIR = path.resolve(opt("dir", path.join(__dirname, "..", "dist")));
 const TSV = opt("tsv", "/tmp/promotion.tsv");
+const PAR = Math.max(1, parseInt(opt("par", "1"), 10));
 const SLUGS = opt("slugs", "").split(",").map((s) => s.trim()).filter(Boolean);
 
 /* Lit au plus quelques kilo-octets et coupe la connexion.
@@ -60,26 +61,48 @@ async function litEntete(url, headers) {
   }
 }
 
-/** Classe un lien : "hls" | "fichier" | "" (page, pub, rien). */
+/** Vrai si la réponse est un flux, d'après son début et son type. */
+function estFlux(r) {
+  if (!r || (r.code !== 200 && r.code !== 206)) return "";
+  if (/^\s*#EXTM3U/.test(r.debut)) return "hls";
+  if (/^video\//.test(r.type) || /octet-stream/.test(r.type)) return "fichier";
+  // Un CDN qui ne dit pas son type mais commence par une signature vidéo :
+  // `ftyp` (MP4/MOV) ou `\x1aE\xdf\xa3` (MKV) dans les premiers octets.
+  if (/ftyp|^\x1aE\xdf\xa3/.test(r.debut)) return "fichier";
+  return "";
+}
+
+/** Classe un lien : "hls" | "fichier" | "" (page, pub, rien).
+ *
+ * Deuxième essai avec `Origin` : plusieurs CDN HLS refusent (403) une requête
+ * qui n'apporte que le `Referer` — même piège que sur xmoviesforyou. Ce n'est
+ * pas une preuve d'échec de la source, seulement un en-tête manquant : sans
+ * cette seconde chance, `asianpinay` et consorts restaient « en travaux ». */
 async function nature(url, headers) {
   if (/^esabyss:\/\//i.test(url)) return "app";
+  const h = Object.assign({}, headers || {});
   try {
-    const r = await litEntete(url, headers);
-    if (r.code !== 200 && r.code !== 206) return "";
-    if (/^\s*#EXTM3U/.test(r.debut)) return "hls";
-    if (/^video\//.test(r.type) || /octet-stream/.test(r.type)) return "fichier";
-    // Un CDN qui ne dit pas son type mais commence par une signature video :
-    // `ftyp` (MP4/MOV) ou `ID3`/`\x1aE\xdf\xa3` (MKV) dans les premiers octets.
-    if (/ftyp|^\x1aE\xdf\xa3/.test(r.debut)) return "fichier";
+    const premier = await litEntete(url, h);
+    const vu = estFlux(premier);
+    if (vu) return vu;
+
+    const referer = h.Referer || h.referer || "";
+    if (referer && !h.Origin && !h.origin) {
+      let origine = "";
+      try { origine = new URL(referer).origin; } catch (e) { origine = ""; }
+      if (origine) {
+        const second = await litEntete(url, Object.assign({}, h, { Origin: origine }));
+        const vu2 = estFlux(second);
+        if (vu2) return vu2;
+      }
+    }
     return "";
   } catch (e) {
     return "";
   }
 }
 
-(async () => {
-  const lignes = [["slug", "verdict", "liens", "flux", "preuve"].join("\t")];
-  for (const slug of SLUGS) {
+async function uneSource(slug) {
     let ligne;
     try {
       const { sb } = charge(slug, DIR);
@@ -111,5 +134,15 @@ async function nature(url, headers) {
     const sortie = ligne.join("\t");
     fs.appendFileSync(TSV, sortie + "\n");
     console.log(sortie);
-  }
-})();
+}
+
+(async () => {
+  fs.writeFileSync(TSV, ["slug", "verdict", "liens", "flux", "preuve"].join("\t") + "\n");
+  const file = SLUGS.slice();
+  await Promise.all(
+    Array.from({ length: Math.min(PAR, file.length) }, async () => {
+      while (file.length) await uneSource(file.shift());
+    })
+  );
+  console.log("terminé : " + TSV);
+})().catch((e) => { console.error(e); process.exit(1); });

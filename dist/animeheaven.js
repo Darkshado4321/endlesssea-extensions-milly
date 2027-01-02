@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.milly.milly.milly.ext.animeheaven","name":"AnimeHeaven","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["ANIME"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"AnimeHeaven — catalogue anime en anglais, catalogue et recherche propres au site.","en":"AnimeHeaven — English anime catalogue, with the site's own catalogue and search."},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeheaven.png","sourceUrl":"https://animeheaven.me"}
+// @manifest {"id":"dev.endlesssea.milly.milly.milly.milly.ext.animeheaven","name":"AnimeHeaven","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["ANIME"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"AnimeHeaven — catalogue anime en anglais, catalogue et recherche propres au site.","en":"AnimeHeaven — English anime catalogue, with the site's own catalogue and search."},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/animeheaven.png","sourceUrl":"https://animeheaven.me"}
 // Moteur commun des extensions Endless Sea portées depuis CloudStream.
 // La configuration propre à chaque site est injectée dans SITE par le
 // générateur (tools/generate.py) : domaine, rubriques, motifs de
@@ -378,7 +378,15 @@ function looksLikeVideoUrl(url) {
   const hostOf = function (u) { return ((/^https?:\/\/([^/]+)/i.exec(u || "") || [])[1] || "").replace(/^www\./, ""); };
   const urlHost = hostOf(url).replace(/\d+\.lat$/, ".lat");
   const baseHost = hostOf(SITE.base).replace(/\d+\.lat$/, ".lat");
-  if (urlHost && baseHost && urlHost !== baseHost) return false;
+  // Même SITE, autre sous-domaine : aflamk1 sert sa page sur `ar.aflamk1.net`
+  // et ses fiches sur `www.aflamk1.net` — comparés à la lettre, aucun lien ne
+  // passait et le catalogue restait vide. On compare le domaine d'enregistrement
+  // (`exemple.tld`), pas l'hôte complet.
+  const domaineDe = function (h) {
+    const parties = String(h || "").split(".").filter(Boolean);
+    return parties.length >= 2 ? parties.slice(-2).join(".") : String(h || "");
+  };
+  if (urlHost && baseHost && domaineDe(urlHost) !== domaineDe(baseHost)) return false;
   if (path.indexOf("://") >= 0) return false;
   path = path.split(/[?#]/)[0];
   // Tuiles de rubriques/genres, pas des fiches (ex. MovieBox /web/tv-series?genre=).
@@ -527,6 +535,50 @@ function cardsFromAnchors(page) {
     if (!poster && cleanText(title).length < 12) continue;
     const item = itemFromParts(href, title, poster);
     if (item) out.push(item);
+  }
+  return out;
+}
+
+/* ---------------------------------------------------------------------------
+ * Catalogues KVS chargés en AJAX (`#list_videos_…` vide dans le HTML).
+ *
+ * Mesuré sur aflamk1 le 2026-12-29 : la page d'accueil fait 63 ko et ne
+ * contient AUCUNE fiche ; les vignettes arrivent par
+ *   /?mode=async&function=get_block&block_id=list_videos_most_recent_videos&from=1
+ * qui rend 32 ko de HTML avec les 24 fiches. Le site ne le fait qu'en
+ * JavaScript ; la page rendue en WebView ne suffit pas non plus (le bloc
+ * apparaît après un défilement). Le bloc est donc demandé directement.
+ *
+ * La même famille de gabarit (KVS) sert des centaines de tubes : c'est un
+ * repli générique, pas un cas particulier.
+ * ------------------------------------------------------------------------- */
+async function kvsCards(body, pageUrl, numero) {
+  const texte = String(body || "");
+  if (texte.indexOf("list_videos_") < 0 && texte.indexOf("data-block-id=") < 0) return [];
+  const ids = [];
+  const re = /data-block-id="(list_videos_[A-Za-z0-9_]+)"/g;
+  let m;
+  while ((m = re.exec(texte)) !== null) {
+    if (ids.indexOf(m[1]) < 0) ids.push(m[1]);
+    if (ids.length >= 2) break;
+  }
+  const u = analyserUrl(pageUrl) || {};
+  const origine = u.hostname ? (u.scheme || "https") + "://" + u.hostname : "";
+  if (!origine || !ids.length) return [];
+  const out = [];
+  for (const id of ids) {
+    const from = (Math.max(1, Number(numero) || 1) - 1) * 24 + 1;
+    const bloc =
+      origine + "/?mode=async&function=get_block&block_id=" + encodeURIComponent(id) +
+      "&sort_by=&from=" + from;
+    try {
+      const fragment = await fetchPage(bloc, pageUrl);
+      for (const item of cardsFromAnchors(fragment)) out.push(item);
+    } catch (e) {
+      if (isChallenge(e)) throw e;
+      log("bloc KVS illisible (" + id + ") : " + e);
+    }
+    if (out.length >= 8) break;
   }
   return out;
 }
@@ -867,6 +919,14 @@ async function getMainPage(page, category) {
       if (rendered) {
         items = parseCards(rendered, url);
         if (items.length) log("catalogue rendu " + url + " -> " + items.length + " cartes");
+      }
+    }
+    // Blocs chargés en AJAX : la page ne porte qu'un conteneur vide.
+    if (!items.length) {
+      const kvs = await kvsCards(body, url, p);
+      if (kvs.length) {
+        items = kvs;
+        log("bloc KVS " + url + " -> " + kvs.length + " cartes");
       }
     }
     log("catalogue " + url + " -> " + items.length + " cartes");
