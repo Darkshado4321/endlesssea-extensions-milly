@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.milly.ext.bandcamp","name":"Bandcamp","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"Bandcamp — catalogue musique en anglais, catalogue et recherche propres au site.","en":"Bandcamp — English music catalogue, with the site's own catalogue and search."},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/bandcamp.png","sourceUrl":"https://bandcamp.com"}
+// @manifest {"id":"dev.endlesssea.milly.milly.ext.bandcamp","name":"Bandcamp","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"Bandcamp — catalogue films en anglais, catalogue et recherche propres au site.","en":"Bandcamp — English movies catalogue, with the site's own catalogue and search."},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/bandcamp.png","sourceUrl":"https://bandcamp.com"}
 // Moteur commun des extensions Endless Sea portées depuis CloudStream.
 // La configuration propre à chaque site est injectée dans SITE par le
 // générateur (tools/generate.py) : domaine, rubriques, motifs de
@@ -8,7 +8,7 @@
 //   load(url) / loadLinks(payloadJson)
 
 const SITE = {
-  "id": "dev.endlesssea.milly.ext.bandcamp",
+  "id": "dev.endlesssea.ext.bandcamp",
   "name": "Bandcamp",
   "base": "https://bandcamp.com",
   "type": "MOVIE",
@@ -315,7 +315,7 @@ function hexDecode(hex) {
 // ---------------------------------------------------------------------
 
 const NAV_PATH =
-  /\/(login|signin|signup|register|account|profile|settings|upload|premium|join|logout|search|tags?|categor(?:y|ies)|channels?|models?|pornstars?|actors?|studios?|playlists?|community|forum|blog|about|contact|privacy|terms|dmca|2257|faq|help)(\/|$|\?)/i;
+  /\/(login|signin|signup|register|account|profile|settings|upload|premium|join|logout|search|tags?|categor(?:y|ies)|channels?|models?|pornstars?|actors?|studios?|playlists?|community|forum|blog|about|contact|privacy|terms|dmca|2257|faq|help|pictures?|photos?|galleries|gallery|pages?|live|trending|latest|newest|popular|random|top)(\/|$|\?)/i;
 
 // Chemins des rubriques déclarées dans la configuration. Une carte dont
 // l'URL est une rubrique n'est pas une fiche : c'était le défaut de Javx
@@ -384,7 +384,7 @@ function looksLikeVideoUrl(url) {
     const generic = SITE.videoPath === "^/[^/]+/$" || SITE.videoPath === "^/[^/]+$";
     if (new RegExp(SITE.videoPath, "i").test(path)) {
       // Slug générique : exclure les sections du site.
-      if (generic && /^\/(popular|trending|latest|newest|videos?|movies|genre|genres|category|categories|tag|tags|home|create-account|login|register|id|fr|en|de|es|it|pt|ru|ja|ko|zh|most-viewed|most-rating|director|performer|gallery|phototype|pages?|live|pornstars?|studios?|channels?|models?|actors?|search|about|contact|privacy|terms|dmca|upload|premium)\/?$/i.test(path)) return false;
+      if (generic && /^\/(popular|trending|latest|newest|videos?|movies|genre|genres|category|categories|tag|tags|home|create-account|login|register|id|fr|en|de|es|it|pt|ru|ja|ko|zh|most-viewed|most-rating|director|performer|gallery|galleries|pictures?|photos?|phototype|pages?|live|pornstars?|studios?|channels?|models?|actors?|search|about|contact|privacy|terms|dmca|upload|premium)\/?$/i.test(path)) return false;
       return true;
     }
     if (!generic) return false;
@@ -2281,6 +2281,9 @@ function linkHeaders(url, referer) {
 // On nettoie, on journalise, et on écarte. La liste est volontairement étroite :
 // beaucoup de flux valides n'ont aucune extension dans leur chemin
 // (`/get_file/…`, `/vid/6603/720`, `streamtape.com/get_video?id=…`).
+/** Chemins qui ne portent jamais le film : bannières et pré-rolls des CDN. */
+const CHEMIN_PUB = /\/(ads?|adv|advert\w*|promos?|banners?|prerolls?|pre-rolls?)\//i;
+
 const HOTE_FAUX_TLD = /\.(mp4|m3u8|webm|mkv|mpd|ts|mp3|mp4|avi|flv|mov|m4v)$/i;
 
 function urlFluxPropre(url) {
@@ -2494,6 +2497,13 @@ async function ecarterExtraits(links) {
     }
     if (u && HOTES_PUB.test(u.hostname || "")) {
       log("vidéo publicitaire écartée (" + u.hostname + ") : " + String(l.url).slice(0, 80));
+      continue;
+    }
+    // Bandeau publicitaire servi par le CDN de la source (xmoviesforyou :
+    // xmoviescdn.online/ads/stripchat-preroll-christmas.mp4). Il passait toutes
+    // les autres gardes et se retrouvait en tête de liste.
+    if (u && CHEMIN_PUB.test(u.pathname || "")) {
+      log("vidéo publicitaire écartée (chemin " + u.pathname + ") : " + String(l.url).slice(0, 80));
       continue;
     }
     if (u && CHEMIN_APERCU_RESOLUTION.test(u.pathname || "")) {
@@ -3627,6 +3637,40 @@ async function movixApiLinks(pageUrl) {
   return out;
 }
 
+
+/**
+ * xmoviesforyou — le lecteur ne publie RIEN dans la page : un script inline
+ * déclare `STREAM = { videoId: "1798…", target: "dedi_1" }` puis interroge
+ * `/api/stream/<videoId>?target=<target>&server=<n>`, qui rend l'URL HLS.
+ *
+ * Mesuré : la fiche n'a que des `iframe` publicitaires (adtng, septaent) ; les
+ * quatre « lecteurs » trouvés par le moteur étaient donc des publicités, et la
+ * source comptait comme « sans serveur ». Le CDN, lui, exige un en-tête
+ * `Origin` : `linkObject` le pose déjà.
+ */
+async function xmfuLinks(page, pageUrl) {
+  const id = /videoId\s*:\s*"([0-9]+)"/.exec(page);
+  if (!id) return [];
+  const target = (/target\s*:\s*"([^"]+)"/.exec(page) || [0, "dedi_1"])[1];
+  const base = (SITE.base || "https://xmoviesforyou.com").replace(/\/$/, "");
+  const out = [];
+  for (const serveur of [1, 2]) {
+    try {
+      const api = base + "/api/stream/" + encodeURIComponent(id[1]) +
+        "?target=" + encodeURIComponent(target) + "&server=" + serveur;
+      const reponse = JSON.parse(await fetchPage(api, pageUrl));
+      if (reponse && reponse.url) {
+        const lien = linkObject(reponse.url, "", pageUrl, "HLS");
+        lien.server = SITE.name + (serveur > 1 ? " (serveur " + serveur + ")" : "");
+        out.push(lien);
+      }
+    } catch (e) {
+      log("xmfu serveur " + serveur + " : " + e);
+    }
+  }
+  return out;
+}
+
 async function siteSpecificLinks(page, pageUrl) {
   if (SITE.movixApi || /movix\.(ninja|taxi|men|watch)/i.test(SITE.base || "") ||
       /movix\.(ninja|taxi|men|watch)/i.test(String(pageUrl || ""))) {
@@ -3635,6 +3679,14 @@ async function siteSpecificLinks(page, pageUrl) {
       if (mv.length) return mv;
     } catch (e) {
       log("movix api : " + e);
+    }
+  }
+  if (/xmoviesforyou\./i.test(String(pageUrl || "")) || /xmoviesforyou\./i.test(SITE.base || "")) {
+    try {
+      const xm = await xmfuLinks(page, pageUrl);
+      if (xm.length) return xm;
+    } catch (e) {
+      log("xmfu : " + e);
     }
   }
   try {
@@ -4030,6 +4082,11 @@ function isNoiseUrl(url) {
   host = host.replace(/^www\./, "");
   if (NOISE_BRAND.test(host)) return true;
   if (/\/(pixel|track|tracking|beacon|analytics|stats|impression|counter)(\/|\?|$)/i.test(u)) return true;
+  // Bandeaux vidéo publicitaires servis depuis le CDN de la source elle-même
+  // (xmoviesforyou : /ads/stripchat-preroll-christmas.mp4). Ils arrivaient dans
+  // la liste des serveurs, en tête, avec la qualité « inconnue » : on lançait la
+  // publicité en croyant lire l'épisode.
+  if (/\/ads?\//i.test(u) || /(preroll|pre-roll|pr?-?roll|vast|sponsor)/i.test(u.split(/[?#]/)[0])) return true;
   return false;
 }
 
