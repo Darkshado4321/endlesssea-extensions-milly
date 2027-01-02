@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.milly.milly.ext.dorcel","name":"Dorcel","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"Dorcel — catalogue films pour adultes (18+), en anglais.","en":"Dorcel — adult movies catalogue (18+), in English."},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/dorcel.png","sourceUrl":"https://www.dorcelvision.com"}
+// @manifest {"id":"dev.endlesssea.milly.milly.milly.ext.dorcel","name":"Dorcel","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"Dorcel — catalogue films pour adultes (18+), en anglais.","en":"Dorcel — adult movies catalogue (18+), in English."},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/dorcel.png","sourceUrl":"https://www.dorcelvision.com"}
 // Moteur commun des extensions Endless Sea portées depuis CloudStream.
 // La configuration propre à chaque site est injectée dans SITE par le
 // générateur (tools/generate.py) : domaine, rubriques, motifs de
@@ -4092,6 +4092,11 @@ function isNoiseUrl(url) {
   // la liste des serveurs, en tête, avec la qualité « inconnue » : on lançait la
   // publicité en croyant lire l'épisode.
   if (/\/ads?\//i.test(u) || /(preroll|pre-roll|pr?-?roll|vast|sponsor)/i.test(u.split(/[?#]/)[0])) return true;
+  // Modèle d'URL non interpolé : le lecteur d'asianpinay & co construit son
+  // adresse en JavaScript (`https://cdn.bokepindotv.com/${code}/master.m3u8`)
+  // et le texte du gabarit se retrouvait tel quel dans la liste des serveurs :
+  // « https://cdn.bokepindotv.com/${code}/master.m3u8 » ne répond jamais.
+  if (/\$\{|\{\{|\{[a-z_][a-z0-9_]{1,20}\}|%[sd](?![0-9a-f])/i.test(u)) return true;
   return false;
 }
 
@@ -4270,6 +4275,85 @@ function lienAbyss(pageUrl, referer) {
   return "esabyss://abyss/" + base64UrlDe(charge);
 }
 
+/* ---------------------------------------------------------------------------
+ * Lecteur « pinay / geopf » (asianpinay, pinayflix, bokepindotv, sarapbabe,
+ * kantotin, kaltokan, pinaytg, katorsex, dramabox, et les mêmes sur
+ * cdn.geopf.com).
+ *
+ * Sa page ne publie aucun flux : c'est du JavaScript qui assemble l'adresse à
+ * partir de son propre CHEMIN. Mesuré le 2026-12-29 sur asianpinay :
+ *   /asianpinay/bHVub2tfMjAyNl8xMDgwcDo1Mz…
+ *     -> https://cdn1.asianpinay.com/<code>/master.m3u8
+ * Le moteur lisait le gabarit du script et proposait « ${code} » comme serveur.
+ *
+ * Le tableau ci-dessous est copié du routeur du lecteur lui-même ; il est donc
+ * à revérifier si un site change de CDN (le lecteur le dit dans son propre
+ * code, la page reste lisible même quand le flux ne l'est plus).
+ * ------------------------------------------------------------------------- */
+const GEOPF_HLS = {
+  asianpinay: "https://cdn1.asianpinay.com",
+  pinayflix: "https://cdn.pinayflix.xxx",
+  pinayflixtv: "https://cdn.pinayflix.xxx",
+  bokepindotv: "https://cdn.bokepindotv.com",
+  pinayporn: "https://cdn.pinayporn.cc",
+  sarapbabe: "https://cdn.sarapbabe.cc",
+  pinaytg: "https://cdn.pinaytg.com",
+  kaltokan: "https://cdn.kaltokan.cc",
+  kantotin: "https://cdn.kantotin.com.ph",
+  katorsex: "https://cdn.katorsex.cc",
+};
+
+/* Vrai si la page est bien ce lecteur-là (et pas seulement une URL qui y
+ * ressemble) : son script contient `finalSrc` et le routeur `cdn-downloads`. */
+function estLecteurGeopf(body) {
+  const b = String(body || "");
+  if (!/finalSrc\s*=/.test(b)) return false;
+  return /cdn-downloads|cdn\.geopf\.com|HLS_SITES/i.test(b);
+}
+
+function pourcentDechiffre(texte) {
+  return String(texte || "").replace(/%([0-9a-f]{2})/gi, function (m, hex) {
+    return String.fromCharCode(parseInt(hex, 16));
+  });
+}
+
+function geopfLinks(embed, body, pageUrl) {
+  if (!estLecteurGeopf(body)) return [];
+  const u = analyserUrl(embed) || {};
+  const parts = String(u.pathname || "").split("/").filter(Boolean);
+  if (parts.length < 2) return [];
+  const first = pourcentDechiffre(parts[0]);
+  const code = pourcentDechiffre(parts[1]);
+
+  // Dramabox : /dramabox/<drama>/<episode>
+  if (first === "dramabox") {
+    if (!parts[2]) return [];
+    const drame = pourcentDechiffre(parts[2]);
+    return [linkObject("https://cdn.dramabx.com/" + code + "/" + drame + "/master.m3u8", "", embed, "HLS")];
+  }
+
+  // <site>_<serveur> : MP4 sur geopf, l'identifiant peut être un base64 qui
+  // porte lui-même un `<video src="…">` (post_id=…&type=video&tag=…).
+  const underscore = /^([a-z0-9]+)_(\d+)$/i.exec(first);
+  if (underscore) {
+    const cdn = underscore[2] === "2" ? "cdn2.geopf.com" : "cdn.geopf.com";
+    const clair = pourcentDechiffre(base64De(code));
+    const dans = /src\s*=\s*["']?([^"'\s>]+)/i.exec(clair);
+    if (dans && /^https?:\/\//i.test(dans[1])) {
+      const url = dans[1].replace(/&amp;/g, "&");
+      return [linkObject(url, qualityOf(url), embed, /\.m3u8/i.test(url) ? "HLS" : "MP4")];
+    }
+    return [linkObject("https://" + cdn + "/" + underscore[1] + "/" + code + ".mp4", "", embed, "MP4")];
+  }
+
+  // Packs HLS connus
+  const base = GEOPF_HLS[first.toLowerCase()];
+  if (base) return [linkObject(base + "/" + code + "/master.m3u8", "", embed, "HLS")];
+
+  // Défaut du lecteur : « George / Magixz », dossiers dans cdn-downloads.
+  return [linkObject("https://cdn.geopf.com/cdn-downloads/" + first + "/" + code + "/master.m3u8", "", embed, "HLS")];
+}
+
 async function resolveEmbedDeep(embed, pageUrl, depth) {
   const out = [];
   if (isNoiseUrl(embed)) return out;
@@ -4361,6 +4445,13 @@ async function resolveEmbedDeep(embed, pageUrl, depth) {
     return out;
   }
   const enriched = body + "\n" + unpackPacker(body) + "\n" + base64Blobs(body);
+  // Lecteur « pinay / geopf » : son adresse se DÉDUIT du chemin, le gabarit du
+  // script ne doit jamais être pris pour un flux (il contient `${code}`).
+  const geop = geopfLinks(embed, enriched, pageUrl);
+  if (geop.length) {
+    log("lecteur pinay/geopf : " + geop.length + " flux reconstruit(s) depuis " + hoteDe(embed));
+    return geop;
+  }
   addAll(directLinksFrom(enriched, embed));
   addAll(await hostSpecificLinks(embed, enriched, pageUrl));
   if (out.length === 0 && depth < 2) {
