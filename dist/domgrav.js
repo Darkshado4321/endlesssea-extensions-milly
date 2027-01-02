@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.milly.milly.milly.milly.ext.domgrav","name":"Domgrav","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"Domgrav — catalogue films pour adultes (18+), en anglais.","en":"Domgrav — adult movies catalogue (18+), in English."},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/domgrav.png","sourceUrl":"https://zagziv.com"}
+// @manifest {"id":"dev.endlesssea.milly.milly.milly.milly.milly.ext.domgrav","name":"Domgrav","version":1,"versionName":"0.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"Domgrav — catalogue films pour adultes (18+), en anglais.","en":"Domgrav — adult movies catalogue (18+), in English."},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions-milly/main/icons/domgrav.png","sourceUrl":"https://zagziv.com"}
 // Moteur commun des extensions Endless Sea portées depuis CloudStream.
 // La configuration propre à chaque site est injectée dans SITE par le
 // générateur (tools/generate.py) : domaine, rubriques, motifs de
@@ -83,11 +83,34 @@ function isChallenge(e) {
   );
 }
 
+/* En-tête sûr : une valeur non ASCII fait échouer la requête AVANT le réseau.
+ *
+ * Mesuré le 2026-12-29 sur aflamk1 : la fiche s'appelle
+ * `/التجول-بدون-قميص…/`, le `Referer` portait donc de l'arabe et le pont levait
+ * `Cannot convert argument to a ByteString because the character at index 24
+ * has a value of 1575…`. La requête ne partait jamais, le flux paraissait mort.
+ * Côté application, un en-tête non latin est refusé de la même façon.
+ * On pourcent-encode les caractères hors ASCII imprimable. */
+function enteteSur(valeur) {
+  return String(valeur == null ? "" : valeur).replace(/[^\x20-\x7e]/g, function (c) {
+    try { return encodeURIComponent(c); } catch (e) { return ""; }
+  });
+}
+
+function entetesSurs(h) {
+  const out = {};
+  for (const k in h || {}) {
+    if (h[k] == null) continue;
+    out[k] = enteteSur(h[k]);
+  }
+  return out;
+}
+
 function headersFor(referer, extra) {
   const h = { "User-Agent": UA, Accept: "text/html,application/json,*/*" };
   if (referer) h["Referer"] = referer;
   if (extra) for (const k in extra) h[k] = extra[k];
-  return h;
+  return entetesSurs(h);
 }
 
 // Récupère une page. Sur 403/503 on rejoue par le pont brut de
@@ -2318,7 +2341,13 @@ const HOSTS_SANS_REFERER = /(^|\.)(twimg\.com|cdninstagram\.com|fbcdn\.net|licdn
 
 function refererUtile(url) {
   try {
-    const h = (analyserUrl(url) || {}).hostname || "";
+    const u = analyserUrl(url) || {};
+    const h = u.hostname || "";
+    // CDN « KVS » (aflamk1, tubepornclassic et leurs clones) : la route
+    // `/get_file/…` finit sur `remote_control.php`, qui répond 403 si un
+    // Referer l'accompagne et 206 video/mp4 si la requête est nue. Mesuré
+    // trois fois le 2026-12-29, avec et sans Origin.
+    if (/\/(get_file|remote_control\.php)/i.test(String(u.pathname || ""))) return false;
     if (HOSTS_SANS_REFERER.test(h)) return false;
     for (const host of SITE.noRefererHosts || []) {
       if (h === host || h.endsWith("." + host)) return false;
@@ -2330,7 +2359,8 @@ function refererUtile(url) {
 }
 
 function linkHeaders(url, referer) {
-  return refererUtile(url) ? { Referer: referer || SITE.base + "/", Origin: SITE.base } : {};
+  if (!refererUtile(url)) return {};
+  return entetesSurs({ Referer: referer || SITE.base + "/", Origin: SITE.base });
 }
 
 // Garde-fou d'URL de flux.
